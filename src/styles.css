@@ -60,7 +60,7 @@ button { font: inherit; }
 kbd { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
 
 .app-shell { min-height: 100vh; display: flex; flex-direction: column; background: var(--background); }
-.topbar { min-height: 76px; display: grid; grid-template-columns: minmax(350px, 1fr) minmax(300px, 440px) auto auto; gap: 18px; align-items: center; padding: 13px 22px; border-bottom: 1px solid var(--border); background: color-mix(in oklch, var(--background) 95%, transparent); backdrop-filter: blur(14px); position: sticky; top: 0; z-index: 20; }
+.topbar { min-height: 76px; display: grid; grid-template-columns: minmax(350px, 1fr) minmax(300px, 440px) auto; gap: 18px; align-items: center; padding: 13px 22px; border-bottom: 1px solid var(--border); background: color-mix(in oklch, var(--background) 95%, transparent); backdrop-filter: blur(14px); position: sticky; top: 0; z-index: 20; }
 .brand { display: flex; align-items: center; gap: 14px; min-width: 0; }
 .brand-mark { width: 30px; display: grid; grid-template-columns: repeat(3, 6px); gap: 4px; flex: none; }
 .brand-mark span { width: 6px; height: 6px; background: var(--primary); border-radius: 2px; box-shadow: 0 0 0 1px color-mix(in oklch, var(--primary), transparent 75%); }
@@ -69,7 +69,9 @@ kbd { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
 .search-field { min-width: 0; }
 .search-field [data-slot="input-group"] { height: 40px; background: var(--background); }
 .search-field kbd { padding: 2px 6px; border: 1px solid var(--border); border-radius: 4px; background: var(--muted); color: var(--muted-foreground); font-size: 10px; }
-.view-switch { background: var(--background); }
+.header-actions { display: flex; align-items: center; justify-content: flex-end; gap: 8px; }
+.view-switch, .language-switch { flex: none; background: var(--background); }
+.language-switch [data-slot="toggle-group-item"] { min-width: 38px; font: 650 10px ui-monospace, SFMono-Regular, Menlo, monospace; }
 
 .filters { padding: 12px 22px 14px; border-bottom: 1px solid var(--border); background: var(--background); }
 .filter-groups { display: grid; grid-template-columns: minmax(520px, 1.2fr) minmax(420px, .9fr); gap: 28px; }
@@ -164,6 +166,7 @@ kbd { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
 .legend-count span { color: var(--muted-foreground); font: 8px ui-monospace, SFMono-Regular, Menlo, monospace; }
 .legend-items { display: grid; grid-template-columns: repeat(4, minmax(135px, 1fr)); gap: 16px; }
 .legend-item { display: flex; align-items: center; gap: 9px; min-width: 0; }
+.legend-item > div { min-width: 0; }
 .legend-item strong { display: block; font-size: 9px; }
 .legend-item small { display: block; margin-top: 2px; overflow: hidden; color: var(--muted-foreground); font-size: 7px; line-height: 1.3; text-overflow: ellipsis; white-space: nowrap; }
 .legend-line { display: flex; align-items: center; gap: 8px; }
@@ -171,8 +174,8 @@ kbd { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
 .legend-line small { color: var(--muted-foreground); font-size: 8px; white-space: nowrap; }
 
 @media (max-width: 1100px) {
-  .topbar { grid-template-columns: 1fr 300px auto; }
-  .topbar > [data-slot="button"] { display: none; }
+  .topbar { grid-template-columns: 1fr 280px auto; }
+  .header-actions > [data-slot="button"] { display: none; }
   .filter-groups { grid-template-columns: 1fr; gap: 14px; }
   .flat-card-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .legend { grid-template-columns: auto 1fr; }
@@ -192,8 +195,9 @@ kbd { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
   .brand h1 { font-size: 20px; white-space: normal; }
   .brand p { display: none; }
   .search-field { grid-column: 1 / -1; grid-row: 2; }
-  .view-switch { grid-column: 2; grid-row: 1; }
+  .header-actions { grid-column: 2; grid-row: 1; gap: 6px; }
   .view-switch span { display: none; }
+  .language-switch [data-slot="toggle-group-item"] { min-width: 34px; padding-inline: 8px; }
   .filters { padding: 12px 14px; }
   .filter-options { flex-wrap: nowrap; }
   .canvas-meta { padding: 0 14px; }

@@ -1,33 +1,35 @@
 # Agent Sandbox Landscape
 
-一个面向 AI 基础设施与平台团队的交互式 Agent Sandbox landscape。项目提供两种平铺视图：
+An interactive Agent Sandbox landscape for AI infrastructure and platform teams. English is the default interface language, with a built-in switch to Chinese.
 
-- **Grid**：快速浏览全部厂商产品与开源项目；
-- **Card**：比较项目简介、技术层级和交付方式。
+- **Grid** quickly scans every commercial product and open-source project.
+- **Card** compares project summaries, technical layers, and delivery models.
 
-顶部筛选与详情面板进一步表达：
+Filters and detail panels distinguish:
 
-- 产品位于完整平台、控制面、runtime 还是隔离底座；
-- 主要交付方式是本地、自托管、BYOC、托管 SaaS 还是云平台原生；
-- 开源项目由厂商维护、商业团队支持、社区治理，还是具有厂商起源但已迁移治理；
-- SDK 开源与完整平台开源之间的区别。
+- full platforms, control planes, runtimes, and isolation substrates;
+- local, self-hosted, BYOC, managed SaaS, and cloud-native delivery;
+- vendor-maintained, commercially backed, community-governed, and governance-migrated open-source projects;
+- open-source SDKs versus open-source platforms.
 
-数据截至 2026-08-30，每个详情页都提供官方仓库或一手来源。完整研究依据见 [`public/agent-sandbox-landscape-2026-08.md`](public/agent-sandbox-landscape-2026-08.md)。
+The dataset is current as of 2026-08-30. Every detail panel links to an official repository or primary source. The full research notes are available in [`public/agent-sandbox-landscape-2026-08.md`](public/agent-sandbox-landscape-2026-08.md).
+
+**Live demo:** [agent-sandbox-landscape.vercel.app](https://agent-sandbox-landscape.vercel.app)
 
 ![Agent Sandbox Landscape Grid](qa-captures/desktop-final.png)
 
-## 本地运行
+## Run locally
 
 ```bash
 npm install
 npm run dev
 ```
 
-## 验证
+## Verify
 
 ```bash
 npm test
 npm run build
 ```
 
-视觉概念稿保存在 [`design/agent-sandbox-landscape-concept.png`](design/agent-sandbox-landscape-concept.png)，最终桌面与手机截图保存在 `qa-captures/`。
+The visual concept is stored in [`design/agent-sandbox-landscape-concept.png`](design/agent-sandbox-landscape-concept.png). Desktop and mobile QA captures are stored in `qa-captures/`.
