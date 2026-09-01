@@ -153,6 +153,7 @@ const normalizeItem = (item) => {
     evidenceType: item.repo ? 'official-repository' : 'official-documentation',
     lastVerifiedAt: '2026-09-01',
     confidence: extra.confidence ?? 'high',
+    icon: item.icon ?? `/icons/${item.id}.png`,
   }
 }
 
@@ -162,6 +163,6 @@ export const substrates = [
   ...legacyItems.filter((item) => ['firecracker', 'kata', 'gvisor'].includes(item.id)),
   { id: 'bubblewrap', name: 'bubblewrap', initials: 'bw', owner: 'containers community', license: 'LGPL-2.0-or-later', isolation: 'Linux namespaces / process policy', summary: 'Linux 进程级 namespace sandbox 原语；不提供 Agent lifecycle 或 fleet。', source: 'https://github.com/containers/bubblewrap', repo: 'https://github.com/containers/bubblewrap' },
   { id: 'seatbelt', name: 'Apple Seatbelt', initials: 'SB', owner: 'Apple OS capability', license: '操作系统能力', isolation: 'macOS process sandbox policy', summary: 'macOS 进程策略机制；与 bubblewrap 没有共同仓库、治理或许可证。', source: 'https://developer.apple.com/documentation/security/app-sandbox', repo: null },
-]
+].map((item) => ({ ...item, icon: `/icons/${item.id}.png` }))
 
 export const defaultSelectedId = 'opensandbox'

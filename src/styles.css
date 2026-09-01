@@ -131,6 +131,9 @@ kbd { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
 .logo-tile.is-selected { background: var(--accent); box-shadow: inset 0 0 0 1px var(--primary); }
 .logo-tile__top { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
 .logo-tile__mark { min-width: 42px; height: 34px; display: grid; place-items: center; padding: 0 8px; border-radius: 6px; background: var(--muted); color: var(--foreground); font: 750 12px ui-monospace, SFMono-Regular, Menlo, monospace; letter-spacing: -.03em; }
+.project-mark { position: relative; overflow: hidden; }
+.project-mark__fallback { position: relative; z-index: 0; }
+.project-mark img { position: absolute; z-index: 1; width: 72%; height: 72%; object-fit: contain; border-radius: 4px; }
 .logo-tile__copy { min-width: 0; margin-top: auto; }
 .logo-tile__name { display: -webkit-box; overflow: hidden; font-size: 12.5px; font-weight: 650; line-height: 1.25; letter-spacing: -.01em; -webkit-box-orient: vertical; -webkit-line-clamp: 2; }
 .logo-tile__copy small { display: block; margin-top: 4px; overflow: hidden; color: var(--muted-foreground); font-size: 10.5px; line-height: 1.25; text-overflow: ellipsis; white-space: nowrap; }
@@ -193,10 +196,11 @@ kbd { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
 .substrate-reference h2 { margin: 0; font-size: 13px; }
 .substrate-reference p { margin: 0; color: var(--muted-foreground); font-size: 11px; }
 .substrate-list { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 8px; margin-top: 12px; }
-.substrate-list a { min-width: 0; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 3px 8px; padding: 10px; border: 1px solid var(--border); border-radius: 6px; background: var(--card); color: inherit; text-decoration: none; }
+.substrate-list a { min-width: 0; display: grid; grid-template-columns: 28px minmax(0, 1fr) auto; gap: 3px 8px; align-items: center; padding: 10px; border: 1px solid var(--border); border-radius: 6px; background: var(--card); color: inherit; text-decoration: none; }
 .substrate-list a:hover { border-color: var(--primary); }
-.substrate-list strong { overflow: hidden; font-size: 11.5px; text-overflow: ellipsis; white-space: nowrap; }
-.substrate-list span { grid-column: 1 / -1; overflow: hidden; color: var(--muted-foreground); font-size: 9.5px; text-overflow: ellipsis; white-space: nowrap; }
+.substrate-mark { grid-row: 1 / 3; width: 28px; height: 28px; display: grid; place-items: center; border-radius: 5px; background: var(--muted); font: 700 8px ui-monospace, SFMono-Regular, Menlo, monospace; }
+.substrate-list strong { grid-column: 2; overflow: hidden; font-size: 11.5px; text-overflow: ellipsis; white-space: nowrap; }
+.substrate-list > a > span:not(.substrate-mark) { grid-column: 2 / 4; overflow: hidden; color: var(--muted-foreground); font-size: 9.5px; text-overflow: ellipsis; white-space: nowrap; }
 .substrate-list svg { width: 12px; height: 12px; color: var(--muted-foreground); }
 
 .legend { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 24px; align-items: center; padding: 16px 22px; border-top: 1px solid var(--border); background: var(--background); }

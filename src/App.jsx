@@ -123,10 +123,19 @@ function GovernanceBadge({ item, governanceOptions, short = false }) {
   return <Badge variant="outline" data-ownership={item.governance}>{short ? governance?.short : governance?.label}</Badge>
 }
 
+function ProjectMark({ className, item }) {
+  return (
+    <span className={cn('project-mark', className)} data-ownership={item.governance} aria-hidden="true">
+      <span className="project-mark__fallback">{item.initials}</span>
+      <img src={item.icon} alt="" loading="lazy" onError={(event) => { event.currentTarget.hidden = true }} />
+    </span>
+  )
+}
+
 function LogoTile({ copy, item, selected, onSelect }) {
   return (
     <button type="button" className={cn('logo-tile', selected && 'is-selected')} data-ownership={item.governance} onClick={() => onSelect(item.id)} aria-label={copy.viewDetails(item.name)} aria-pressed={selected}>
-      <span className="logo-tile__top"><span className="logo-tile__mark" aria-hidden="true">{item.initials}</span><GovernanceSwatch governance={item.governance} /></span>
+      <span className="logo-tile__top"><ProjectMark className="logo-tile__mark" item={item} /><GovernanceSwatch governance={item.governance} /></span>
       <span className="logo-tile__copy"><span className="logo-tile__name">{item.name}</span><small>{item.owner}</small></span>
     </button>
   )
@@ -145,7 +154,7 @@ function CatalogCard({ copy, deliveryById, item, roleById, governanceOptions, se
   return (
     <Card className={cn('catalog-card', selected && 'is-selected')} data-ownership={item.governance}>
       <button type="button" className="catalog-card__trigger" onClick={() => onSelect(item.id)} aria-label={copy.viewDetails(item.name)} aria-pressed={selected}>
-        <div className="catalog-card__hero"><span className="catalog-card__mark" aria-hidden="true">{item.initials}</span><div className="catalog-card__identity"><strong>{item.name}</strong><small>{item.owner}</small><div className="catalog-card__badges"><GovernanceBadge item={item} governanceOptions={governanceOptions} short /><Badge variant="secondary">{item.status}</Badge></div></div></div>
+        <div className="catalog-card__hero"><ProjectMark className="catalog-card__mark" item={item} /><div className="catalog-card__identity"><strong>{item.name}</strong><small>{item.owner}</small><div className="catalog-card__badges"><GovernanceBadge item={item} governanceOptions={governanceOptions} short /><Badge variant="secondary">{item.status}</Badge></div></div></div>
         <p>{item.summary}</p>
         <div className="catalog-card__meta"><span>{roleById.get(item.role)?.filterLabel}</span><DeliverySummary deliveryById={deliveryById} item={item} /></div>
       </button>
@@ -190,7 +199,7 @@ function DetailSheet({ capabilityById, copy, deliveryById, governanceById, item,
   return (
     <Sheet open={Boolean(item)} onOpenChange={(open) => !open && onClose()}>
       {item && <SheetContent side={mobile ? 'bottom' : 'right'} className="detail-sheet">
-        <SheetHeader><div className="detail-title"><span className="detail-mark" data-ownership={item.governance}>{item.initials}</span><div><SheetTitle>{item.name}</SheetTitle><GovernanceBadge item={item} governanceOptions={governanceOptions} /></div></div><SheetDescription>{governance?.description}</SheetDescription></SheetHeader>
+        <SheetHeader><div className="detail-title"><ProjectMark className="detail-mark" item={item} /><div><SheetTitle>{item.name}</SheetTitle><GovernanceBadge item={item} governanceOptions={governanceOptions} /></div></div><SheetDescription>{governance?.description}</SheetDescription></SheetHeader>
         <ScrollArea className="detail-scroll"><div className="detail-content">
           <FactList facts={facts} />
           <p className="summary">{item.summary}</p>
@@ -212,7 +221,7 @@ function NoResults({ copy, onClear }) {
 }
 
 function SubstrateReference({ copy, entries }) {
-  return <section className="substrate-reference"><div><h2>{copy.substratesTitle}</h2><p>{copy.substratesDescription}</p></div><div className="substrate-list">{entries.map((item) => <a key={item.id} href={item.source} target="_blank" rel="noreferrer"><strong>{item.name}</strong><span>{item.isolation}</span><ExternalLinkIcon /></a>)}</div></section>
+  return <section className="substrate-reference"><div><h2>{copy.substratesTitle}</h2><p>{copy.substratesDescription}</p></div><div className="substrate-list">{entries.map((item) => <a key={item.id} href={item.source} target="_blank" rel="noreferrer"><ProjectMark className="substrate-mark" item={item} /><strong>{item.name}</strong><span>{item.isolation}</span><ExternalLinkIcon /></a>)}</div></section>
 }
 
 function Legend({ copy, count, governanceOptions }) {

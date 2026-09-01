@@ -1,5 +1,6 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
+import { existsSync, statSync } from 'node:fs'
 import { capabilities, deliveries, governanceModels, items, ossSurfaces, roles, substrates } from '../src/data.js'
 import { defaultLanguage, itemCopyEn, localizeItems, localizeTaxonomy, uiCopy } from '../src/i18n.js'
 
@@ -62,5 +63,14 @@ test('taxonomy labels localize to English without changing stable ids', () => {
     const localized = localizeTaxonomy(entries, category, 'en')
     assert.deepEqual(localized.map((entry) => entry.id), entries.map((entry) => entry.id))
     assert.ok(localized.every((entry) => entry.label && !/[\u3400-\u9fff]/.test(entry.label)))
+  }
+})
+
+test('every project and substrate has a local icon asset', () => {
+  for (const item of [...items, ...substrates]) {
+    assert.match(item.icon, /^\/icons\/[a-z0-9-]+\.png$/)
+    const icon = new URL(`../public${item.icon}`, import.meta.url)
+    assert.ok(existsSync(icon), `missing icon: ${item.id}`)
+    assert.ok(statSync(icon).size > 100, `empty icon: ${item.id}`)
   }
 })

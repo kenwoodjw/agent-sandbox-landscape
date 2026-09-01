@@ -16,6 +16,8 @@ The September 2026 model avoids treating products as a single, mutually exclusiv
 
 Firecracker, Kata Containers, gVisor, bubblewrap, and Apple Seatbelt are kept in an isolation-substrate reference section rather than ranked alongside Agent-facing providers.
 
+Project marks are local snapshots of official GitHub organization avatars or official documentation favicons. They are used only for identification; all trademarks remain with their respective owners. Initials remain as an automatic fallback if an asset cannot load.
+
 The dataset is verified through 2026-09-01. Every detail panel links to an official repository or primary source. The current methodology and change notes are in [`public/agent-sandbox-landscape-2026-09.md`](public/agent-sandbox-landscape-2026-09.md); the original August research remains available for provenance.
 
 **Live demo:** [agent-sandbox-landscape.vercel.app](https://agent-sandbox-landscape.vercel.app)
