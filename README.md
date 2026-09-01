@@ -1,18 +1,22 @@
 # Agent Sandbox Landscape
 
-An interactive Agent Sandbox landscape for AI infrastructure and platform teams. English is the default interface language, with a built-in switch to Chinese.
+An evidence-backed Agent Sandbox landscape for AI infrastructure and platform teams. English is the default interface language, with a built-in switch to Chinese.
 
 - **Grid** quickly scans every commercial product and open-source project.
 - **Card** compares project summaries, technical layers, and delivery models.
 
-Filters and detail panels distinguish:
+The September 2026 model avoids treating products as a single, mutually exclusive “layer.” Each entry now records:
 
-- full platforms, control planes, runtimes, and isolation substrates;
-- local, self-hosted, BYOC, managed SaaS, and cloud-native delivery;
-- vendor-maintained, commercially backed, community-governed, and governance-migrated open-source projects;
-- open-source SDKs versus open-source platforms.
+- one primary role: Agent-facing platform, lifecycle orchestrator, execution runtime, data-plane image, or integrated vendor execution environment;
+- multiple implemented capabilities, including APIs, SDKs, lifecycle control, runtime agents, commands, files, ports, network policy, and snapshots;
+- multiple delivery models: local/embedded, customer-operated self-hosted, BYOC, and vendor-hosted;
+- governance separately from commercial relationships and project origin;
+- open-source surfaces separately for SDKs, protocols, control planes, runtimes, images, deployment stacks, and full platforms;
+- a verification date, evidence type, and confidence level.
 
-The dataset is current as of 2026-08-30. Every detail panel links to an official repository or primary source. The full research notes are available in [`public/agent-sandbox-landscape-2026-08.md`](public/agent-sandbox-landscape-2026-08.md).
+Firecracker, Kata Containers, gVisor, bubblewrap, and Apple Seatbelt are kept in an isolation-substrate reference section rather than ranked alongside Agent-facing providers.
+
+The dataset is verified through 2026-09-01. Every detail panel links to an official repository or primary source. The current methodology and change notes are in [`public/agent-sandbox-landscape-2026-09.md`](public/agent-sandbox-landscape-2026-09.md); the original August research remains available for provenance.
 
 **Live demo:** [agent-sandbox-landscape.vercel.app](https://agent-sandbox-landscape.vercel.app)
 
@@ -33,3 +37,10 @@ npm run build
 ```
 
 The visual concept is stored in [`design/agent-sandbox-landscape-concept.png`](design/agent-sandbox-landscape-concept.png). Desktop and mobile QA captures are stored in `qa-captures/`.
+
+## Research caveats
+
+- Repository ownership is not treated as proof of legal ownership.
+- A CLA, maintainer employer, trademark, and technical decision authority are recorded as different claims.
+- An open-source SDK or worker does not make a hosted control plane or full platform open source.
+- Vendor isolation, performance, and scale claims are not treated as independent security verification.

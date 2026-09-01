@@ -1,26 +1,42 @@
-export const ownerships = [
-  { id: 'vendor', label: '厂商产品', short: '商业产品', description: '托管产品或闭源控制面；SDK 开源不等于平台开源。' },
-  { id: 'vendor-oss', label: '厂商维护 OSS', short: '厂商 OSS', description: '代码开源，仓库与主要维护由厂商工程组织承担。' },
-  { id: 'commercial-oss', label: '商业团队 OSS', short: '团队 OSS', description: '商业团队围绕开源项目提供云服务、企业版或支持。' },
-  { id: 'community', label: '社区 / 独立治理', short: '社区治理', description: '基金会、SIG、独立组织，或法律实体尚未被一手资料证实。' },
+export const governanceModels = [
+  { id: 'vendor-controlled', label: '厂商控制', short: '厂商', description: '由厂商控制产品或项目路线；SDK 开源不代表整个平台开源。' },
+  { id: 'commercial-team', label: '商业团队治理', short: '团队', description: '商业团队维护项目，并可能提供托管、企业版或支持。' },
+  { id: 'project-maintainer', label: '项目维护者治理', short: '维护者', description: '公开维护者机制负责技术决策，但不自动代表基金会或中立法律主体。' },
+  { id: 'foundation-sig', label: '基金会 / SIG', short: '基金会', description: '由公开基金会、SIG 或正式社区治理机构管理。' },
+  { id: 'unknown', label: '未确认', short: '未确认', description: '仓库或品牌可识别，但正式治理、法律主体或控制关系缺少一手证据。' },
 ]
 
-export const layers = [
-  { id: 'platform', label: 'Agent-facing 平台', filterLabel: '完整平台', note: '命令、文件、端口、快照与 Agent SDK' },
-  { id: 'control', label: '生命周期控制面', filterLabel: '控制面', note: '创建、调度、池化、策略与回收' },
-  { id: 'runtime', label: '执行 Runtime', filterLabel: 'Runtime / SDK', note: '本地或嵌入式执行环境与策略层' },
-  { id: 'substrate', label: '隔离底座', filterLabel: '隔离底座', note: '不是完整 Sandbox，仅提供底层边界' },
+export const roles = [
+  { id: 'platform', label: 'Agent-facing 平台', filterLabel: '平台', note: '面向用户提供生命周期与可编程执行环境' },
+  { id: 'orchestrator', label: '生命周期编排 / 控制面', filterLabel: '编排', note: '调度、池化、路由、策略与生命周期控制' },
+  { id: 'runtime', label: '执行 Runtime', filterLabel: 'Runtime', note: '在单个环境内负责进程、命令、文件与网络执行' },
+  { id: 'appliance', label: 'Data-plane image', filterLabel: '镜像', note: '预组装工作区镜像或 sidecar 集合，不自动构成安全边界' },
+  { id: 'integrated', label: '平台内建执行环境', filterLabel: '内建环境', note: '嵌入模型、Agent 或云平台的托管执行工具' },
 ]
 
 export const deliveries = [
   { id: 'local', label: '本地 / 嵌入式' },
   { id: 'self-hosted', label: '自托管' },
   { id: 'byoc', label: 'BYOC' },
-  { id: 'saas', label: '托管 SaaS' },
-  { id: 'cloud-native', label: '云平台原生' },
+  { id: 'hosted', label: '厂商托管' },
 ]
 
-export const items = [
+export const capabilities = [
+  { id: 'api', label: 'API' }, { id: 'sdk', label: 'SDK' }, { id: 'lifecycle', label: '生命周期' },
+  { id: 'scheduler', label: '调度 / 池化' }, { id: 'runtime-agent', label: 'Runtime agent' },
+  { id: 'commands', label: '命令执行' }, { id: 'files', label: '文件' }, { id: 'ports', label: '端口 / 预览' },
+  { id: 'network-policy', label: '网络策略' }, { id: 'snapshots', label: '快照' },
+  { id: 'workspace-image', label: '工作区镜像' }, { id: 'observability', label: '可观测性' },
+]
+
+export const ossSurfaces = [
+  { id: 'sdk', label: 'SDK' }, { id: 'protocol', label: '协议 / Spec' },
+  { id: 'control-plane', label: '控制面' }, { id: 'runtime', label: 'Runtime' },
+  { id: 'data-plane-image', label: 'Data plane image' }, { id: 'deployment-stack', label: '部署栈' },
+  { id: 'full-platform', label: '完整平台' },
+]
+
+const legacyItems = [
   { id: 'docker-sandboxes', name: 'Docker Sandboxes', initials: 'DS', ownership: 'vendor', owner: 'Docker', relation: 'Docker 商业产品；不能因 Docker Engine 开源而判定该产品开源。', license: '产品条款', layer: 'platform', delivery: 'local', isolation: '独立 microVM', selfHosted: '本地产品', status: 'Active', summary: '面向 coding agent 的本机 microVM、网络与凭证代理。默认 direct mount 会写真实工作区。', source: 'https://docs.docker.com/ai/sandboxes/', repo: null },
   { id: 'boxlite', name: 'BoxLite', initials: 'BL', ownership: 'commercial-oss', owner: 'BoxLite 团队', relation: '商业团队支持的 Apache-2.0 开源 runtime。', license: 'Apache-2.0', layer: 'runtime', delivery: 'local', isolation: 'KVM / Hypervisor.framework / WSL2', selfHosted: '是', status: 'Active', summary: '可嵌入应用的跨平台 microVM library，支持 OCI image、snapshot 与 fork。', source: 'https://docs.boxlite.ai/', repo: 'https://github.com/boxlite-ai/boxlite' },
   { id: 'microsandbox', name: 'microsandbox', initials: 'µS', ownership: 'commercial-oss', owner: 'SuperRad GitHub 组织', relation: '组织维护明确；独立法律实体未从治理文件确认。', license: 'Apache-2.0', layer: 'runtime', delivery: 'local', isolation: 'libkrun microVM', selfHosted: '是', status: 'Active', summary: 'local-first 的 SDK/CLI microVM runtime，适合桌面 Agent、CI 与嵌入式场景。', source: 'https://docs.microsandbox.dev/', repo: 'https://github.com/superradcompany/microsandbox' },
@@ -57,6 +73,95 @@ export const items = [
   { id: 'kata', name: 'Kata Containers', initials: 'KC', ownership: 'community', owner: 'OpenInfra / Kata community', relation: '社区开源隔离 runtime；常被上层 Sandbox 通过 Kubernetes RuntimeClass 使用。', license: 'Apache-2.0', layer: 'substrate', delivery: 'self-hosted', isolation: '轻量 VM', selfHosted: '是', status: 'Active', summary: '以轻量 VM 运行 OCI/Kubernetes workload；不含 Agent-facing 命令/文件和 fleet 控制面。', source: 'https://katacontainers.io/', repo: 'https://github.com/kata-containers/kata-containers' },
   { id: 'gvisor', name: 'gVisor', initials: 'gV', ownership: 'vendor-oss', owner: 'Google', relation: 'Google 维护的开源 application kernel；不是完整 VM 或 Agent Sandbox 平台。', license: 'Apache-2.0', layer: 'substrate', delivery: 'self-hosted', isolation: '用户态 application kernel', selfHosted: '是', status: 'Active', summary: '减少 workload 直接接触宿主内核，常用于高密度容器隔离。', source: 'https://gvisor.dev/', repo: 'https://github.com/google/gvisor' },
   { id: 'bubblewrap', name: 'bubblewrap / Seatbelt', initials: 'OS', ownership: 'community', owner: '开源社区 / Apple OS 能力', relation: 'OS 级进程沙箱原语；被 SRT 等上层 runtime 封装。', license: '混合', layer: 'substrate', delivery: 'local', isolation: 'namespace / policy', selfHosted: '本地', status: 'Active', summary: '适合单机进程的文件、syscall 与网络约束；不提供独立 kernel 或多租户 fleet。', source: 'https://github.com/containers/bubblewrap', repo: 'https://github.com/containers/bubblewrap' },
+]
+
+const roleDefaults = {
+  platform: ['api', 'sdk', 'lifecycle', 'commands', 'files'],
+  orchestrator: ['api', 'lifecycle', 'scheduler'],
+  runtime: ['runtime-agent', 'commands', 'files'],
+  appliance: ['runtime-agent', 'commands', 'files', 'workspace-image'],
+  integrated: ['api', 'lifecycle', 'commands', 'files'],
+}
+
+const metadata = {
+  'docker-sandboxes': { role: 'runtime', governance: 'vendor-controlled', deliveries: ['local'], capabilities: ['lifecycle', 'runtime-agent', 'commands', 'files', 'network-policy'], commercialRelation: 'Docker 本地商业产品', oss: [] },
+  boxlite: { role: 'runtime', governance: 'commercial-team', deliveries: ['local', 'self-hosted', 'hosted'], capabilities: ['api', 'sdk', 'lifecycle', 'runtime-agent', 'commands', 'files', 'snapshots'], commercialRelation: '同一团队提供 BoxLite Cloud', oss: ['sdk', 'runtime', 'deployment-stack'] },
+  microsandbox: { role: 'runtime', governance: 'commercial-team', deliveries: ['local', 'hosted'], capabilities: ['api', 'sdk', 'lifecycle', 'runtime-agent', 'commands', 'files'], commercialRelation: '同一团队提供 Cloud private beta；BYOC 评估中', oss: ['sdk', 'runtime'] },
+  quicksand: { role: 'runtime', governance: 'vendor-controlled', deliveries: ['local'], capabilities: ['sdk', 'lifecycle', 'runtime-agent', 'commands', 'files', 'snapshots'], commercialRelation: 'Microsoft 维护 OSS；不是 Azure Sessions 实现', oss: ['sdk', 'runtime'] },
+  'anthropic-srt': { role: 'runtime', governance: 'vendor-controlled', deliveries: ['local'], capabilities: ['runtime-agent', 'commands', 'files', 'network-policy'], commercialRelation: 'Anthropic 实验组织维护', oss: ['runtime'] },
+  opensandbox: { role: 'platform', governance: 'project-maintainer', deliveries: ['self-hosted'], capabilities: ['api', 'sdk', 'lifecycle', 'scheduler', 'runtime-agent', 'commands', 'files', 'ports', 'network-policy'], commercialRelation: 'Alibaba 起源；当前商业 operator 未确认', oss: ['sdk', 'control-plane', 'runtime', 'deployment-stack', 'full-platform'] },
+  'cube-sandbox': { role: 'platform', governance: 'vendor-controlled', deliveries: ['self-hosted'], capabilities: ['api', 'sdk', 'lifecycle', 'scheduler', 'runtime-agent', 'commands', 'files', 'network-policy'], commercialRelation: 'TencentCloud 工程组织维护', oss: ['sdk', 'control-plane', 'runtime', 'deployment-stack', 'full-platform'] },
+  'k8s-agent-sandbox': { role: 'orchestrator', governance: 'foundation-sig', deliveries: ['self-hosted'], capabilities: ['api', 'sdk', 'lifecycle', 'scheduler', 'commands', 'files', 'ports'], commercialRelation: '上游由 Kubernetes SIG Apps 治理；GKE 为独立厂商集成', oss: ['sdk', 'control-plane', 'deployment-stack'] },
+  'agent-substrate': { role: 'orchestrator', governance: 'project-maintainer', deliveries: ['self-hosted'], capabilities: ['api', 'lifecycle', 'scheduler', 'snapshots'], commercialRelation: 'Google 团队发起；正式 steward 未确认', oss: ['control-plane', 'deployment-stack'] },
+  'e2b-infra': { role: 'orchestrator', governance: 'vendor-controlled', deliveries: ['self-hosted'], capabilities: ['api', 'lifecycle', 'scheduler', 'runtime-agent', 'commands', 'files', 'ports', 'network-policy', 'snapshots'], commercialRelation: 'E2B Cloud 的可部署开源后端栈', oss: ['control-plane', 'runtime', 'deployment-stack'] },
+  sandbox0: { role: 'orchestrator', governance: 'commercial-team', deliveries: ['self-hosted', 'hosted'], capabilities: ['api', 'sdk', 'lifecycle', 'scheduler', 'runtime-agent', 'commands', 'files', 'network-policy', 'snapshots'], commercialRelation: '同一团队提供 Sandbox0 Cloud', oss: ['sdk', 'control-plane', 'runtime', 'deployment-stack'] },
+  'agent-sandbox-org': { role: 'platform', governance: 'unknown', deliveries: ['self-hosted'], capabilities: ['api', 'sdk', 'lifecycle', 'commands', 'files', 'ports'], commercialRelation: '商业运营方与法律主体未确认', oss: ['sdk', 'control-plane', 'runtime', 'deployment-stack', 'full-platform'] },
+  scitix: { role: 'platform', governance: 'unknown', deliveries: ['self-hosted'], capabilities: ['api', 'sdk', 'lifecycle', 'scheduler', 'commands', 'files'], commercialRelation: 'ScitiX 关联；法律主体与正式治理未确认', oss: ['sdk', 'control-plane', 'deployment-stack'] },
+  'aio-sandbox': { role: 'appliance', governance: 'unknown', deliveries: ['self-hosted'], capabilities: ['runtime-agent', 'commands', 'files', 'ports', 'workspace-image'], commercialRelation: '企业或商业关系未确认', oss: ['data-plane-image'] },
+  runtm: { role: 'orchestrator', governance: 'commercial-team', deliveries: ['local', 'self-hosted', 'hosted'], capabilities: ['api', 'sdk', 'lifecycle', 'scheduler', 'runtime-agent', 'commands', 'files', 'ports'], commercialRelation: '同一团队提供 Runtm Cloud', oss: ['sdk', 'control-plane', 'runtime', 'deployment-stack'] },
+  openshell: { role: 'runtime', governance: 'vendor-controlled', deliveries: ['local', 'self-hosted'], capabilities: ['sdk', 'lifecycle', 'scheduler', 'runtime-agent', 'commands', 'files', 'network-policy'], commercialRelation: 'NVIDIA 维护 OSS', oss: ['sdk', 'control-plane', 'runtime', 'deployment-stack'] },
+  e2b: { role: 'platform', governance: 'vendor-controlled', deliveries: ['hosted', 'byoc'], capabilities: ['api', 'sdk', 'lifecycle', 'commands', 'files', 'ports', 'network-policy', 'snapshots'], commercialRelation: 'E2B 托管平台；自托管后端另见 E2B infra', oss: ['sdk'] },
+  daytona: { role: 'platform', governance: 'vendor-controlled', deliveries: ['hosted', 'byoc'], commercialRelation: '当前核心闭源；历史 AGPL 版本仍可 fork', oss: ['sdk'] },
+  runloop: { role: 'platform', governance: 'vendor-controlled', deliveries: ['hosted', 'byoc'], commercialRelation: 'Runloop 托管与 BYOC 产品', oss: ['sdk'] },
+  modal: { role: 'platform', governance: 'vendor-controlled', deliveries: ['hosted'], commercialRelation: 'Modal 托管产品', oss: ['sdk'] },
+  blaxel: { role: 'platform', governance: 'vendor-controlled', deliveries: ['hosted'], commercialRelation: 'Blaxel 托管产品；BYOC 未确认', oss: ['sdk'] },
+  codesandbox: { role: 'platform', governance: 'vendor-controlled', deliveries: ['hosted'], commercialRelation: 'CodeSandbox 起源；当前由 Together AI 收购并运营', oss: ['sdk'] },
+  sprites: { role: 'platform', governance: 'vendor-controlled', deliveries: ['hosted'], commercialRelation: 'Fly.io 托管产品；未来本地开源计划未确认', oss: [] },
+  vercel: { role: 'platform', governance: 'vendor-controlled', deliveries: ['hosted'], ecosystem: 'Vercel', commercialRelation: 'Vercel 托管产品', oss: ['sdk'] },
+  cloudflare: { role: 'platform', governance: 'vendor-controlled', deliveries: ['hosted'], ecosystem: 'Cloudflare Workers', commercialRelation: 'Cloudflare 托管产品', oss: ['sdk'] },
+  'cloud-run': { role: 'integrated', governance: 'vendor-controlled', deliveries: ['hosted'], ecosystem: 'Google Cloud', commercialRelation: 'Cloud Run 内嵌执行 runtime', oss: [] },
+  gke: { role: 'integrated', governance: 'vendor-controlled', deliveries: ['hosted'], ecosystem: 'Google Kubernetes Engine', commercialRelation: 'GKE 托管集成；上游 KAS 独立记录', oss: [] },
+  'aws-agentcore': { role: 'integrated', governance: 'vendor-controlled', deliveries: ['hosted'], ecosystem: 'AWS Bedrock AgentCore', commercialRelation: 'AgentCore 内建 code-interpreter runtime', oss: ['sdk'] },
+  'azure-sessions': { role: 'integrated', governance: 'vendor-controlled', deliveries: ['hosted'], ecosystem: 'Microsoft Azure', commercialRelation: '托管 session pool；与 ACA Sandboxes 分开', oss: ['sdk'] },
+  agentbay: { role: 'platform', governance: 'vendor-controlled', deliveries: ['hosted'], ecosystem: 'Alibaba Cloud', commercialRelation: 'Alibaba Cloud 托管产品', oss: ['sdk'] },
+  'baidu-ax': { role: 'platform', governance: 'vendor-controlled', deliveries: ['hosted'], ecosystem: 'Baidu AI Cloud', commercialRelation: '百度智能云托管产品', oss: [] },
+  'openai-containers': { role: 'integrated', governance: 'vendor-controlled', deliveries: ['hosted'], ecosystem: 'OpenAI Responses API', commercialRelation: 'Responses API 内建 shell/container tool', oss: [] },
+}
+
+const addedItems = [
+  { id: 'azure-sandboxes', name: 'Azure Container Apps Sandboxes', initials: 'ACA', owner: 'Microsoft Azure', relation: '一等 SandboxGroup 资源；与 Dynamic Sessions 分开记录。', license: '托管产品', status: 'Preview', isolation: '托管隔离环境；精确边界需继续核实', selfHosted: '否', summary: '提供 OCI 镜像、SDK/API 与独立生命周期的 Azure 托管 SandboxGroup。', source: 'https://learn.microsoft.com/en-us/azure/container-apps/sandboxes-overview', repo: null, role: 'platform', governance: 'vendor-controlled', deliveries: ['hosted'], ecosystem: 'Microsoft Azure', commercialRelation: 'Azure 托管产品', oss: ['sdk'], capabilities: ['api', 'sdk', 'lifecycle', 'commands', 'files', 'network-policy'] },
+  { id: 'langsmith-sandboxes', name: 'LangSmith Sandboxes', initials: 'LS', owner: 'LangChain', relation: '支持托管、BYOC 与 self-hosted offering；自托管不等于完整平台开源。', license: '商业产品；开源表面按组件核验', status: 'Active', isolation: '交付形态相关；需按部署核验', selfHosted: '提供 self-hosted offering', summary: '面向 Agent 评测与执行的 Sandbox 产品族，覆盖托管、客户云与自托管形态。', source: 'https://docs.langchain.com/langsmith/sandboxes', repo: null, role: 'platform', governance: 'vendor-controlled', deliveries: ['hosted', 'byoc', 'self-hosted'], commercialRelation: 'LangChain 商业产品', oss: ['sdk'], capabilities: ['api', 'sdk', 'lifecycle', 'commands', 'files', 'network-policy'] },
+  { id: 'deno-sandbox', name: 'Deno Sandbox', initials: 'DN', owner: 'Deno', relation: 'Deno 提供的托管 Linux microVM Sandbox 服务。', license: '托管产品', status: 'Active', isolation: 'Linux microVM', selfHosted: '否', summary: 'API 驱动的 Linux microVM，提供命令执行、文件与生命周期接口。', source: 'https://docs.deno.com/sandbox/', repo: null, role: 'platform', governance: 'vendor-controlled', deliveries: ['hosted'], commercialRelation: 'Deno 托管产品', oss: ['sdk'], capabilities: ['api', 'sdk', 'lifecycle', 'commands', 'files'] },
+  { id: 'northflank', name: 'Northflank Sandboxes', initials: 'NF', owner: 'Northflank', relation: '面向 Agent 与不可信代码的 Northflank Sandbox 产品。', license: '托管产品', status: 'Active', isolation: 'microVM（厂商描述）', selfHosted: 'BYOC/客户云能力按合同核实', summary: '提供面向 Agent 的 Sandbox SDK、生命周期与隔离执行环境。', source: 'https://northflank.com/docs/v1/application/sandboxes/sandboxes-on-northflank', repo: null, role: 'platform', governance: 'vendor-controlled', deliveries: ['hosted', 'byoc'], commercialRelation: 'Northflank 托管 / BYOC 产品', oss: ['sdk'], capabilities: ['api', 'sdk', 'lifecycle', 'commands', 'files', 'ports'] },
+  { id: 'beam', name: 'Beam Sandboxes', initials: 'BM', owner: 'Beam', relation: '商业托管 offering；底层开源执行引擎另见 Beta9。', license: '托管产品', status: 'Active', isolation: '托管隔离环境', selfHosted: '使用 Beta9 自托管引擎', summary: '提供文件、网络与生命周期 API 的托管 Sandbox 产品。', source: 'https://docs.beam.cloud/v2/sandbox/filesystem', repo: null, role: 'platform', governance: 'commercial-team', deliveries: ['hosted'], commercialRelation: 'Beam 托管产品', oss: ['sdk'], capabilities: ['api', 'sdk', 'lifecycle', 'commands', 'files', 'network-policy'] },
+  { id: 'beta9', name: 'Beta9', initials: 'B9', owner: 'Beam team', relation: '支撑 Beam 的 AGPL 开源后端与执行引擎，可独立自托管。', license: 'AGPL-3.0', status: 'Active', isolation: '取决于自托管 worker 配置', selfHosted: '是', summary: '开源执行引擎与后端，提供 Sandbox 文件、网络和生命周期 API。', source: 'https://github.com/beam-cloud/beta9', repo: 'https://github.com/beam-cloud/beta9', role: 'orchestrator', governance: 'commercial-team', deliveries: ['self-hosted'], commercialRelation: '同一团队运营 Beam Cloud', oss: ['sdk', 'control-plane', 'runtime', 'deployment-stack', 'full-platform'], capabilities: ['api', 'sdk', 'lifecycle', 'scheduler', 'runtime-agent', 'commands', 'files', 'network-policy'] },
+  { id: 'aws-lambda-microvms', name: 'AWS Lambda MicroVMs', initials: 'LVM', owner: 'AWS', relation: '提供镜像、快照与 microVM 生命周期；不是通用 Agent 文件/命令平台。', license: '托管产品', status: 'Preview', isolation: 'microVM', selfHosted: '否', summary: '面向客户 workload 的托管 microVM 生命周期接口，适合作为云厂商内建执行 runtime。', source: 'https://aws.amazon.com/blogs/aws/run-isolated-sandboxes-with-full-lifecycle-control-aws-lambda-introduces-microvms/', repo: null, role: 'integrated', governance: 'vendor-controlled', deliveries: ['hosted'], ecosystem: 'AWS Lambda', commercialRelation: 'AWS 托管产品', oss: [], capabilities: ['api', 'lifecycle', 'snapshots', 'workspace-image'] },
+  { id: 'gemini-enterprise-sandbox', name: 'Gemini Enterprise Sandbox', initials: 'GE', owner: 'Google Cloud', relation: 'Gemini Enterprise Agent Platform 的内建执行环境。', license: '托管产品', status: 'Active', isolation: '托管隔离环境', selfHosted: '否', summary: '支持代码执行、computer use、自定义容器与快照的平台内建 Sandbox。', source: 'https://docs.cloud.google.com/gemini-enterprise-agent-platform/scale/sandbox', repo: null, role: 'integrated', governance: 'vendor-controlled', deliveries: ['hosted'], ecosystem: 'Gemini Enterprise', commercialRelation: 'Google Cloud 托管产品', oss: [], capabilities: ['api', 'lifecycle', 'commands', 'files', 'snapshots', 'workspace-image'] },
+  { id: 'koyeb', name: 'Koyeb Sandboxes', initials: 'KY', owner: 'Koyeb', relation: '具备生命周期、文件、命令与端口接口的托管 Sandbox 产品。', license: '托管产品', status: 'Active', isolation: '托管隔离环境', selfHosted: '否', summary: '通过 SDK/API 管理 Sandbox 生命周期，并提供文件、命令和预览端口。', source: 'https://www.koyeb.com/docs/sandboxes', repo: null, role: 'platform', governance: 'vendor-controlled', deliveries: ['hosted'], commercialRelation: 'Koyeb 托管产品；公司关系需按正式交割公告复核', oss: ['sdk'], capabilities: ['api', 'sdk', 'lifecycle', 'commands', 'files', 'ports'] },
+  { id: 'namespace-devboxes', name: 'Namespace Devboxes', initials: 'NSP', owner: 'Namespace', relation: '面向 Agent 的租约式持久工作站产品。', license: '托管产品', status: 'Active', isolation: '托管 VM / workstation', selfHosted: '否', summary: '提供机器创建、租约、exec、文件、删除与 egress 控制。', source: 'https://namespace.so/docs/devbox/agents', repo: null, role: 'platform', governance: 'vendor-controlled', deliveries: ['hosted'], commercialRelation: 'Namespace 托管产品', oss: ['sdk'], capabilities: ['api', 'sdk', 'lifecycle', 'commands', 'files', 'network-policy'] },
+  { id: 'superserve', name: 'Superserve', initials: 'SS', owner: 'Superserve', relation: '托管生命周期与 MCP/API 能力明确；开源和自托管范围未确认。', license: '托管产品；开源表面未确认', status: 'Active', isolation: '未确认', selfHosted: '未确认', summary: '提供创建、命令、文件、暂停恢复、删除和端口等完整生命周期。', source: 'https://docs.superserve.ai/integrations/mcp', repo: null, role: 'platform', governance: 'vendor-controlled', deliveries: ['hosted'], commercialRelation: 'Superserve 托管产品', oss: [], capabilities: ['api', 'lifecycle', 'commands', 'files', 'ports', 'snapshots'] },
+]
+
+const legacyRole = { platform: 'platform', control: 'orchestrator', runtime: 'runtime' }
+const legacyGovernance = { vendor: 'vendor-controlled', 'vendor-oss': 'vendor-controlled', 'commercial-oss': 'commercial-team', community: 'unknown' }
+const legacyDelivery = { local: 'local', 'self-hosted': 'self-hosted', byoc: 'byoc', saas: 'hosted', 'cloud-native': 'hosted' }
+const substrateIds = new Set(['firecracker', 'kata', 'gvisor', 'bubblewrap'])
+
+const normalizeItem = (item) => {
+  const extra = metadata[item.id] ?? {}
+  const role = extra.role ?? item.role ?? legacyRole[item.layer]
+  return {
+    ...item,
+    ...extra,
+    role,
+    governance: extra.governance ?? item.governance ?? legacyGovernance[item.ownership],
+    deliveries: extra.deliveries ?? item.deliveries ?? [legacyDelivery[item.delivery]],
+    capabilities: extra.capabilities ?? item.capabilities ?? roleDefaults[role],
+    oss: extra.oss ?? item.oss ?? [],
+    ecosystem: extra.ecosystem ?? item.ecosystem ?? null,
+    commercialRelation: extra.commercialRelation ?? item.commercialRelation ?? item.relation,
+    evidenceType: item.repo ? 'official-repository' : 'official-documentation',
+    lastVerifiedAt: '2026-09-01',
+    confidence: extra.confidence ?? 'high',
+  }
+}
+
+export const items = [...legacyItems.filter((item) => !substrateIds.has(item.id)).map(normalizeItem), ...addedItems.map(normalizeItem)]
+
+export const substrates = [
+  ...legacyItems.filter((item) => ['firecracker', 'kata', 'gvisor'].includes(item.id)),
+  { id: 'bubblewrap', name: 'bubblewrap', initials: 'bw', owner: 'containers community', license: 'LGPL-2.0-or-later', isolation: 'Linux namespaces / process policy', summary: 'Linux 进程级 namespace sandbox 原语；不提供 Agent lifecycle 或 fleet。', source: 'https://github.com/containers/bubblewrap', repo: 'https://github.com/containers/bubblewrap' },
+  { id: 'seatbelt', name: 'Apple Seatbelt', initials: 'SB', owner: 'Apple OS capability', license: '操作系统能力', isolation: 'macOS process sandbox policy', summary: 'macOS 进程策略机制；与 bubblewrap 没有共同仓库、治理或许可证。', source: 'https://developer.apple.com/documentation/security/app-sandbox', repo: null },
 ]
 
 export const defaultSelectedId = 'opensandbox'

@@ -1,27 +1,37 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
-import { deliveries, items, layers, ownerships } from '../src/data.js'
+import { capabilities, deliveries, governanceModels, items, ossSurfaces, roles, substrates } from '../src/data.js'
 import { defaultLanguage, itemCopyEn, localizeItems, localizeTaxonomy, uiCopy } from '../src/i18n.js'
 
-test('landscape entries have valid unique coordinates and source evidence', () => {
+test('landscape entries have valid roles, governance, multi-delivery, and evidence', () => {
   const ids = new Set()
-  const ownerIds = new Set(ownerships.map((item) => item.id))
-  const layerIds = new Set(layers.map((item) => item.id))
+  const governanceIds = new Set(governanceModels.map((item) => item.id))
+  const roleIds = new Set(roles.map((item) => item.id))
   const deliveryIds = new Set(deliveries.map((item) => item.id))
+  const capabilityIds = new Set(capabilities.map((item) => item.id))
+  const ossIds = new Set(ossSurfaces.map((item) => item.id))
 
   for (const item of items) {
     assert.ok(!ids.has(item.id), `duplicate id: ${item.id}`)
     ids.add(item.id)
-    assert.ok(ownerIds.has(item.ownership), `invalid ownership: ${item.name}`)
-    assert.ok(layerIds.has(item.layer), `invalid layer: ${item.name}`)
-    assert.ok(deliveryIds.has(item.delivery), `invalid delivery: ${item.name}`)
+    assert.ok(governanceIds.has(item.governance), `invalid governance: ${item.name}`)
+    assert.ok(roleIds.has(item.role), `invalid role: ${item.name}`)
+    assert.ok(item.deliveries.length > 0, `missing delivery: ${item.name}`)
+    assert.ok(item.deliveries.every((id) => deliveryIds.has(id)), `invalid delivery: ${item.name}`)
+    assert.ok(item.capabilities.every((id) => capabilityIds.has(id)), `invalid capability: ${item.name}`)
+    assert.ok(item.oss.every((id) => ossIds.has(id)), `invalid OSS surface: ${item.name}`)
     assert.match(item.source, /^https:\/\//)
+    assert.equal(item.lastVerifiedAt, '2026-09-01')
   }
 })
 
-test('ownership classification covers vendor and open-source governance models', () => {
-  assert.deepEqual(new Set(items.map((item) => item.ownership)), new Set(ownerships.map((item) => item.id)))
+test('governance does not use unknown as a synonym for community governance', () => {
+  assert.deepEqual(new Set(items.map((item) => item.governance)), new Set(governanceModels.map((item) => item.id)))
   assert.ok(items.some((item) => item.origin), 'at least one lineage case is required')
+  assert.ok(items.some((item) => item.governance === 'unknown'))
+  assert.ok(items.some((item) => item.governance === 'foundation-sig'))
+  assert.ok(!items.some((item) => item.role === 'substrate'))
+  assert.deepEqual(new Set(substrates.map((item) => item.id)), new Set(['firecracker', 'kata', 'gvisor', 'bubblewrap', 'seatbelt']))
 })
 
 test('English is the default and every landscape entry has complete English copy', () => {
@@ -33,15 +43,22 @@ test('English is the default and every landscape entry has complete English copy
 
   for (const item of localized) {
     assert.ok(itemCopyEn[item.id], `missing English copy: ${item.id}`)
-    for (const field of ['name', 'owner', 'relation', 'license', 'isolation', 'selfHosted', 'summary']) {
+    for (const field of ['name', 'owner', 'relation', 'commercialRelation', 'license', 'isolation', 'selfHosted', 'summary']) {
       assert.ok(item[field], `missing English ${field}: ${item.id}`)
       assert.doesNotMatch(item[field], /[\u3400-\u9fff]/, `English ${field} contains Chinese text: ${item.id}`)
+    }
+  }
+
+  for (const item of localizeItems(substrates, 'en')) {
+    for (const field of ['name', 'owner', 'license', 'isolation', 'summary']) {
+      assert.ok(item[field], `missing English substrate ${field}: ${item.id}`)
+      assert.doesNotMatch(item[field], /[\u3400-\u9fff]/, `English substrate ${field} contains Chinese text: ${item.id}`)
     }
   }
 })
 
 test('taxonomy labels localize to English without changing stable ids', () => {
-  for (const [entries, category] of [[ownerships, 'ownerships'], [layers, 'layers'], [deliveries, 'deliveries']]) {
+  for (const [entries, category] of [[governanceModels, 'governanceModels'], [roles, 'roles'], [deliveries, 'deliveries'], [capabilities, 'capabilities'], [ossSurfaces, 'ossSurfaces']]) {
     const localized = localizeTaxonomy(entries, category, 'en')
     assert.deepEqual(localized.map((entry) => entry.id), entries.map((entry) => entry.id))
     assert.ok(localized.every((entry) => entry.label && !/[\u3400-\u9fff]/.test(entry.label)))

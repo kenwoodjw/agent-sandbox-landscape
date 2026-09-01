@@ -12,19 +12,32 @@ export const uiCopy = {
     languageSwitcher: 'Switch language',
     researchReport: 'View research report',
     filters: 'Landscape filters',
-    ownership: 'Ownership',
-    layer: 'Layer',
-    ownershipFilter: 'Filter by ownership',
-    layerFilter: 'Filter by technical layer',
+    governance: 'Governance',
+    role: 'Primary role',
+    governanceFilter: 'Filter by governance model',
+    roleFilter: 'Filter by primary role',
+    deliveryFilter: 'Filter by delivery model',
+    themeSwitcher: 'Switch theme',
+    themeLight: 'Light',
+    themeDark: 'Dark',
+    themeSystem: 'Follow system',
     viewDetails: (name) => `View ${name} details`,
-    currentGovernance: 'Current governance / vendor',
+    currentGovernance: 'Current steward / vendor',
+    governanceModel: 'Governance model',
     origin: 'Origin',
-    technicalLayer: 'Technical layer',
+    primaryRole: 'Primary role',
+    implementedLayers: 'Implemented capabilities',
     delivery: 'Delivery model',
+    ecosystem: 'Ecosystem',
+    commercialRelation: 'Commercial relationship',
+    openSourceSurfaces: 'Open-source surfaces',
+    noOpenSourceSurface: 'No verified open-source platform surface',
+    evidence: 'Evidence',
+    confidence: 'Confidence',
     isolation: 'Isolation',
     selfHosted: 'Self-hostable',
     status: 'Status',
-    relationTitle: 'How to read ownership',
+    relationTitle: 'How to read governance',
     relationWithOrigin: 'Record origin separately from current governance',
     relationWithoutOrigin: 'Repository stewardship and commercial product relationship',
     initiatedEvolved: 'initiated / evolved',
@@ -32,11 +45,13 @@ export const uiCopy = {
     officialRepo: 'Official repository',
     primarySource: 'Primary source',
     noResults: 'No matching sandbox',
-    noResultsDescription: 'Try a shorter query or clear the ownership and layer filters.',
+    noResultsDescription: 'Try a shorter query or clear the governance and role filters.',
     clearFilters: 'Clear all filters',
     visible: (count) => `${count} visible`,
-    dataAsOf: 'Data as of 2026-08-30',
+    dataAsOf: 'Verified through 2026-09-01',
     lineageLegend: 'Origin / evolution does not imply current ownership',
+    substratesTitle: 'Isolation substrates / reference',
+    substratesDescription: 'Dependencies used by sandboxes, not Agent-facing providers.',
     entries: 'ENTRIES',
   },
   zh: {
@@ -50,19 +65,32 @@ export const uiCopy = {
     languageSwitcher: '切换语言',
     researchReport: '查看研究报告',
     filters: 'Landscape 筛选器',
-    ownership: '归属',
-    layer: '层级',
-    ownershipFilter: '按归属筛选',
-    layerFilter: '按技术层级筛选',
+    governance: '治理',
+    role: '主要角色',
+    governanceFilter: '按治理模型筛选',
+    roleFilter: '按主要角色筛选',
+    deliveryFilter: '按交付方式筛选',
+    themeSwitcher: '切换主题',
+    themeLight: '浅色',
+    themeDark: '深色',
+    themeSystem: '跟随系统',
     viewDetails: (name) => `查看 ${name} 详情`,
-    currentGovernance: '当前治理 / 厂商',
+    currentGovernance: '当前维护者 / 厂商',
+    governanceModel: '治理模型',
     origin: '起源',
-    technicalLayer: '技术层级',
+    primaryRole: '主要角色',
+    implementedLayers: '实现能力',
     delivery: '交付方式',
+    ecosystem: '生态',
+    commercialRelation: '商业关系',
+    openSourceSurfaces: '开源表面',
+    noOpenSourceSurface: '没有已确认的开源平台表面',
+    evidence: '证据',
+    confidence: '置信度',
     isolation: '隔离',
     selfHosted: '可自托管',
     status: '状态',
-    relationTitle: '归属关系怎么读',
+    relationTitle: '治理关系怎么读',
     relationWithOrigin: '起源与当前治理需要分开记录',
     relationWithoutOrigin: '仓库维护与商业产品关系',
     initiatedEvolved: '发起 / 演化',
@@ -70,35 +98,47 @@ export const uiCopy = {
     officialRepo: '官方仓库',
     primarySource: '一手来源',
     noResults: '没有匹配的 Sandbox',
-    noResultsDescription: '尝试缩短关键词，或清除归属与层级筛选。',
+    noResultsDescription: '尝试缩短关键词，或清除治理与主要角色筛选。',
     clearFilters: '清除全部筛选',
     visible: (count) => `${count} 个可见`,
-    dataAsOf: '数据截至 2026-08-30',
+    dataAsOf: '核验截至 2026-09-01',
     lineageLegend: '起源 / 演化，不代表当前归属',
+    substratesTitle: '隔离底座 / 参考',
+    substratesDescription: '被 Sandbox 使用的依赖，不是面向 Agent 的 provider。',
     entries: '条目',
   },
 }
 
 export const taxonomyCopy = {
   en: {
-    ownerships: {
-      vendor: { label: 'Vendor product', short: 'Commercial', description: 'Managed product or closed control plane; an open-source SDK does not make the platform open source.' },
-      'vendor-oss': { label: 'Vendor-maintained OSS', short: 'Vendor OSS', description: 'The code is open source, while the repository and primary maintenance remain with a vendor engineering organization.' },
-      'commercial-oss': { label: 'Commercial-team OSS', short: 'Team OSS', description: 'A commercial team offers cloud services, enterprise features, or support around the open-source project.' },
-      community: { label: 'Community / independent', short: 'Community', description: 'Governed by a foundation, SIG, independent organization, or an entity not verified by primary sources.' },
+    governanceModels: {
+      'vendor-controlled': { label: 'Vendor-controlled', short: 'Vendor', description: 'A vendor controls the product or project direction; an open-source SDK does not make the full platform open source.' },
+      'commercial-team': { label: 'Commercial-team governed', short: 'Team', description: 'A commercial team maintains the project and may offer hosting, enterprise features, or support.' },
+      'project-maintainer': { label: 'Project-maintainer governed', short: 'Maintainers', description: 'Public maintainer rules govern technical decisions without implying a neutral foundation or known legal owner.' },
+      'foundation-sig': { label: 'Foundation / SIG', short: 'Foundation', description: 'Governed by a public foundation, SIG, or formal community body.' },
+      unknown: { label: 'Unverified', short: 'Unverified', description: 'The repository or brand is known, but formal governance, legal ownership, or control lacks primary evidence.' },
     },
-    layers: {
-      platform: { label: 'Agent-facing platform', filterLabel: 'Full platform', note: 'Commands, files, ports, snapshots, and Agent SDKs' },
-      control: { label: 'Lifecycle control plane', filterLabel: 'Control plane', note: 'Creation, scheduling, pooling, policy, and reclamation' },
-      runtime: { label: 'Execution runtime', filterLabel: 'Runtime / SDK', note: 'Local or embedded execution environment and policy layer' },
-      substrate: { label: 'Isolation substrate', filterLabel: 'Isolation substrate', note: 'A lower-level boundary rather than a complete sandbox platform' },
+    roles: {
+      platform: { label: 'Agent-facing platform', filterLabel: 'Platform', note: 'User-facing lifecycle and programmable execution environment' },
+      orchestrator: { label: 'Lifecycle orchestrator / control plane', filterLabel: 'Orchestrator', note: 'Scheduling, pooling, routing, policy, and lifecycle control' },
+      runtime: { label: 'Execution runtime', filterLabel: 'Runtime', note: 'Process, command, file, and network execution inside one environment' },
+      appliance: { label: 'Data-plane image', filterLabel: 'Image', note: 'Preassembled workspace image or sidecars; not automatically a security boundary' },
+      integrated: { label: 'Integrated vendor execution', filterLabel: 'Integrated', note: 'Managed execution embedded in a model, Agent, or cloud platform' },
     },
     deliveries: {
       local: { label: 'Local / embedded' },
       'self-hosted': { label: 'Self-hosted' },
       byoc: { label: 'BYOC' },
-      saas: { label: 'Managed SaaS' },
-      'cloud-native': { label: 'Cloud-native' },
+      hosted: { label: 'Vendor-hosted' },
+    },
+    capabilities: {
+      api: { label: 'API' }, sdk: { label: 'SDK' }, lifecycle: { label: 'Lifecycle' }, scheduler: { label: 'Scheduling / pooling' },
+      'runtime-agent': { label: 'Runtime agent' }, commands: { label: 'Commands' }, files: { label: 'Files' }, ports: { label: 'Ports / previews' },
+      'network-policy': { label: 'Network policy' }, snapshots: { label: 'Snapshots' }, 'workspace-image': { label: 'Workspace image' }, observability: { label: 'Observability' },
+    },
+    ossSurfaces: {
+      sdk: { label: 'SDK' }, protocol: { label: 'Protocol / spec' }, 'control-plane': { label: 'Control plane' }, runtime: { label: 'Runtime' },
+      'data-plane-image': { label: 'Data-plane image' }, 'deployment-stack': { label: 'Deployment stack' }, 'full-platform': { label: 'Full platform' },
     },
   },
 }
@@ -110,12 +150,12 @@ export const itemCopyEn = {
     summary: 'Local microVMs, networking, and credential brokering for coding agents. Direct mounts write to the real workspace by default.',
   },
   boxlite: {
-    owner: 'BoxLite team', relation: 'An Apache-2.0 open-source runtime backed by a commercial team.', selfHosted: 'Yes',
-    summary: 'An embeddable, cross-platform microVM library with OCI images, snapshots, and forks.',
+    owner: 'BoxLite team', relation: 'The open-source runtime/server/deployment stack is paired with BoxLite Cloud.', selfHosted: 'Local, customer-operated, and hosted options',
+    summary: 'An embeddable cross-platform microVM runtime with a REST server, OCI images, snapshots, forks, and a hosted Cloud offering.',
   },
   microsandbox: {
-    owner: 'SuperRad GitHub organization', relation: 'The maintaining organization is clear; an independent legal entity is not confirmed by governance documents.', selfHosted: 'Yes',
-    summary: 'A local-first SDK/CLI microVM runtime for desktop agents, CI, and embedded use cases.',
+    owner: 'SuperRad GitHub organization', relation: 'The open-source runtime is paired with a Cloud private beta; BYOC is under evaluation.', selfHosted: 'Local; Cloud private beta',
+    summary: 'A local-first SDK/CLI microVM runtime for desktop agents, CI, embedded use, and an emerging hosted product.',
   },
   quicksand: {
     relation: 'An open-source project maintained by Microsoft; it is not the open-source implementation of Azure Dynamic Sessions.', selfHosted: 'Yes',
@@ -137,7 +177,7 @@ export const itemCopyEn = {
   'k8s-agent-sandbox': {
     relation: 'A Kubernetes community SIG project. Google is a major contributor and productization partner but does not exclusively own upstream.',
     isolation: 'Determined by RuntimeClass', selfHosted: 'Yes',
-    summary: 'Provides Sandbox CRDs, Claims, Templates, and WarmPools; it is not a complete command-and-file platform.',
+    summary: 'An upstream lifecycle orchestrator with CRDs, pools, routing, Python/Go SDKs, commands, files, and MCP; isolation remains delegated to RuntimeClass.',
   },
   'agent-substrate': {
     origin: 'Initiated by a Google team', relation: 'Publicly initiated by a Google team; the README explicitly says it is not an officially supported Google product.', selfHosted: 'Yes',
@@ -145,7 +185,7 @@ export const itemCopyEn = {
   },
   'e2b-infra': {
     relation: 'Vendor-maintained open-source infrastructure for E2B Cloud; self-hosting carries a substantial operations burden.', selfHosted: 'Yes',
-    summary: 'Deployable E2B-style templates, orchestration, and Firecracker execution infrastructure.',
+    summary: 'A deployable open backend spanning API, control plane, workers/runtime, templates, and Firecracker data plane.',
   },
   sandbox0: {
     relation: 'A commercial team maintains the open-source control plane and also offers Sandbox0 Cloud.', isolation: 'runc / gVisor, depending on configuration', selfHosted: 'Yes',
@@ -153,7 +193,7 @@ export const itemCopyEn = {
   },
   'agent-sandbox-org': {
     relation: 'The repository organization is verifiable; the legal entity behind it is not confirmed by primary sources.', selfHosted: 'Yes',
-    summary: 'E2B-compatible REST/MCP APIs and a Kubernetes lifecycle; isolation strength depends on RuntimeClass.',
+    summary: 'A self-hosted platform with E2B-compatible APIs/SDKs, code, browser, desktop, shell, lifecycle, and UI; governance remains unverified.',
   },
   scitix: {
     relation: 'The maintaining organization is clear, while commercial and governance information remains limited.', isolation: 'Container; microVM not yet implemented', selfHosted: 'Yes',
@@ -169,7 +209,7 @@ export const itemCopyEn = {
   },
   openshell: {
     relation: 'An open-source Agent runtime and policy engine maintained directly by NVIDIA.', isolation: 'Multiple drivers: container / microVM / Kubernetes', selfHosted: 'Yes',
-    summary: 'A gateway and policy engine covering network, file, process, and inference policies; driver isolation strength varies.',
+    summary: 'A cross-layer stack with CLI/SDK, Gateway control plane, Supervisor runtime, and local or Kubernetes delivery.',
   },
   e2b: {
     relation: 'A commercial managed platform with a separate Apache-2.0 infrastructure repository.', license: 'Closed platform; Apache-2.0 infrastructure', selfHosted: 'Possible with the open-source infrastructure',
@@ -192,11 +232,11 @@ export const itemCopyEn = {
     summary: 'Standby, process/file APIs, MCP, volumes, firewall controls, and fixed egress IPs.',
   },
   codesandbox: {
-    relation: 'The TypeScript SDK is MIT licensed; that does not make the managed microVM platform open source.', license: 'MIT SDK; closed platform', selfHosted: 'No',
+    relation: 'Originated at CodeSandbox and now owned/operated by Together AI; the MIT SDK is distinct from the closed hosted platform.', license: 'MIT SDK; closed platform', selfHosted: 'No',
     summary: 'Supports hibernation, forks, memory snapshots, Git persistence, and preview URLs.',
   },
   sprites: {
-    relation: 'The managed platform is closed source. A future local open-source runtime has been mentioned, but is not currently self-hostable.', license: 'Managed product', isolation: 'Persistent Linux VM', selfHosted: 'No',
+    relation: 'A closed managed platform. The previous claim about a future local open-source runtime is now marked unverified.', license: 'Managed product', isolation: 'Persistent Linux VM', selfHosted: 'No',
     summary: 'Durable root filesystems, sleep/wake, checkpoint/restore, drive forks, and Connectors.',
   },
   vercel: {
@@ -235,6 +275,50 @@ export const itemCopyEn = {
     relation: 'A managed capability coupling models, orchestration, tools, and runtime rather than a neutral self-hosted API.', license: 'Managed product', isolation: 'Isolated container + sidecar egress proxy', selfHosted: 'No',
     summary: 'A shell/filesystem/SQLite environment inside the Responses API with domain allowlists and outbound credential injection.',
   },
+  'azure-sandboxes': {
+    relation: 'A first-class SandboxGroup resource recorded separately from Dynamic Sessions.', license: 'Managed product', isolation: 'Managed isolation; exact boundary needs further verification', selfHosted: 'No',
+    summary: 'An Azure-managed SandboxGroup with OCI images, SDK/API access, and an independent lifecycle.',
+  },
+  'langsmith-sandboxes': {
+    relation: 'Available as managed, BYOC, and self-hosted offerings; self-hosted does not imply that the full platform is open source.', license: 'Commercial product; verify licenses by component', isolation: 'Depends on delivery; verify per deployment', selfHosted: 'Self-hosted offering available',
+    summary: 'A sandbox product family for Agent evaluation and execution across hosted, customer-cloud, and self-hosted delivery.',
+  },
+  'deno-sandbox': {
+    relation: 'A managed Linux microVM sandbox service operated by Deno.', license: 'Managed product', selfHosted: 'No',
+    summary: 'API-driven Linux microVMs with command, file, and lifecycle interfaces.',
+  },
+  northflank: {
+    relation: 'A Northflank sandbox product for Agents and untrusted code.', license: 'Managed product', isolation: 'microVM (vendor description)', selfHosted: 'Verify BYOC/customer-cloud terms',
+    summary: 'An Agent-oriented sandbox SDK with lifecycle management and isolated execution.',
+  },
+  beam: {
+    relation: 'The commercial hosted offering; its open-source execution engine is recorded separately as Beta9.', license: 'Managed product', isolation: 'Managed isolated environment', selfHosted: 'Use the Beta9 self-hosted engine',
+    summary: 'A managed sandbox with filesystem, networking, and lifecycle APIs.',
+  },
+  beta9: {
+    owner: 'Beam team', relation: 'The AGPL open-source backend and execution engine behind Beam, available for self-hosting.', isolation: 'Depends on self-hosted worker configuration', selfHosted: 'Yes',
+    summary: 'An open execution engine and backend with sandbox filesystem, networking, and lifecycle APIs.',
+  },
+  'aws-lambda-microvms': {
+    relation: 'Provides image, snapshot, and microVM lifecycle APIs rather than a general Agent command-and-file platform.', license: 'Managed product', selfHosted: 'No',
+    summary: 'A managed microVM lifecycle runtime for customer workloads, grouped with integrated cloud execution environments.',
+  },
+  'gemini-enterprise-sandbox': {
+    relation: 'An integrated execution environment inside Gemini Enterprise Agent Platform.', license: 'Managed product', isolation: 'Managed isolated environment', selfHosted: 'No',
+    summary: 'Integrated code execution, computer use, custom containers, and snapshots.',
+  },
+  koyeb: {
+    relation: 'A managed sandbox with lifecycle, file, command, and port interfaces.', license: 'Managed product', isolation: 'Managed isolated environment', selfHosted: 'No',
+    summary: 'SDK/API-driven sandbox lifecycle with files, commands, and preview ports.',
+  },
+  'namespace-devboxes': {
+    relation: 'A leased, persistent Agent workstation product.', license: 'Managed product', isolation: 'Managed VM / workstation', selfHosted: 'No',
+    summary: 'Machine creation, leases, exec, files, deletion, and egress controls for Agents.',
+  },
+  superserve: {
+    relation: 'Managed lifecycle and MCP/API capabilities are verified; open-source and self-hosted scope remain unverified.', license: 'Managed product; open-source surfaces unverified', isolation: 'Unverified', selfHosted: 'Unverified',
+    summary: 'Creation, commands, files, pause/resume, deletion, and ports across a full managed lifecycle.',
+  },
   firecracker: {
     relation: 'An open-source microVM VMM maintained by AWS; it is an isolation substrate, not an Agent Sandbox platform.', selfHosted: 'Yes',
     summary: 'Provides a VMM, minimal device model, and jailer, but no Agent API, image service, scheduler, policy, or reclamation control plane.',
@@ -248,8 +332,12 @@ export const itemCopyEn = {
     summary: 'Reduces direct workload contact with the host kernel and is often used for high-density container isolation.',
   },
   bubblewrap: {
-    owner: 'Open-source community / Apple OS capabilities', relation: 'OS-level process sandbox primitives wrapped by higher-level runtimes such as SRT.', license: 'Mixed', selfHosted: 'Local',
-    summary: 'Local process controls for files, syscalls, and networking; no independent kernel or multi-tenant fleet.',
+    owner: 'containers community', relation: 'A Linux process sandbox primitive wrapped by higher-level runtimes such as SRT.', license: 'LGPL-2.0-or-later', isolation: 'Linux namespaces / process policy', selfHosted: 'Local',
+    summary: 'A Linux namespace sandbox primitive with no Agent lifecycle, independent kernel, or multi-tenant fleet.',
+  },
+  seatbelt: {
+    owner: 'Apple OS capability', relation: 'A macOS process-policy mechanism with no shared repository, governance, or license relationship to bubblewrap.', license: 'Operating-system capability', isolation: 'macOS process sandbox policy',
+    summary: 'A macOS process sandbox mechanism consumed by higher-level runtimes; it is not an Agent-facing provider.',
   },
 }
 
@@ -260,5 +348,8 @@ export function localizeTaxonomy(entries, category, language) {
 
 export function localizeItems(items, language) {
   if (language === 'zh') return items
-  return items.map((item) => ({ ...item, ...itemCopyEn[item.id] }))
+  return items.map((item) => {
+    const translated = itemCopyEn[item.id] ?? {}
+    return { ...item, ...translated, commercialRelation: translated.commercialRelation ?? translated.relation ?? item.commercialRelation }
+  })
 }
