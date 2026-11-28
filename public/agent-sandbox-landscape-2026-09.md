@@ -1,6 +1,7 @@
 # Agent Sandbox Landscape — September 2026 methodology update
 
-**Verified through:** 2026-09-01  
+**Baseline verification date** is 2026-09-01.
+
 **Evidence priority:** official governance files, official repositories and licenses, official product documentation, then vendor announcements.
 
 This update incorporates an independent ChatGPT Pro review of the public landscape and repository. The review was used as a research checklist, not as a substitute for primary evidence. Entries continue to link to the official source used for their current classification.
@@ -74,6 +75,14 @@ Firecracker, Kata Containers, gVisor, bubblewrap, and Apple Seatbelt provide iso
 - Koyeb Sandboxes
 - Namespace Devboxes
 - Superserve
+
+## November 28, 2026 coverage additions
+
+- **Tencent Cloud Agent Sandbox (AGS)** is a managed platform with E2B-compatible interfaces and code, browser, desktop, and GPU sandbox types. Tencent Cloud began commercial billing in July 2026. [Product overview](https://cloud.tencent.com/document/product/1814/123811) · [Billing and desktop FAQ](https://cloud.tencent.com/document/faq/1814/123828) · [GPU sandbox guide](https://cloud.tencent.com/document/product/1814/141050)
+- **Volcengine veFaaS Cloud Sandbox** is a managed platform with API-driven lifecycle management and optional envd integration for E2B compatibility. The service had sandbox instance APIs by June 2026. [Service overview](https://docs.volcengine.com/docs/vefaas/overview-of-cloud-sandbox?lang=zh) · [API release history](https://docs.volcengine.com/docs/vefaas/api-release-notes?lang=zh) · [E2B compatibility](https://docs.volcengine.com/docs/vefaas/e2b-compatibility-instructions?lang=zh)
+- **Volcengine VCI Agent Sandbox** is a VKE and VCI integration of the upstream Kubernetes Agent Sandbox project. VCI uses Kata Containers for VM-level isolation, and the integration offers warm pools, snapshots, and optional E2B-compatible access. [Integration overview](https://docs.volcengine.com/docs/vke/vci-agent-sandbox-feature-introduction?lang=zh) · [Lifecycle and isolation](https://docs.volcengine.com/docs/vke/vci-agent-sandbox-lifecycle-management?lang=zh)
+- **OpenKruise Agents** is an Apache-2.0 lifecycle orchestrator under the CNCF OpenKruise project. It supports self-hosting on Kubernetes and exposes Kubernetes and E2B-compatible interfaces. [Architecture](https://openkruise.io/kruiseagents/architecture) · [Repository and license](https://github.com/openkruise/agents) · [CNCF project update](https://www.cncf.io/blog/2026/11/03/openkruise-agents-v0-6-0-leaping-ahead-in-agent-sandbox-security-and-automation/)
+- **nono** is an Apache-2.0 local execution runtime maintained by nolabs and community contributors. It applies process restrictions using Landlock on Linux and Seatbelt on macOS. [OS sandbox design](https://nono.sh/os-sandbox) · [Repository and license](https://github.com/nolabs-ai/nono) · [nolabs project page](https://nolabs.ai/)
 
 ## Remaining verification work
 

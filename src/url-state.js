@@ -9,6 +9,7 @@ const allowed = {
 }
 
 const itemIds = items.map((item) => item.id)
+export const resultsSectionId = 'sandbox-results'
 
 const pick = (params, key, fallback) => {
   const value = params.get(key)
@@ -30,9 +31,9 @@ export function readUrlState(defaults) {
   }
 }
 
-export function writeUrlState(state, defaults) {
+export function writeUrlState(state, defaults, extraParams) {
   if (typeof window === 'undefined') return
-  const params = new URLSearchParams()
+  const params = new URLSearchParams(extraParams)
   if (state.view !== defaults.view) params.set('view', state.view)
   if (state.language !== defaults.language) params.set('lang', state.language)
   if (state.governanceFilter !== 'all') params.set('governance', state.governanceFilter)
@@ -41,7 +42,10 @@ export function writeUrlState(state, defaults) {
   if (state.query.trim()) params.set('q', state.query.trim())
 
   const search = params.toString()
-  const url = `${window.location.pathname}${search ? `?${search}` : ''}${state.selectedId ? `#${state.selectedId}` : ''}`
+  const currentHash = window.location.hash
+  const resultsHash = `#${resultsSectionId}`
+  const hash = state.selectedId ? `#${state.selectedId}` : currentHash === resultsHash ? resultsHash : ''
+  const url = `${window.location.pathname}${search ? `?${search}` : ''}${hash}`
   if (url !== `${window.location.pathname}${window.location.search}${window.location.hash}`) {
     window.history.replaceState(null, '', url)
   }

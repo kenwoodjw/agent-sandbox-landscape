@@ -2,6 +2,7 @@
 
 An evidence-backed Agent Sandbox landscape for AI infrastructure and platform teams. English is the default interface language, with a built-in switch to Chinese.
 
+- **Architecture Atlas** opens the directory with a clickable distribution of projects by role.
 - **Grid** quickly scans every commercial product and open-source project.
 - **Card** compares project summaries, technical layers, and delivery models.
 
@@ -18,7 +19,7 @@ Firecracker, Kata Containers, gVisor, bubblewrap, and Apple Seatbelt are kept in
 
 Project marks are local snapshots of official GitHub organization avatars or official documentation favicons. They are used only for identification; all trademarks remain with their respective owners. Initials remain as an automatic fallback if an asset cannot load.
 
-The dataset is verified through 2026-09-01. Every detail panel links to an official repository or primary source. The current methodology and change notes are in [`public/agent-sandbox-landscape-2026-09.md`](public/agent-sandbox-landscape-2026-09.md); the original August research remains available for provenance.
+The September baseline was verified through 2026-09-01. Each detail panel shows its own verification date and links to an official repository or primary source. The [methodology and coverage notes](public/agent-sandbox-landscape-2026-09.md) document the baseline and the five projects added on 2026-11-28. The [August research](public/agent-sandbox-landscape-2026-08.md) records the initial landscape.
 
 **Live demo:** [agent-sandbox-landscape.vercel.app](https://agent-sandbox-landscape.vercel.app)
 

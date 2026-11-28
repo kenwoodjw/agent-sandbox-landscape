@@ -12,10 +12,11 @@ export function resolveTheme(theme) {
   return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'
 }
 
-export function applyTheme(theme) {
+export function applyTheme(theme, persist = true) {
   const resolved = resolveTheme(theme)
   document.documentElement.classList.toggle('dark', resolved === 'dark')
   document.documentElement.style.colorScheme = resolved
+  if (!persist) return
   try {
     window.localStorage?.setItem(themeStorageKey, theme)
   } catch {

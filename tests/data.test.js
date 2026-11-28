@@ -22,7 +22,10 @@ test('landscape entries have valid roles, governance, multi-delivery, and eviden
     assert.ok(item.capabilities.every((id) => capabilityIds.has(id)), `invalid capability: ${item.name}`)
     assert.ok(item.oss.every((id) => ossIds.has(id)), `invalid OSS surface: ${item.name}`)
     assert.match(item.source, /^https:\/\//)
-    assert.equal(item.lastVerifiedAt, '2026-09-01')
+    assert.match(item.lastVerifiedAt, /^\d{4}-\d{2}-\d{2}$/)
+    const verificationDate = new Date(item.lastVerifiedAt)
+    assert.ok(Number.isFinite(verificationDate.getTime()), `invalid verification date: ${item.name}`)
+    assert.equal(verificationDate.toISOString().slice(0, 10), item.lastVerifiedAt)
   }
 })
 
