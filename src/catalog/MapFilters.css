@@ -1,0 +1,48 @@
+.chooser-backdrop { position: fixed; inset: 0; z-index: 60; background: rgb(12 14 21 / 40%); backdrop-filter: blur(3px); }
+.chooser {
+  position: fixed;
+  inset: 50% auto auto 50%;
+  transform: translate(-50%, -50%);
+  z-index: 61;
+  width: min(480px, calc(100vw - 36px));
+  max-height: 90dvh;
+  background: var(--panel);
+  color: var(--ink);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  box-shadow: 0 18px 56px rgb(var(--shadow) / .2);
+  display: flex;
+  flex-direction: column;
+  font-size: 14px;
+}
+.chooser-body { padding: 26px; overflow-y: auto; overscroll-behavior: contain; }
+.chooser h2 { margin-right: 20px; font-size: 23px; font-weight: 680; letter-spacing: -.025em; line-height: 1.36; outline: none; }
+.chooser button, .chooser footer { display: flex; align-items: center; gap: 8px; }
+.chooser button { font-weight: 550; min-height: 40px; border-radius: 8px; }
+.chooser svg { flex-shrink: 0; }
+.chooser-close { position: absolute; top: 12px; right: 12px; width: 40px; justify-content: center; color: var(--faint); }
+.chooser-close:hover { color: var(--ink); background: var(--neutral); }
+.chooser footer button:first-child:hover { color: var(--accent-ink); text-decoration: underline; text-underline-offset: 3px; }
+.chooser-note { margin-top: 10px; font-size: 13px; color: var(--faint); line-height: 1.55; overflow-wrap: anywhere; }
+.chooser-fields { display: grid; gap: 14px; margin-top: 19px; }
+.chooser-fields label { display: grid; grid-template-columns: minmax(80px, 28%) 1fr; align-items: center; gap: 8px; font-weight: 550; }
+.chooser-fields select {
+  padding: 0 8px; border-radius: 8px; border: 1px solid var(--search-line); height: 44px;
+  width: 100%; min-width: 0; color: var(--ink); background: var(--panel); font-weight: 460; text-overflow: ellipsis;
+}
+.chooser footer { justify-content: space-between; border-top: 1px solid var(--line); padding: 16px 26px; }
+.chooser-apply { background: var(--accent-ink); color: var(--panel); padding-inline: 18px; }
+.chooser-apply:hover { background: color-mix(in srgb, var(--accent-ink) 84%, var(--ink)); }
+@media (max-width: 560px) {
+  .chooser { width: 100%; inset: auto 0 0; transform: none; border-radius: 18px 18px 0 0; padding-bottom: env(safe-area-inset-bottom); max-height: 94dvh; }
+  .chooser-body { padding: 22px 18px; }
+  .chooser h2 { font-size: 21px; }
+  .chooser footer { padding: 12px 18px; }
+  .chooser-fields select { font-size: 16px; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .chooser { transition: opacity .16s ease-out, translate .18s ease-out; }
+  .chooser-backdrop { transition: opacity .16s; }
+  .chooser[data-starting-style], .chooser[data-ending-style] { translate: 0 8px; opacity: 0; }
+  .chooser-backdrop[data-starting-style], .chooser-backdrop[data-ending-style] { opacity: 0; }
+}

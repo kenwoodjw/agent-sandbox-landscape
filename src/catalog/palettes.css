@@ -1,0 +1,74 @@
+/* Swatches and the page use the same color definitions. Keep text and artwork separate. */
+:root[data-design="explore"]:not([data-palette]),
+[data-palette="cobalt"] {
+  --tone: #2455d5;
+  --bright: #9ab8ff;
+  --brand: #386bfa;
+  --carbon: #141924;
+  --canvas: #f7f8fa;
+}
+[data-palette="ember"] {
+  --tone: #ac4016;
+  --bright: #ffae83;
+  --brand: #ed622b;
+  --carbon: #241f1c;
+  --canvas: #f8f7f4;
+}
+[data-palette="iris"] {
+  --tone: #6241be;
+  --bright: #bfabff;
+  --brand: #8056ed;
+  --carbon: #1b1926;
+  --canvas: #f7f7fb;
+}
+[data-palette="berry"] {
+  --tone: #a12c55;
+  --bright: #ff9fbc;
+  --brand: #d83b6a;
+  --carbon: #271b21;
+  --canvas: #faf7f8;
+}
+[data-palette="graphite"] {
+  --tone: #292b30;
+  --bright: #e0e2e7;
+  --brand: #494c53;
+  --carbon: #16171a;
+  --canvas: #f6f6f7;
+}
+
+:root[data-design="explore"] {
+  --paper: var(--canvas);
+  --panel: #fff;
+  --ink: var(--carbon);
+  --faint: color-mix(in srgb, var(--carbon) 69%, #fff);
+  --accent-ink: var(--tone);
+  --tint: color-mix(in srgb, var(--brand) 9%, var(--panel));
+  --line: color-mix(in srgb, var(--ink) 13%, var(--panel));
+  --neutral: color-mix(in srgb, var(--ink) 5%, var(--panel));
+  --hairline: color-mix(in srgb, var(--ink) 8%, var(--panel));
+  --search-line: color-mix(in srgb, var(--ink) 23%, var(--panel));
+  --shadow: 25 25 30;
+  --muted: var(--neutral);
+  --secondary: var(--neutral);
+  --card-foreground: var(--ink);
+  --popover-foreground: var(--ink);
+  --owner-vendor-oss: var(--accent-ink);
+  --owner-vendor-oss-soft: var(--tint);
+  --brand-light: color-mix(in srgb, var(--brand) 62%, white);
+  --brand-deep: color-mix(in srgb, var(--tone) 88%, black);
+}
+:root[data-design="explore"].dark {
+  --paper: color-mix(in srgb, var(--carbon) 58%, #060607);
+  --panel: color-mix(in srgb, var(--carbon) 68%, #29292b);
+  --ink: var(--canvas);
+  --line: color-mix(in srgb, var(--ink) 14%, var(--panel));
+  --faint: color-mix(in srgb, var(--ink) 74%, var(--panel));
+  --accent-ink: var(--bright);
+  --tint: color-mix(in srgb, var(--brand) 21%, var(--panel));
+  --neutral: color-mix(in srgb, var(--ink) 7%, var(--panel));
+  --shadow: 0 0 0;
+}
+[data-design="explore"] ::selection {
+  background: color-mix(in srgb, var(--accent-ink) 25%, var(--panel));
+  color: var(--ink);
+}

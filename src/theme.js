@@ -1,5 +1,13 @@
 export const themeOptions = ['light', 'dark', 'system']
 export const themeStorageKey = 'asl-theme'
+export const defaultPalette = 'cobalt'
+export const palettes = [
+  { id: defaultPalette, zh: '钴蓝', en: 'Cobalt' },
+  { id: 'ember', zh: '陶土橙', en: 'Terracotta' },
+  { id: 'iris', zh: '鸢尾紫', en: 'Iris' },
+  { id: 'berry', zh: '莓果红', en: 'Berry' },
+  { id: 'graphite', zh: '石墨黑', en: 'Graphite' },
+]
 
 export function readTheme() {
   if (typeof window === 'undefined') return 'system'

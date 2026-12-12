@@ -2,9 +2,13 @@
 
 An evidence-backed Agent Sandbox landscape for AI infrastructure and platform teams. English is the default interface language, with a built-in switch to Chinese.
 
-- **Architecture Atlas** opens the directory with a clickable distribution of projects by role.
-- **Grid** quickly scans every commercial product and open-source project.
-- **Card** compares project summaries, technical layers, and delivery models.
+- **Map** groups projects by architecture role. Switch to *Governance* to see who directs each project. Each project appears once per view. The isolation technologies below the map are separate from the project count.
+- **Explore a group** by clicking its heading to see full project names and owners. Select *Show full map* to restore the overview. On small screens, *Show names* adds labels to the logos.
+- **GitHub** icons open the linked repository in a new tab. Some projects link to an SDK or upstream component. Select the logo or name for project details and other sources.
+- **Search** in English or Chinese. Combine keywords with filters for role, location, features, governance, or open-source components.
+- **Cards and list** offer alternate ways to browse. Open a project in any view to inspect its capabilities and sources.
+- **Compare** puts two to four projects side by side. Add projects from their details, cards, or list rows. Choose *Differences only* to hide matching rows. The page URL keeps your grouping, filters, and selected projects.
+- **Appearance** offers light, dark, and system modes. Choose Cobalt, Terracotta, Iris, Berry, or Graphite. The URL includes your chosen accent color so you can share the same view.
 
 The September 2026 model avoids treating products as a single, mutually exclusive “layer.” Each entry now records:
 
@@ -23,7 +27,7 @@ The September baseline was verified through 2026-09-01. Each detail panel shows 
 
 **Live demo:** [agent-sandbox-landscape.vercel.app](https://agent-sandbox-landscape.vercel.app)
 
-![Agent Sandbox Landscape Grid](qa-captures/desktop-final.png)
+![Agent Sandbox Landscape in Explore view](qa-captures/explore-home.png)
 
 ## Run locally
 

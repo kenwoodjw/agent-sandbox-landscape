@@ -29,6 +29,18 @@ test('landscape entries have valid roles, governance, multi-delivery, and eviden
   }
 })
 
+test('GitHub shortcuts point to repository roots and retain the same target in both languages', () => {
+  const entries = [...items, ...substrates]
+  const localized = localizeItems(entries, 'en')
+  for (const [index, item] of entries.entries()) {
+    assert.equal(localized[index].repo, item.repo)
+    if (item.repo) assert.match(item.repo, /^https:\/\/github\.com\/[\w.-]+\/[\w.-]+\/?$/, item.name)
+  }
+  const repository = id => items.find(item => item.id === id).repo
+  assert.equal(repository('e2b'), 'https://github.com/e2b-dev/E2B')
+  assert.equal(repository('e2b-infra'), 'https://github.com/e2b-dev/runtime')
+})
+
 test('governance does not use unknown as a synonym for community governance', () => {
   assert.deepEqual(new Set(items.map((item) => item.governance)), new Set(governanceModels.map((item) => item.id)))
   assert.ok(items.some((item) => item.origin), 'at least one lineage case is required')

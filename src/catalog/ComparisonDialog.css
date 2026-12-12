@@ -1,0 +1,153 @@
+.compare-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  background: rgb(13 19 32 / .48);
+}
+.compare-dialog {
+  --stub: 148px;
+  --column: 180px;
+  position: fixed;
+  z-index: 61;
+  inset: 50% auto auto 50%;
+  transform: translate(-50%, -50%);
+  display: flex;
+  flex-direction: column;
+  width: min(calc(100% - 48px), calc(var(--stub) + var(--projects) * 305px));
+  max-height: calc(100dvh - 64px);
+  background: var(--panel);
+  color: var(--ink);
+  border-radius: 16px;
+  box-shadow: 0 18px 72px rgb(var(--shadow) / .18);
+  overflow: hidden;
+}
+.compare-header {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 14px 17px 14px 24px;
+  border-bottom: 1px solid var(--line);
+}
+.compare-heading { margin-right: auto; }
+.compare-heading small {
+  display: none;
+  gap: 5px;
+  align-items: center;
+  margin-top: 4px;
+  font-size: 11px;
+  color: var(--faint);
+}
+.compare-header h2 { font-weight: 660; font-size: 20px; line-height: 1.2; letter-spacing: -.025em; }
+.compare-header label {
+  display: flex;
+  align-items: center;
+  min-height: 38px;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: 530;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.compare-header input { width: 16px; height: 16px; accent-color: var(--accent-ink); cursor: pointer; }
+.compare-header button {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 38px;
+  height: 38px;
+  color: var(--faint);
+  border-radius: 8px;
+}
+.compare-header button:hover { background: var(--tint); color: var(--accent-ink); }
+.compare-scroll { overflow: auto; overscroll-behavior: contain; scroll-padding-inline-start: var(--stub); }
+.compare-scroll:focus-visible { outline-offset: -2px; }
+.compare-scroll table {
+  table-layout: fixed;
+  width: 100%;
+  min-width: calc(var(--stub) + var(--projects) * var(--column));
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: 14px;
+  line-height: 1.5;
+  text-align: start;
+}
+.compare-stub { width: var(--stub); }
+.compare-scroll :is(th, td) {
+  padding: 14px 20px;
+  text-align: start;
+  vertical-align: top;
+  overflow-wrap: anywhere;
+  border-bottom: 1px solid var(--line);
+}
+.compare-scroll tbody tr:last-child > * { border-bottom: 0; }
+.compare-scroll tbody tr:hover td { background: color-mix(in srgb, var(--tint) 45%, var(--panel)); }
+.compare-scroll tr > :first-child {
+  position: sticky;
+  left: 0;
+  z-index: 1;
+  padding-left: 24px;
+  font-size: 13px;
+  font-weight: 550;
+  color: var(--faint);
+  background: var(--paper);
+  border-right: 1px solid var(--line);
+}
+.compare-scroll thead th {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  vertical-align: middle;
+  font-size: 16px;
+  font-weight: 650;
+  letter-spacing: -.02em;
+  line-height: 1.32;
+  background: var(--panel);
+}
+.compare-scroll thead th:first-child { z-index: 3; }
+.compare-name { display: flex; align-items: center; gap: 10px; text-wrap: balance; }
+.compare-scroll .project-links { display: flex; gap: 0 16px; flex-wrap: wrap; }
+.compare-scroll a { display: inline-flex; align-items: center; gap: 4px; color: var(--accent-ink); font-weight: 560; min-height: 32px; }
+.compare-scroll a:hover { text-decoration: underline; text-underline-offset: 3px; }
+@media (max-width: 920px) {
+  .compare-dialog { --stub: 116px; --column: 165px; }
+  .compare-scroll tr > :first-child { padding-left: 14px; }
+  .compare-scroll :is(th, td) { padding: 12px 13px; }
+  .compare-scroll thead th { font-size: 15px; }
+}
+@media (max-width: 824px) {
+  .compare-dialog[data-count="4"] .compare-heading small { display: flex; }
+}
+@media (max-width: 659px) {
+  .compare-dialog[data-count="3"] .compare-heading small { display: flex; }
+}
+@media (max-width: 600px) {
+  .compare-dialog {
+    --stub: clamp(88px, 24vw, 105px);
+    --column: calc((100vw - var(--stub)) / 2);
+    inset: auto 0 0;
+    transform: none;
+    width: 100%;
+    max-height: 95dvh;
+    border-radius: 16px 16px 0 0;
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+  .compare-header { padding: 10px 8px 10px 14px; gap: 9px; }
+  .compare-header h2 { font-size: 16px; }
+  .compare-header label { font-size: 12px; gap: 6px; }
+  .compare-scroll table { font-size: 13px; }
+  .compare-scroll :is(th, td) { padding: 11px 8px; }
+  .compare-scroll tr > :first-child { padding-inline: 8px 6px; font-size: 12px; }
+  .compare-scroll thead th { font-size: 14px; vertical-align: top; }
+  .compare-name { flex-direction: column; align-items: flex-start; gap: 6px; }
+  .compare-name .catalog-mark { max-width: 26px; max-height: 26px; }
+}
+@media (max-width: 355px) {
+  .compare-header h2 span { display: none; }
+  .compare-header { gap: 6px; }
+}
+@media (max-height: 440px) {
+  .compare-dialog { max-height: 98dvh; }
+  .compare-header { padding-block: 3px; }
+  .compare-scroll thead th { padding-block: 6px; }
+  .compare-name .catalog-mark { display: none; }
+}
