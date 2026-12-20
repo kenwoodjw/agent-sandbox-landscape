@@ -3,8 +3,19 @@ import { comparisonLimit, recordedSurfaces } from './catalog/discovery.js'
 import { defaultPalette, palettes } from './theme.js'
 import { features } from './catalog/labels.js'
 
+export const reportViews = ['benchmarks', 'versions', 'methods']
+
+export function viewHref(view, { language, palette }, query) {
+  const params = new URLSearchParams()
+  if (view !== 'grid') params.set('view', view)
+  if (language === 'zh') params.set('lang', language)
+  if (palette && palette !== defaultPalette) params.set('palette', palette)
+  if (query) params.set('q', query)
+  return params.size ? '/?' + params : '/'
+}
+
 const allowed = {
-  view: ['grid', 'card', 'list'],
+  view: ['grid', 'card', 'list', ...reportViews],
   group: ['role', 'governance'],
   lang: ['en', 'zh'],
   palette: palettes.map(entry => entry.id),

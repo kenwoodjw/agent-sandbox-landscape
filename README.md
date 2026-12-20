@@ -29,6 +29,14 @@ The September baseline was verified through 2026-09-01. Each detail panel shows 
 
 ![Agent Sandbox Landscape in Explore view](qa-captures/explore-home.png)
 
+## Release tracking and measurements
+
+[Benchmarks](https://agent-sandbox-landscape.vercel.app/?view=benchmarks) · [Version tracker](https://agent-sandbox-landscape.vercel.app/?view=versions) · [Reproduction guide](public/benchmarks/methods.md)
+
+Two independent batches on one Apple Silicon Mac cover Anthropic SRT 0.0.83 and 0.0.84 and nono 0.83.0 and 0.84.0. Each batch includes 20 fresh processes per version. Inspect the [160 observations](public/benchmarks/history.json) for startup latency, execution time, CPU time and peak RSS. The [Deep Agents probe](benchmarks/DEEP_AGENTS.md) exercises file writes, reads and command execution using scripted model calls. Untested projects remain visible in the tracker.
+
+The [daily version check](.github/workflows/track-versions.yml) runs at 02:17 UTC and can also be started manually. It refreshes the [release history](public/benchmarks/versions.json) when versions or source availability change. SDKs and upstream components have separate labels. The workflow only reads release metadata. Review and pin new releases before running the benchmark harness.
+
 ## Run locally
 
 ```bash

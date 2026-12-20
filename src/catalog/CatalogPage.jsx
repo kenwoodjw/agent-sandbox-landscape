@@ -1,5 +1,7 @@
-import { createContext, useContext } from 'react'
-import { ArrowUpRight, BookOpen, ChevronRight, Languages, Monitor, Moon, SearchIcon, Sun, X } from 'lucide-react'
+import { createContext, lazy, Suspense, useContext } from 'react'
+import { ArrowUpRight, BookOpen, ChartColumn, ChevronRight, Languages, LayoutDashboard, Monitor, Moon, SearchIcon, Sun, X } from 'lucide-react'
+import { reportViews, viewHref } from '../url-state.js'
+import { AtlasMark } from './Architecture.jsx'
 import { GitHubMark } from './RepositoryLink.jsx'
 import { latestVerificationDate } from '../data.js'
 import { ProjectMark } from '../ProjectIdentity.jsx'
@@ -8,6 +10,7 @@ import './catalog.css'
 import Explore from './Explore.jsx'
 
 const Catalog = createContext(null)
+const Reports = lazy(() => import('./Reports.jsx'))
 
 function Search({ className = '', style, onClear }) {
   const { query, setQuery, copy, language, mobile, design } = useContext(Catalog)
@@ -48,10 +51,17 @@ function Controls(props) {
   const { language, setLanguage, copy, theme, setTheme, design } = props
   const isEn = language === 'en'
   const showLabels = design === 'explore'
+  const onReport = reportViews.includes(props.view)
+  const NavIcon = onReport ? LayoutDashboard : ChartColumn
+  const navLabel = onReport ? (isEn ? 'Landscape' : '生态图谱') : (isEn ? 'Benchmarks' : '版本与实测')
   const ThemeIcon = { system: Monitor, light: Sun, dark: Moon }[theme]
   const label = { system: copy.themeSystem, light: copy.themeLight, dark: copy.themeDark }[theme]
   return (
     <div className="catalog-controls">
+      {showLabels && <a className="report-link" href={viewHref(onReport ? 'grid' : 'benchmarks', props)}
+        aria-label={navLabel} title={navLabel}>
+        <NavIcon aria-hidden="true" /><span>{navLabel}</span>
+      </a>}
       <a aria-label={copy.researchReport} title={copy.researchReport} href="/agent-sandbox-landscape-2026-09.md" target="_blank" rel="noreferrer">
         <BookOpen />{showLabels && <span>{isEn ? 'Research' : '研究报告'}</span>}
       </a>
@@ -86,6 +96,21 @@ function References({ copy, substrates, language }) {
 }
 
 export default function CatalogPage({ View = Explore, ...props }) {
+  if (props.design === 'explore' && reportViews.includes(props.view)) {
+    return (
+      <div className="explore-view">
+        <header>
+          <div className="explore-wrap">
+            <a href={viewHref('grid', props)} className="explore-logo"><AtlasMark /> Sandbox Atlas</a>
+            <Controls {...props} />
+          </div>
+        </header>
+        <Suspense fallback={<p className="explore-wrap" role="status">{props.language === 'zh' ? '正在读取报告…' : 'Loading report…'}</p>}>
+          <Reports {...props} Mark={Mark} />
+        </Suspense>
+      </div>
+    )
+  }
   return (
     <Catalog.Provider value={props}>
       <View {...props} Search={Search} Mark={Mark} controls={<Controls {...props} />} />

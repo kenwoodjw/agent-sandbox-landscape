@@ -110,6 +110,7 @@ export default function App({ preview }) {
       {selected && <Suspense fallback={null}>
         <DetailSheet
           language={language}
+          palette={palette}
           explore={design === 'explore'}
           comparisonIds={comparisonIds}
           toggleComparison={toggleComparison}

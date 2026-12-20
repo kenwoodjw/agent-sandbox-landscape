@@ -7,7 +7,10 @@
     "dev": "vite --host 127.0.0.1",
     "build": "vite build",
     "preview": "vite preview --host 127.0.0.1",
-    "test": "node --test tests/*.test.js"
+    "test": "node --test tests/*.test.js",
+    "versions:track": "node scripts/track-versions.mjs",
+    "bench": "uv run --project benchmarks --python 3.12 --locked python benchmarks/run.py --providers srt-previous srt-current nono-0.83.0 nono-0.84.0 --rounds 20",
+    "test:bench": "uv run --project benchmarks --python 3.12 --locked python -m unittest discover -s tests -p 'test_*.py' -v"
   },
   "dependencies": {
     "@base-ui/react": "^1.7.0",

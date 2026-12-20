@@ -1,0 +1,1809 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-20T15:38:54.311Z",
+  "projects": [
+    {
+      "id": "docker-sandboxes",
+      "kind": "release",
+      "component": "docker/sbx-releases",
+      "source": "https://github.com/docker/sbx-releases/releases",
+      "version": "0.57.0",
+      "url": "https://github.com/docker/sbx-releases/releases/tag/v0.57.0",
+      "publishedAt": "2026-12-16T16:09:22.000Z",
+      "history": [
+        {
+          "version": "0.54.1",
+          "kind": "release",
+          "url": "https://github.com/docker/sbx-releases/releases/tag/v0.54.1",
+          "publishedAt": "2026-11-24T14:04:12.000Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "0.55.0",
+          "kind": "release",
+          "url": "https://github.com/docker/sbx-releases/releases/tag/v0.55.0",
+          "publishedAt": "2026-11-30T15:26:06.000Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "0.55.2",
+          "kind": "release",
+          "url": "https://github.com/docker/sbx-releases/releases/tag/v0.55.2",
+          "publishedAt": "2026-12-08T14:15:19.000Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "0.56.0",
+          "kind": "release",
+          "url": "https://github.com/docker/sbx-releases/releases/tag/v0.56.0",
+          "publishedAt": "2026-12-09T12:25:37.000Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "0.57.0",
+          "kind": "release",
+          "url": "https://github.com/docker/sbx-releases/releases/tag/v0.57.0",
+          "publishedAt": "2026-12-16T16:09:22.000Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        }
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "boxlite",
+      "kind": "release",
+      "component": "boxlite-ai/boxlite",
+      "source": "https://github.com/boxlite-ai/boxlite/releases",
+      "version": "0.17.2",
+      "url": "https://github.com/boxlite-ai/boxlite/releases/tag/v0.17.2",
+      "publishedAt": "2026-12-19T03:43:30.000Z",
+      "history": [
+        {
+          "version": "0.16.2",
+          "kind": "release",
+          "url": "https://github.com/boxlite-ai/boxlite/releases/tag/v0.16.2",
+          "publishedAt": "2026-12-04T15:20:57.000Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "0.16.4",
+          "kind": "release",
+          "url": "https://github.com/boxlite-ai/boxlite/releases/tag/v0.16.4",
+          "publishedAt": "2026-12-11T13:31:15.000Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "0.17.0",
+          "kind": "release",
+          "url": "https://github.com/boxlite-ai/boxlite/releases/tag/v0.17.0",
+          "publishedAt": "2026-12-16T08:30:06.000Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "0.17.1",
+          "kind": "release",
+          "url": "https://github.com/boxlite-ai/boxlite/releases/tag/v0.17.1",
+          "publishedAt": "2026-12-17T14:33:44.000Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "0.17.2",
+          "kind": "release",
+          "url": "https://github.com/boxlite-ai/boxlite/releases/tag/v0.17.2",
+          "publishedAt": "2026-12-19T03:43:30.000Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        }
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "microsandbox",
+      "kind": "release",
+      "component": "superradcompany/microsandbox",
+      "source": "https://github.com/superradcompany/microsandbox/releases",
+      "version": "0.8.7",
+      "url": "https://github.com/superradcompany/microsandbox/releases/tag/v0.8.7",
+      "publishedAt": "2026-12-19T07:31:55.000Z",
+      "history": [
+        {
+          "version": "0.8.3",
+          "kind": "release",
+          "url": "https://github.com/superradcompany/microsandbox/releases/tag/v0.8.3",
+          "publishedAt": "2026-11-26T07:45:42.000Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "0.8.4",
+          "kind": "release",
+          "url": "https://github.com/superradcompany/microsandbox/releases/tag/v0.8.4",
+          "publishedAt": "2026-11-30T14:17:52.000Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "0.8.5",
+          "kind": "release",
+          "url": "https://github.com/superradcompany/microsandbox/releases/tag/v0.8.5",
+          "publishedAt": "2026-12-11T08:58:49.000Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "0.8.6",
+          "kind": "release",
+          "url": "https://github.com/superradcompany/microsandbox/releases/tag/v0.8.6",
+          "publishedAt": "2026-12-18T23:52:02.000Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "0.8.7",
+          "kind": "release",
+          "url": "https://github.com/superradcompany/microsandbox/releases/tag/v0.8.7",
+          "publishedAt": "2026-12-19T07:31:55.000Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        }
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "quicksand",
+      "kind": "release",
+      "component": "quick-sandbox",
+      "source": "https://pypi.org/project/quick-sandbox/",
+      "version": "0.17.0",
+      "url": "https://pypi.org/project/quick-sandbox/0.17.0/",
+      "publishedAt": "2026-12-17T19:58:33.419Z",
+      "history": [
+        {
+          "version": "0.16.0",
+          "kind": "release",
+          "url": "https://pypi.org/project/quick-sandbox/0.16.0/",
+          "publishedAt": "2026-12-07T23:14:08.896Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "0.16.1",
+          "kind": "release",
+          "url": "https://pypi.org/project/quick-sandbox/0.16.1/",
+          "publishedAt": "2026-12-16T04:38:01.839Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "0.16.2",
+          "kind": "release",
+          "url": "https://pypi.org/project/quick-sandbox/0.16.2/",
+          "publishedAt": "2026-12-16T16:57:00.846Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "0.16.3",
+          "kind": "release",
+          "url": "https://pypi.org/project/quick-sandbox/0.16.3/",
+          "publishedAt": "2026-12-17T16:14:26.223Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "0.17.0",
+          "kind": "release",
+          "url": "https://pypi.org/project/quick-sandbox/0.17.0/",
+          "publishedAt": "2026-12-17T19:58:33.419Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        }
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "anthropic-srt",
+      "kind": "release",
+      "component": "@anthropic-ai/sandbox-runtime",
+      "source": "https://www.npmjs.com/package/@anthropic-ai/sandbox-runtime",
+      "version": "0.0.84",
+      "url": "https://www.npmjs.com/package/@anthropic-ai/sandbox-runtime/v/0.0.84",
+      "publishedAt": "2026-12-18T22:10:57.583Z",
+      "history": [
+        {
+          "version": "0.0.80",
+          "kind": "release",
+          "url": "https://www.npmjs.com/package/@anthropic-ai/sandbox-runtime/v/0.0.80",
+          "publishedAt": "2026-10-16T20:12:32.636Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "0.0.81",
+          "kind": "release",
+          "url": "https://www.npmjs.com/package/@anthropic-ai/sandbox-runtime/v/0.0.81",
+          "publishedAt": "2026-10-20T01:13:23.926Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "0.0.82",
+          "kind": "release",
+          "url": "https://www.npmjs.com/package/@anthropic-ai/sandbox-runtime/v/0.0.82",
+          "publishedAt": "2026-11-10T00:25:15.368Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "0.0.83",
+          "kind": "release",
+          "url": "https://www.npmjs.com/package/@anthropic-ai/sandbox-runtime/v/0.0.83",
+          "publishedAt": "2026-11-13T02:30:40.089Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "0.0.84",
+          "kind": "release",
+          "url": "https://www.npmjs.com/package/@anthropic-ai/sandbox-runtime/v/0.0.84",
+          "publishedAt": "2026-12-18T22:10:57.583Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        }
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "opensandbox",
+      "kind": "release",
+      "component": "opensandbox-group/OpenSandbox",
+      "source": "https://github.com/opensandbox-group/OpenSandbox/releases",
+      "version": "1.3.1",
+      "url": "https://github.com/opensandbox-group/OpenSandbox/releases/tag/release-1.3.1",
+      "publishedAt": "2026-12-14T03:50:40.000Z",
+      "history": [
+        {
+          "version": "1.1.1",
+          "kind": "release",
+          "url": "https://github.com/opensandbox-group/OpenSandbox/releases/tag/release-1.1.1",
+          "publishedAt": "2026-10-09T15:09:23.000Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "1.2.0",
+          "kind": "release",
+          "url": "https://github.com/opensandbox-group/OpenSandbox/releases/tag/release-1.2.0",
+          "publishedAt": "2026-10-27T12:50:49.000Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "1.2.1",
+          "kind": "release",
+          "url": "https://github.com/opensandbox-group/OpenSandbox/releases/tag/release-1.2.1",
+          "publishedAt": "2026-11-13T02:04:52.000Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "1.3.0",
+          "kind": "release",
+          "url": "https://github.com/opensandbox-group/OpenSandbox/releases/tag/release-1.3.0",
+          "publishedAt": "2026-11-30T08:15:33.000Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "1.3.1",
+          "kind": "release",
+          "url": "https://github.com/opensandbox-group/OpenSandbox/releases/tag/release-1.3.1",
+          "publishedAt": "2026-12-14T03:50:40.000Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        }
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "cube-sandbox",
+      "kind": "release",
+      "component": "TencentCloud/CubeSandbox",
+      "source": "https://github.com/TencentCloud/CubeSandbox/releases",
+      "version": "0.9.0",
+      "url": "https://github.com/TencentCloud/CubeSandbox/releases/tag/v0.9.0",
+      "publishedAt": "2026-12-11T02:13:09.000Z",
+      "history": [
+        {
+          "version": "0.7.1",
+          "kind": "release",
+          "url": "https://github.com/TencentCloud/CubeSandbox/releases/tag/v0.7.1",
+          "publishedAt": "2026-09-11T09:51:11.000Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "0.7.2",
+          "kind": "release",
+          "url": "https://github.com/TencentCloud/CubeSandbox/releases/tag/v0.7.2",
+          "publishedAt": "2026-09-24T06:20:45.000Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "0.7.3",
+          "kind": "release",
+          "url": "https://github.com/TencentCloud/CubeSandbox/releases/tag/v0.7.3",
+          "publishedAt": "2026-10-12T08:11:49.000Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "0.8.0",
+          "kind": "release",
+          "url": "https://github.com/TencentCloud/CubeSandbox/releases/tag/v0.8.0",
+          "publishedAt": "2026-11-12T13:23:04.000Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "0.9.0",
+          "kind": "release",
+          "url": "https://github.com/TencentCloud/CubeSandbox/releases/tag/v0.9.0",
+          "publishedAt": "2026-12-11T02:13:09.000Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        }
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "k8s-agent-sandbox",
+      "kind": "release",
+      "component": "kubernetes-sigs/agent-sandbox",
+      "source": "https://github.com/kubernetes-sigs/agent-sandbox/releases",
+      "version": "1.0.15",
+      "url": "https://github.com/kubernetes-sigs/agent-sandbox/releases/tag/v1.0.15",
+      "publishedAt": "2026-12-17T19:58:56.000Z",
+      "history": [
+        {
+          "version": "1.0.11",
+          "kind": "release",
+          "url": "https://github.com/kubernetes-sigs/agent-sandbox/releases/tag/v1.0.11",
+          "publishedAt": "2026-11-12T23:19:44.000Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "1.0.12",
+          "kind": "release",
+          "url": "https://github.com/kubernetes-sigs/agent-sandbox/releases/tag/v1.0.12",
+          "publishedAt": "2026-11-20T19:59:57.000Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "1.0.13",
+          "kind": "release",
+          "url": "https://github.com/kubernetes-sigs/agent-sandbox/releases/tag/v1.0.13",
+          "publishedAt": "2026-12-03T22:44:32.000Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "1.0.14",
+          "kind": "release",
+          "url": "https://github.com/kubernetes-sigs/agent-sandbox/releases/tag/v1.0.14",
+          "publishedAt": "2026-12-10T20:08:52.000Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "1.0.15",
+          "kind": "release",
+          "url": "https://github.com/kubernetes-sigs/agent-sandbox/releases/tag/v1.0.15",
+          "publishedAt": "2026-12-17T19:58:56.000Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        }
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "agent-substrate",
+      "kind": "release",
+      "component": "agent-substrate/substrate",
+      "source": "https://github.com/agent-substrate/substrate/releases",
+      "version": "1.1.0",
+      "url": "https://github.com/agent-substrate/substrate/releases/tag/v1.1.0",
+      "publishedAt": "2026-12-15T00:18:50.000Z",
+      "history": [
+        {
+          "version": "0.5.0",
+          "kind": "release",
+          "url": "https://github.com/agent-substrate/substrate/releases/tag/v0.5.0",
+          "publishedAt": "2026-10-14T22:22:40.000Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "0.6.0",
+          "kind": "release",
+          "url": "https://github.com/agent-substrate/substrate/releases/tag/v0.6.0",
+          "publishedAt": "2026-10-22T17:25:33.000Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "1.0.0",
+          "kind": "release",
+          "url": "https://github.com/agent-substrate/substrate/releases/tag/v1.0.0",
+          "publishedAt": "2026-11-05T23:55:26.000Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "1.0.1",
+          "kind": "release",
+          "url": "https://github.com/agent-substrate/substrate/releases/tag/v1.0.1",
+          "publishedAt": "2026-11-20T02:04:40.000Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "1.1.0",
+          "kind": "release",
+          "url": "https://github.com/agent-substrate/substrate/releases/tag/v1.1.0",
+          "publishedAt": "2026-12-15T00:18:50.000Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        }
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "e2b-infra",
+      "kind": "release",
+      "component": "e2b-dev/runtime",
+      "source": "https://github.com/e2b-dev/runtime/releases",
+      "version": "2026.30",
+      "url": "https://github.com/e2b-dev/runtime/releases/tag/2026.30",
+      "publishedAt": "2026-09-10T09:26:46.000Z",
+      "history": [
+        {
+          "version": "2026.26",
+          "kind": "release",
+          "url": "https://github.com/e2b-dev/runtime/releases/tag/2026.26",
+          "publishedAt": "2026-07-09T15:06:55.000Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "2026.27",
+          "kind": "release",
+          "url": "https://github.com/e2b-dev/runtime/releases/tag/2026.27",
+          "publishedAt": "2026-07-09T15:14:46.000Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "2026.28",
+          "kind": "release",
+          "url": "https://github.com/e2b-dev/runtime/releases/tag/2026.28",
+          "publishedAt": "2026-07-09T15:18:16.000Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "2026.29",
+          "kind": "release",
+          "url": "https://github.com/e2b-dev/runtime/releases/tag/2026.29",
+          "publishedAt": "2026-07-28T13:17:55.000Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "2026.30",
+          "kind": "release",
+          "url": "https://github.com/e2b-dev/runtime/releases/tag/2026.30",
+          "publishedAt": "2026-09-10T09:26:46.000Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        }
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "sandbox0",
+      "kind": "release",
+      "component": "sandbox0-ai/sandbox0",
+      "source": "https://github.com/sandbox0-ai/sandbox0/releases",
+      "version": "0.10.3",
+      "url": "https://github.com/sandbox0-ai/sandbox0/releases/tag/v0.10.3",
+      "publishedAt": "2026-09-23T06:38:39.000Z",
+      "history": [
+        {
+          "version": "0.9.4",
+          "kind": "release",
+          "url": "https://github.com/sandbox0-ai/sandbox0/releases/tag/v0.9.4",
+          "publishedAt": "2026-08-12T11:58:31.000Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "0.10.0",
+          "kind": "release",
+          "url": "https://github.com/sandbox0-ai/sandbox0/releases/tag/v0.10.0",
+          "publishedAt": "2026-09-01T03:41:06.000Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "0.10.1",
+          "kind": "release",
+          "url": "https://github.com/sandbox0-ai/sandbox0/releases/tag/v0.10.1",
+          "publishedAt": "2026-09-01T10:03:55.000Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "0.10.2",
+          "kind": "release",
+          "url": "https://github.com/sandbox0-ai/sandbox0/releases/tag/v0.10.2",
+          "publishedAt": "2026-09-20T12:42:37.000Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "0.10.3",
+          "kind": "release",
+          "url": "https://github.com/sandbox0-ai/sandbox0/releases/tag/v0.10.3",
+          "publishedAt": "2026-09-23T06:38:39.000Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        }
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "agent-sandbox-org",
+      "kind": "release",
+      "component": "agent-sandbox/agent-sandbox",
+      "source": "https://github.com/agent-sandbox/agent-sandbox/releases",
+      "version": "1.0.0",
+      "url": "https://github.com/agent-sandbox/agent-sandbox/releases/tag/1.0.0",
+      "publishedAt": "2026-12-16T02:13:10.000Z",
+      "history": [
+        {
+          "version": "0.8.6",
+          "kind": "release",
+          "url": "https://github.com/agent-sandbox/agent-sandbox/releases/tag/0.8.6",
+          "publishedAt": "2026-10-22T06:56:45.000Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "0.8.7",
+          "kind": "release",
+          "url": "https://github.com/agent-sandbox/agent-sandbox/releases/tag/0.8.7",
+          "publishedAt": "2026-11-17T04:29:20.000Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "0.8.8",
+          "kind": "release",
+          "url": "https://github.com/agent-sandbox/agent-sandbox/releases/tag/0.8.8",
+          "publishedAt": "2026-11-30T02:04:20.000Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "0.8.9",
+          "kind": "release",
+          "url": "https://github.com/agent-sandbox/agent-sandbox/releases/tag/0.8.9",
+          "publishedAt": "2026-12-07T06:58:41.000Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "1.0.0",
+          "kind": "release",
+          "url": "https://github.com/agent-sandbox/agent-sandbox/releases/tag/1.0.0",
+          "publishedAt": "2026-12-16T02:13:10.000Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        }
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "scitix",
+      "kind": "untracked",
+      "component": null,
+      "source": null,
+      "version": null,
+      "url": null,
+      "publishedAt": null,
+      "history": [],
+      "status": "untracked"
+    },
+    {
+      "id": "aio-sandbox",
+      "kind": "release",
+      "component": "agent-infra/sandbox",
+      "source": "https://github.com/agent-infra/sandbox/releases",
+      "version": "1.11.0",
+      "url": "https://github.com/agent-infra/sandbox/releases/tag/v1.11.0",
+      "publishedAt": "2026-06-23T13:32:34.000Z",
+      "history": [
+        {
+          "version": "1.0.0.151",
+          "kind": "release",
+          "url": "https://github.com/agent-infra/sandbox/releases/tag/v1.0.0.151",
+          "publishedAt": "2025-11-07T09:33:49.000Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "1.0.0.152",
+          "kind": "release",
+          "url": "https://github.com/agent-infra/sandbox/releases/tag/v1.0.0.152",
+          "publishedAt": "2025-11-12T09:57:58.000Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "1.9.3",
+          "kind": "release",
+          "url": "https://github.com/agent-infra/sandbox/releases/tag/v1.9.3",
+          "publishedAt": "2026-05-29T04:45:26.000Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "1.10.0",
+          "kind": "release",
+          "url": "https://github.com/agent-infra/sandbox/releases/tag/v1.10.0",
+          "publishedAt": "2026-06-15T08:45:43.000Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "1.11.0",
+          "kind": "release",
+          "url": "https://github.com/agent-infra/sandbox/releases/tag/v1.11.0",
+          "publishedAt": "2026-06-23T13:32:34.000Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        }
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "runtm",
+      "kind": "release",
+      "component": "runtm-ai/runtm",
+      "source": "https://github.com/runtm-ai/runtm/releases",
+      "version": null,
+      "url": null,
+      "publishedAt": null,
+      "history": [],
+      "status": "no-release"
+    },
+    {
+      "id": "openshell",
+      "kind": "release",
+      "component": "ai-openshell/openshell",
+      "source": "https://github.com/ai-openshell/openshell/releases",
+      "version": "0.1.13",
+      "url": "https://github.com/ai-openshell/openshell/releases/tag/v0.1.13",
+      "publishedAt": "2026-12-16T02:00:05.000Z",
+      "history": [
+        {
+          "version": "0.1.9",
+          "kind": "release",
+          "url": "https://github.com/ai-openshell/openshell/releases/tag/v0.1.9",
+          "publishedAt": "2026-11-17T19:12:37.000Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "0.1.10",
+          "kind": "release",
+          "url": "https://github.com/ai-openshell/openshell/releases/tag/v0.1.10",
+          "publishedAt": "2026-11-24T15:12:52.000Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "0.1.11",
+          "kind": "release",
+          "url": "https://github.com/ai-openshell/openshell/releases/tag/v0.1.11",
+          "publishedAt": "2026-12-01T17:25:54.000Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "0.1.12",
+          "kind": "release",
+          "url": "https://github.com/ai-openshell/openshell/releases/tag/v0.1.12",
+          "publishedAt": "2026-12-08T21:06:04.000Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "0.1.13",
+          "kind": "release",
+          "url": "https://github.com/ai-openshell/openshell/releases/tag/v0.1.13",
+          "publishedAt": "2026-12-16T02:00:05.000Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        }
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "e2b",
+      "kind": "sdk",
+      "component": "e2b",
+      "source": "https://pypi.org/project/e2b/",
+      "version": "2.68.0",
+      "url": "https://pypi.org/project/e2b/2.68.0/",
+      "publishedAt": "2026-12-14T15:24:57.283Z",
+      "history": [
+        {
+          "version": "2.65.0",
+          "kind": "sdk",
+          "url": "https://pypi.org/project/e2b/2.65.0/",
+          "publishedAt": "2026-11-26T12:35:01.821Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "2.66.0",
+          "kind": "sdk",
+          "url": "https://pypi.org/project/e2b/2.66.0/",
+          "publishedAt": "2026-11-26T16:27:50.652Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "2.67.0",
+          "kind": "sdk",
+          "url": "https://pypi.org/project/e2b/2.67.0/",
+          "publishedAt": "2026-11-30T10:59:15.133Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "2.67.1",
+          "kind": "sdk",
+          "url": "https://pypi.org/project/e2b/2.67.1/",
+          "publishedAt": "2026-11-30T17:40:47.903Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "2.68.0",
+          "kind": "sdk",
+          "url": "https://pypi.org/project/e2b/2.68.0/",
+          "publishedAt": "2026-12-14T15:24:57.283Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        }
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "daytona",
+      "kind": "sdk",
+      "component": "daytona",
+      "source": "https://pypi.org/project/daytona/",
+      "version": "2.17.0",
+      "url": "https://pypi.org/project/daytona/2.17.0/",
+      "publishedAt": "2026-12-18T12:10:34.045Z",
+      "history": [
+        {
+          "version": "2.13.0",
+          "kind": "sdk",
+          "url": "https://pypi.org/project/daytona/2.13.0/",
+          "publishedAt": "2026-12-15T13:35:46.665Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "2.14.0",
+          "kind": "sdk",
+          "url": "https://pypi.org/project/daytona/2.14.0/",
+          "publishedAt": "2026-12-16T08:35:34.885Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "2.15.0",
+          "kind": "sdk",
+          "url": "https://pypi.org/project/daytona/2.15.0/",
+          "publishedAt": "2026-12-16T12:53:33.729Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "2.16.0",
+          "kind": "sdk",
+          "url": "https://pypi.org/project/daytona/2.16.0/",
+          "publishedAt": "2026-12-17T21:37:04.352Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "2.17.0",
+          "kind": "sdk",
+          "url": "https://pypi.org/project/daytona/2.17.0/",
+          "publishedAt": "2026-12-18T12:10:34.045Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        }
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "runloop",
+      "kind": "sdk",
+      "component": "runloop-api-client",
+      "source": "https://pypi.org/project/runloop-api-client/",
+      "version": "3.0.0",
+      "url": "https://pypi.org/project/runloop-api-client/3.0.0/",
+      "publishedAt": "2026-10-23T20:28:13.703Z",
+      "history": [
+        {
+          "version": "1.30.0",
+          "kind": "sdk",
+          "url": "https://pypi.org/project/runloop-api-client/1.30.0/",
+          "publishedAt": "2026-08-23T23:05:07.244Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "1.31.0",
+          "kind": "sdk",
+          "url": "https://pypi.org/project/runloop-api-client/1.31.0/",
+          "publishedAt": "2026-08-25T18:26:22.651Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "1.32.0",
+          "kind": "sdk",
+          "url": "https://pypi.org/project/runloop-api-client/1.32.0/",
+          "publishedAt": "2026-09-08T23:00:33.741Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "2.0.0",
+          "kind": "sdk",
+          "url": "https://pypi.org/project/runloop-api-client/2.0.0/",
+          "publishedAt": "2026-10-08T19:01:36.419Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "3.0.0",
+          "kind": "sdk",
+          "url": "https://pypi.org/project/runloop-api-client/3.0.0/",
+          "publishedAt": "2026-10-23T20:28:13.703Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        }
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "modal",
+      "kind": "sdk",
+      "component": "modal",
+      "source": "https://pypi.org/project/modal/",
+      "version": "1.7.1",
+      "url": "https://pypi.org/project/modal/1.7.1/",
+      "publishedAt": "2026-12-16T20:40:06.097Z",
+      "history": [
+        {
+          "version": "1.6.2",
+          "kind": "sdk",
+          "url": "https://pypi.org/project/modal/1.6.2/",
+          "publishedAt": "2026-10-16T02:21:32.788Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "1.6.3",
+          "kind": "sdk",
+          "url": "https://pypi.org/project/modal/1.6.3/",
+          "publishedAt": "2026-10-27T19:25:44.760Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "1.6.4",
+          "kind": "sdk",
+          "url": "https://pypi.org/project/modal/1.6.4/",
+          "publishedAt": "2026-11-12T04:15:31.029Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "1.7.0",
+          "kind": "sdk",
+          "url": "https://pypi.org/project/modal/1.7.0/",
+          "publishedAt": "2026-12-01T04:40:35.969Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "1.7.1",
+          "kind": "sdk",
+          "url": "https://pypi.org/project/modal/1.7.1/",
+          "publishedAt": "2026-12-16T20:40:06.097Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        }
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "blaxel",
+      "kind": "sdk",
+      "component": "@blaxel/core",
+      "source": "https://www.npmjs.com/package/@blaxel/core",
+      "version": "0.3.48",
+      "url": "https://www.npmjs.com/package/@blaxel/core/v/0.3.48",
+      "publishedAt": "2026-12-18T00:57:49.449Z",
+      "history": [
+        {
+          "version": "0.3.40",
+          "kind": "sdk",
+          "url": "https://www.npmjs.com/package/@blaxel/core/v/0.3.40",
+          "publishedAt": "2026-11-18T01:48:46.836Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "0.3.41",
+          "kind": "sdk",
+          "url": "https://www.npmjs.com/package/@blaxel/core/v/0.3.41",
+          "publishedAt": "2026-11-24T02:18:56.884Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "0.3.42",
+          "kind": "sdk",
+          "url": "https://www.npmjs.com/package/@blaxel/core/v/0.3.42",
+          "publishedAt": "2026-11-28T05:43:52.249Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "0.3.47",
+          "kind": "sdk",
+          "url": "https://www.npmjs.com/package/@blaxel/core/v/0.3.47",
+          "publishedAt": "2026-12-16T03:18:10.217Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "0.3.48",
+          "kind": "sdk",
+          "url": "https://www.npmjs.com/package/@blaxel/core/v/0.3.48",
+          "publishedAt": "2026-12-18T00:57:49.449Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        }
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "codesandbox",
+      "kind": "sdk",
+      "component": "codesandbox/codesandbox-sdk",
+      "source": "https://github.com/codesandbox/codesandbox-sdk/releases",
+      "version": "2.4.2",
+      "url": "https://github.com/codesandbox/codesandbox-sdk/releases/tag/v2.4.2",
+      "publishedAt": "2025-12-04T12:03:00.000Z",
+      "history": [
+        {
+          "version": "2.2.1",
+          "kind": "sdk",
+          "url": "https://github.com/codesandbox/codesandbox-sdk/releases/tag/v2.2.1",
+          "publishedAt": "2025-09-16T12:31:04.000Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "2.3.0",
+          "kind": "sdk",
+          "url": "https://github.com/codesandbox/codesandbox-sdk/releases/tag/v2.3.0",
+          "publishedAt": "2025-09-29T08:03:55.000Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "2.4.0",
+          "kind": "sdk",
+          "url": "https://github.com/codesandbox/codesandbox-sdk/releases/tag/v2.4.0",
+          "publishedAt": "2025-10-16T08:16:34.000Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "2.4.1",
+          "kind": "sdk",
+          "url": "https://github.com/codesandbox/codesandbox-sdk/releases/tag/v2.4.1",
+          "publishedAt": "2025-10-23T09:45:07.000Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "2.4.2",
+          "kind": "sdk",
+          "url": "https://github.com/codesandbox/codesandbox-sdk/releases/tag/v2.4.2",
+          "publishedAt": "2025-12-04T12:03:00.000Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        }
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "sprites",
+      "kind": "sdk",
+      "component": "@fly/sprites",
+      "source": "https://www.npmjs.com/package/@fly/sprites",
+      "version": "0.3.0",
+      "url": "https://www.npmjs.com/package/@fly/sprites/v/0.3.0",
+      "publishedAt": "2026-12-12T21:25:02.299Z",
+      "history": [
+        {
+          "version": "0.2.2",
+          "kind": "sdk",
+          "url": "https://www.npmjs.com/package/@fly/sprites/v/0.2.2",
+          "publishedAt": "2026-09-01T15:52:56.035Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "0.2.3",
+          "kind": "sdk",
+          "url": "https://www.npmjs.com/package/@fly/sprites/v/0.2.3",
+          "publishedAt": "2026-09-17T15:51:23.023Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "0.2.4",
+          "kind": "sdk",
+          "url": "https://www.npmjs.com/package/@fly/sprites/v/0.2.4",
+          "publishedAt": "2026-10-20T13:31:16.918Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "0.2.5",
+          "kind": "sdk",
+          "url": "https://www.npmjs.com/package/@fly/sprites/v/0.2.5",
+          "publishedAt": "2026-11-19T13:21:11.598Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "0.3.0",
+          "kind": "sdk",
+          "url": "https://www.npmjs.com/package/@fly/sprites/v/0.3.0",
+          "publishedAt": "2026-12-12T21:25:02.299Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        }
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "vercel",
+      "kind": "sdk",
+      "component": "@vercel/sandbox",
+      "source": "https://www.npmjs.com/package/@vercel/sandbox",
+      "version": "5.4.1",
+      "url": "https://www.npmjs.com/package/@vercel/sandbox/v/5.4.1",
+      "publishedAt": "2026-12-18T22:55:25.243Z",
+      "history": [
+        {
+          "version": "5.2.0",
+          "kind": "sdk",
+          "url": "https://www.npmjs.com/package/@vercel/sandbox/v/5.2.0",
+          "publishedAt": "2026-12-04T14:48:50.759Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "5.3.0",
+          "kind": "sdk",
+          "url": "https://www.npmjs.com/package/@vercel/sandbox/v/5.3.0",
+          "publishedAt": "2026-12-10T16:33:32.133Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "5.3.1",
+          "kind": "sdk",
+          "url": "https://www.npmjs.com/package/@vercel/sandbox/v/5.3.1",
+          "publishedAt": "2026-12-11T11:00:50.950Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "5.4.0",
+          "kind": "sdk",
+          "url": "https://www.npmjs.com/package/@vercel/sandbox/v/5.4.0",
+          "publishedAt": "2026-12-16T22:29:35.340Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "5.4.1",
+          "kind": "sdk",
+          "url": "https://www.npmjs.com/package/@vercel/sandbox/v/5.4.1",
+          "publishedAt": "2026-12-18T22:55:25.243Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        }
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "cloudflare",
+      "kind": "sdk",
+      "component": "@cloudflare/sandbox",
+      "source": "https://www.npmjs.com/package/@cloudflare/sandbox",
+      "version": "1.0.3",
+      "url": "https://www.npmjs.com/package/@cloudflare/sandbox/v/1.0.3",
+      "publishedAt": "2026-10-22T15:48:21.361Z",
+      "history": [
+        {
+          "version": "0.12.14",
+          "kind": "sdk",
+          "url": "https://www.npmjs.com/package/@cloudflare/sandbox/v/0.12.14",
+          "publishedAt": "2026-10-22T16:11:58.604Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "1.0.0",
+          "kind": "sdk",
+          "url": "https://www.npmjs.com/package/@cloudflare/sandbox/v/1.0.0",
+          "publishedAt": "2026-09-30T01:44:26.557Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "1.0.1",
+          "kind": "sdk",
+          "url": "https://www.npmjs.com/package/@cloudflare/sandbox/v/1.0.1",
+          "publishedAt": "2026-10-13T10:20:44.828Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "1.0.2",
+          "kind": "sdk",
+          "url": "https://www.npmjs.com/package/@cloudflare/sandbox/v/1.0.2",
+          "publishedAt": "2026-10-20T01:29:39.584Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "1.0.3",
+          "kind": "sdk",
+          "url": "https://www.npmjs.com/package/@cloudflare/sandbox/v/1.0.3",
+          "publishedAt": "2026-10-22T15:48:21.361Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        }
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "cloud-run",
+      "kind": "untracked",
+      "component": null,
+      "source": null,
+      "version": null,
+      "url": null,
+      "publishedAt": null,
+      "history": [],
+      "status": "untracked"
+    },
+    {
+      "id": "gke",
+      "kind": "upstream",
+      "component": "kubernetes-sigs/agent-sandbox",
+      "source": "https://github.com/kubernetes-sigs/agent-sandbox/releases",
+      "version": "1.0.15",
+      "url": "https://github.com/kubernetes-sigs/agent-sandbox/releases/tag/v1.0.15",
+      "publishedAt": "2026-12-17T19:58:56.000Z",
+      "history": [
+        {
+          "version": "1.0.11",
+          "kind": "upstream",
+          "url": "https://github.com/kubernetes-sigs/agent-sandbox/releases/tag/v1.0.11",
+          "publishedAt": "2026-11-12T23:19:44.000Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "1.0.12",
+          "kind": "upstream",
+          "url": "https://github.com/kubernetes-sigs/agent-sandbox/releases/tag/v1.0.12",
+          "publishedAt": "2026-11-20T19:59:57.000Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "1.0.13",
+          "kind": "upstream",
+          "url": "https://github.com/kubernetes-sigs/agent-sandbox/releases/tag/v1.0.13",
+          "publishedAt": "2026-12-03T22:44:32.000Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "1.0.14",
+          "kind": "upstream",
+          "url": "https://github.com/kubernetes-sigs/agent-sandbox/releases/tag/v1.0.14",
+          "publishedAt": "2026-12-10T20:08:52.000Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "1.0.15",
+          "kind": "upstream",
+          "url": "https://github.com/kubernetes-sigs/agent-sandbox/releases/tag/v1.0.15",
+          "publishedAt": "2026-12-17T19:58:56.000Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        }
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "aws-agentcore",
+      "kind": "sdk",
+      "component": "bedrock-agentcore",
+      "source": "https://pypi.org/project/bedrock-agentcore/",
+      "version": "1.30.0",
+      "url": "https://pypi.org/project/bedrock-agentcore/1.30.0/",
+      "publishedAt": "2026-12-01T17:41:36.471Z",
+      "history": [
+        {
+          "version": "1.26.1",
+          "kind": "sdk",
+          "url": "https://pypi.org/project/bedrock-agentcore/1.26.1/",
+          "publishedAt": "2026-11-18T20:25:54.130Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "1.27.0",
+          "kind": "sdk",
+          "url": "https://pypi.org/project/bedrock-agentcore/1.27.0/",
+          "publishedAt": "2026-11-20T21:32:47.099Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "1.28.0",
+          "kind": "sdk",
+          "url": "https://pypi.org/project/bedrock-agentcore/1.28.0/",
+          "publishedAt": "2026-11-25T18:43:32.286Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "1.29.0",
+          "kind": "sdk",
+          "url": "https://pypi.org/project/bedrock-agentcore/1.29.0/",
+          "publishedAt": "2026-11-30T19:44:20.678Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "1.30.0",
+          "kind": "sdk",
+          "url": "https://pypi.org/project/bedrock-agentcore/1.30.0/",
+          "publishedAt": "2026-12-01T17:41:36.471Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        }
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "azure-sessions",
+      "kind": "untracked",
+      "component": null,
+      "source": null,
+      "version": null,
+      "url": null,
+      "publishedAt": null,
+      "history": [],
+      "status": "untracked"
+    },
+    {
+      "id": "agentbay",
+      "kind": "sdk",
+      "component": "agentbay-ai/wuying-agentbay-sdk",
+      "source": "https://github.com/agentbay-ai/wuying-agentbay-sdk/releases",
+      "version": "0.22.0",
+      "url": "https://github.com/agentbay-ai/wuying-agentbay-sdk/releases/tag/v0.22.0",
+      "publishedAt": "2026-06-03T03:11:58.000Z",
+      "history": [
+        {
+          "version": "0.18.0",
+          "kind": "sdk",
+          "url": "https://github.com/agentbay-ai/wuying-agentbay-sdk/releases/tag/v0.18.0",
+          "publishedAt": "2026-03-20T12:36:45.000Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "0.19.0",
+          "kind": "sdk",
+          "url": "https://github.com/agentbay-ai/wuying-agentbay-sdk/releases/tag/v0.19.0",
+          "publishedAt": "2026-04-16T03:28:18.000Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "0.20.0",
+          "kind": "sdk",
+          "url": "https://github.com/agentbay-ai/wuying-agentbay-sdk/releases/tag/v0.20.0",
+          "publishedAt": "2026-05-09T10:10:14.000Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "0.21.0",
+          "kind": "sdk",
+          "url": "https://github.com/agentbay-ai/wuying-agentbay-sdk/releases/tag/v0.21.0",
+          "publishedAt": "2026-05-19T02:20:15.000Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "0.22.0",
+          "kind": "sdk",
+          "url": "https://github.com/agentbay-ai/wuying-agentbay-sdk/releases/tag/v0.22.0",
+          "publishedAt": "2026-06-03T03:11:58.000Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        }
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "baidu-ax",
+      "kind": "untracked",
+      "component": null,
+      "source": null,
+      "version": null,
+      "url": null,
+      "publishedAt": null,
+      "history": [],
+      "status": "untracked"
+    },
+    {
+      "id": "openai-containers",
+      "kind": "untracked",
+      "component": null,
+      "source": null,
+      "version": null,
+      "url": null,
+      "publishedAt": null,
+      "history": [],
+      "status": "untracked"
+    },
+    {
+      "id": "azure-sandboxes",
+      "kind": "sdk",
+      "component": "azure-containerapps-sandbox",
+      "source": "https://pypi.org/project/azure-containerapps-sandbox/",
+      "version": null,
+      "url": null,
+      "publishedAt": null,
+      "history": [],
+      "status": "no-release"
+    },
+    {
+      "id": "langsmith-sandboxes",
+      "kind": "sdk",
+      "component": "langsmith",
+      "source": "https://pypi.org/project/langsmith/",
+      "version": "0.18.0",
+      "url": "https://pypi.org/project/langsmith/0.18.0/",
+      "publishedAt": "2026-12-17T14:51:54.978Z",
+      "history": [
+        {
+          "version": "0.16.10",
+          "kind": "sdk",
+          "url": "https://pypi.org/project/langsmith/0.16.10/",
+          "publishedAt": "2026-12-08T10:15:54.172Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "0.16.11",
+          "kind": "sdk",
+          "url": "https://pypi.org/project/langsmith/0.16.11/",
+          "publishedAt": "2026-12-10T18:00:44.158Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "0.16.12",
+          "kind": "sdk",
+          "url": "https://pypi.org/project/langsmith/0.16.12/",
+          "publishedAt": "2026-12-10T20:27:47.591Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "0.17.0",
+          "kind": "sdk",
+          "url": "https://pypi.org/project/langsmith/0.17.0/",
+          "publishedAt": "2026-12-16T03:02:17.158Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "0.18.0",
+          "kind": "sdk",
+          "url": "https://pypi.org/project/langsmith/0.18.0/",
+          "publishedAt": "2026-12-17T14:51:54.978Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        }
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "deno-sandbox",
+      "kind": "sdk",
+      "component": "@deno/sandbox",
+      "source": "https://www.npmjs.com/package/@deno/sandbox",
+      "version": "0.13.2",
+      "url": "https://www.npmjs.com/package/@deno/sandbox/v/0.13.2",
+      "publishedAt": "2026-03-16T04:29:05.534Z",
+      "history": [
+        {
+          "version": "0.11.0",
+          "kind": "sdk",
+          "url": "https://www.npmjs.com/package/@deno/sandbox/v/0.11.0",
+          "publishedAt": "2026-02-08T12:27:04.925Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "0.12.0",
+          "kind": "sdk",
+          "url": "https://www.npmjs.com/package/@deno/sandbox/v/0.12.0",
+          "publishedAt": "2026-02-16T03:12:11.389Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "0.13.0",
+          "kind": "sdk",
+          "url": "https://www.npmjs.com/package/@deno/sandbox/v/0.13.0",
+          "publishedAt": "2026-03-03T11:35:52.408Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "0.13.1",
+          "kind": "sdk",
+          "url": "https://www.npmjs.com/package/@deno/sandbox/v/0.13.1",
+          "publishedAt": "2026-03-06T05:17:58.921Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "0.13.2",
+          "kind": "sdk",
+          "url": "https://www.npmjs.com/package/@deno/sandbox/v/0.13.2",
+          "publishedAt": "2026-03-16T04:29:05.534Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        }
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "northflank",
+      "kind": "sdk",
+      "component": "northflank",
+      "source": "https://pypi.org/project/northflank/",
+      "version": "2.1.0",
+      "url": "https://pypi.org/project/northflank/2.1.0/",
+      "publishedAt": "2026-10-14T13:31:02.293Z",
+      "history": [
+        {
+          "version": "1.0.0",
+          "kind": "sdk",
+          "url": "https://pypi.org/project/northflank/1.0.0/",
+          "publishedAt": "2026-05-18T09:11:19.085Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "2.0.0",
+          "kind": "sdk",
+          "url": "https://pypi.org/project/northflank/2.0.0/",
+          "publishedAt": "2026-09-22T12:42:47.734Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "2.1.0",
+          "kind": "sdk",
+          "url": "https://pypi.org/project/northflank/2.1.0/",
+          "publishedAt": "2026-10-14T13:31:02.293Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        }
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "beam",
+      "kind": "sdk",
+      "component": "beam-client",
+      "source": "https://pypi.org/project/beam-client/",
+      "version": "0.2.245",
+      "url": "https://pypi.org/project/beam-client/0.2.245/",
+      "publishedAt": "2026-12-09T21:01:50.558Z",
+      "history": [
+        {
+          "version": "0.2.241",
+          "kind": "sdk",
+          "url": "https://pypi.org/project/beam-client/0.2.241/",
+          "publishedAt": "2026-11-18T03:28:03.871Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "0.2.242",
+          "kind": "sdk",
+          "url": "https://pypi.org/project/beam-client/0.2.242/",
+          "publishedAt": "2026-11-23T20:29:19.028Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "0.2.243",
+          "kind": "sdk",
+          "url": "https://pypi.org/project/beam-client/0.2.243/",
+          "publishedAt": "2026-11-28T00:49:21.549Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "0.2.244",
+          "kind": "sdk",
+          "url": "https://pypi.org/project/beam-client/0.2.244/",
+          "publishedAt": "2026-12-09T21:01:39.609Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "0.2.245",
+          "kind": "sdk",
+          "url": "https://pypi.org/project/beam-client/0.2.245/",
+          "publishedAt": "2026-12-09T21:01:50.558Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        }
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "beta9",
+      "kind": "sdk",
+      "component": "beta9",
+      "source": "https://pypi.org/project/beta9/",
+      "version": "0.1.303",
+      "url": "https://pypi.org/project/beta9/0.1.303/",
+      "publishedAt": "2026-12-09T21:00:37.419Z",
+      "history": [
+        {
+          "version": "0.1.299",
+          "kind": "sdk",
+          "url": "https://pypi.org/project/beta9/0.1.299/",
+          "publishedAt": "2026-11-18T02:55:07.582Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "0.1.300",
+          "kind": "sdk",
+          "url": "https://pypi.org/project/beta9/0.1.300/",
+          "publishedAt": "2026-11-18T03:22:24.650Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "0.1.301",
+          "kind": "sdk",
+          "url": "https://pypi.org/project/beta9/0.1.301/",
+          "publishedAt": "2026-11-23T20:28:33.005Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "0.1.302",
+          "kind": "sdk",
+          "url": "https://pypi.org/project/beta9/0.1.302/",
+          "publishedAt": "2026-11-28T00:41:11.815Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "0.1.303",
+          "kind": "sdk",
+          "url": "https://pypi.org/project/beta9/0.1.303/",
+          "publishedAt": "2026-12-09T21:00:37.419Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        }
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "aws-lambda-microvms",
+      "kind": "untracked",
+      "component": null,
+      "source": null,
+      "version": null,
+      "url": null,
+      "publishedAt": null,
+      "history": [],
+      "status": "untracked"
+    },
+    {
+      "id": "gemini-enterprise-sandbox",
+      "kind": "untracked",
+      "component": null,
+      "source": null,
+      "version": null,
+      "url": null,
+      "publishedAt": null,
+      "history": [],
+      "status": "untracked"
+    },
+    {
+      "id": "koyeb",
+      "kind": "sdk",
+      "component": "koyeb-sdk",
+      "source": "https://pypi.org/project/koyeb-sdk/",
+      "version": "1.7.0",
+      "url": "https://pypi.org/project/koyeb-sdk/1.7.0/",
+      "publishedAt": "2026-11-26T10:05:50.779Z",
+      "history": [
+        {
+          "version": "1.5.2",
+          "kind": "sdk",
+          "url": "https://pypi.org/project/koyeb-sdk/1.5.2/",
+          "publishedAt": "2026-08-27T14:07:13.955Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "1.5.5",
+          "kind": "sdk",
+          "url": "https://pypi.org/project/koyeb-sdk/1.5.5/",
+          "publishedAt": "2026-09-29T14:58:35.420Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "1.5.6",
+          "kind": "sdk",
+          "url": "https://pypi.org/project/koyeb-sdk/1.5.6/",
+          "publishedAt": "2026-10-27T13:29:02.254Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "1.6.0",
+          "kind": "sdk",
+          "url": "https://pypi.org/project/koyeb-sdk/1.6.0/",
+          "publishedAt": "2026-11-12T21:46:19.180Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "1.7.0",
+          "kind": "sdk",
+          "url": "https://pypi.org/project/koyeb-sdk/1.7.0/",
+          "publishedAt": "2026-11-26T10:05:50.779Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        }
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "namespace-devboxes",
+      "kind": "sdk",
+      "component": "@namespacelabs/sdk",
+      "source": "https://www.npmjs.com/package/@namespacelabs/sdk",
+      "version": "1.7.0",
+      "url": "https://www.npmjs.com/package/@namespacelabs/sdk/v/1.7.0",
+      "publishedAt": "2026-12-16T19:15:59.927Z",
+      "history": [
+        {
+          "version": "1.5.1",
+          "kind": "sdk",
+          "url": "https://www.npmjs.com/package/@namespacelabs/sdk/v/1.5.1",
+          "publishedAt": "2026-10-14T11:36:41.748Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "1.5.2",
+          "kind": "sdk",
+          "url": "https://www.npmjs.com/package/@namespacelabs/sdk/v/1.5.2",
+          "publishedAt": "2026-10-20T17:56:14.758Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "1.5.3",
+          "kind": "sdk",
+          "url": "https://www.npmjs.com/package/@namespacelabs/sdk/v/1.5.3",
+          "publishedAt": "2026-11-05T18:34:17.796Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "1.6.0",
+          "kind": "sdk",
+          "url": "https://www.npmjs.com/package/@namespacelabs/sdk/v/1.6.0",
+          "publishedAt": "2026-11-10T17:12:22.342Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "1.7.0",
+          "kind": "sdk",
+          "url": "https://www.npmjs.com/package/@namespacelabs/sdk/v/1.7.0",
+          "publishedAt": "2026-12-16T19:15:59.927Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        }
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "superserve",
+      "kind": "sdk",
+      "component": "@superserve/sdk",
+      "source": "https://www.npmjs.com/package/@superserve/sdk",
+      "version": "0.14.1",
+      "url": "https://www.npmjs.com/package/@superserve/sdk/v/0.14.1",
+      "publishedAt": "2026-11-24T21:20:23.866Z",
+      "history": [
+        {
+          "version": "0.12.0",
+          "kind": "sdk",
+          "url": "https://www.npmjs.com/package/@superserve/sdk/v/0.12.0",
+          "publishedAt": "2026-11-12T02:08:48.877Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "0.12.1",
+          "kind": "sdk",
+          "url": "https://www.npmjs.com/package/@superserve/sdk/v/0.12.1",
+          "publishedAt": "2026-11-16T18:31:37.566Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "0.13.0",
+          "kind": "sdk",
+          "url": "https://www.npmjs.com/package/@superserve/sdk/v/0.13.0",
+          "publishedAt": "2026-11-18T22:55:52.389Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "0.14.0",
+          "kind": "sdk",
+          "url": "https://www.npmjs.com/package/@superserve/sdk/v/0.14.0",
+          "publishedAt": "2026-11-23T23:27:43.340Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "0.14.1",
+          "kind": "sdk",
+          "url": "https://www.npmjs.com/package/@superserve/sdk/v/0.14.1",
+          "publishedAt": "2026-11-24T21:20:23.866Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        }
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "tencent-ags",
+      "kind": "untracked",
+      "component": null,
+      "source": null,
+      "version": null,
+      "url": null,
+      "publishedAt": null,
+      "history": [],
+      "status": "untracked"
+    },
+    {
+      "id": "volcengine-vefaas",
+      "kind": "untracked",
+      "component": null,
+      "source": null,
+      "version": null,
+      "url": null,
+      "publishedAt": null,
+      "history": [],
+      "status": "untracked"
+    },
+    {
+      "id": "volcengine-vci",
+      "kind": "untracked",
+      "component": null,
+      "source": null,
+      "version": null,
+      "url": null,
+      "publishedAt": null,
+      "history": [],
+      "status": "untracked"
+    },
+    {
+      "id": "openkruise-agents",
+      "kind": "release",
+      "component": "openkruise/agents",
+      "source": "https://github.com/openkruise/agents/releases",
+      "version": "0.6.0",
+      "url": "https://github.com/openkruise/agents/releases/tag/v0.6.0",
+      "publishedAt": "2026-10-09T05:18:26.000Z",
+      "history": [
+        {
+          "version": "0.1.0",
+          "kind": "release",
+          "url": "https://github.com/openkruise/agents/releases/tag/v0.1.0",
+          "publishedAt": "2026-03-05T05:55:55.000Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "0.2.0",
+          "kind": "release",
+          "url": "https://github.com/openkruise/agents/releases/tag/v0.2.0",
+          "publishedAt": "2026-04-10T07:06:27.000Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "0.3.0",
+          "kind": "release",
+          "url": "https://github.com/openkruise/agents/releases/tag/v0.3.0",
+          "publishedAt": "2026-05-15T02:22:02.000Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "0.6.0",
+          "kind": "release",
+          "url": "https://github.com/openkruise/agents/releases/tag/v0.6.0",
+          "publishedAt": "2026-10-09T05:18:26.000Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        }
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "nono",
+      "kind": "release",
+      "component": "nolabs-ai/nono",
+      "source": "https://github.com/nolabs-ai/nono/releases",
+      "version": "0.84.0",
+      "url": "https://github.com/nolabs-ai/nono/releases/tag/v0.84.0",
+      "publishedAt": "2026-12-16T12:47:53.000Z",
+      "history": [
+        {
+          "version": "0.80.0",
+          "kind": "release",
+          "url": "https://github.com/nolabs-ai/nono/releases/tag/v0.80.0",
+          "publishedAt": "2026-10-13T08:27:17.000Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "0.81.0",
+          "kind": "release",
+          "url": "https://github.com/nolabs-ai/nono/releases/tag/v0.81.0",
+          "publishedAt": "2026-10-29T17:25:24.000Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "0.82.0",
+          "kind": "release",
+          "url": "https://github.com/nolabs-ai/nono/releases/tag/v0.82.0",
+          "publishedAt": "2026-11-14T19:39:52.000Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "0.83.0",
+          "kind": "release",
+          "url": "https://github.com/nolabs-ai/nono/releases/tag/v0.83.0",
+          "publishedAt": "2026-12-03T13:01:41.000Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "0.84.0",
+          "kind": "release",
+          "url": "https://github.com/nolabs-ai/nono/releases/tag/v0.84.0",
+          "publishedAt": "2026-12-16T12:47:53.000Z",
+          "observedAt": "2026-12-20T15:38:54.311Z"
+        }
+      ],
+      "status": "ok"
+    }
+  ]
+}

@@ -15,6 +15,8 @@
 .explore-view .catalog-controls a,
 .explore-view .catalog-controls button:first-of-type { width: auto; padding-inline: 11px; gap: 8px; }
 .explore-view .catalog-controls a { color: var(--ink); }
+.explore-view .catalog-controls .report-link { color: var(--accent-ink); }
+.explore-view .catalog-controls .report-link:hover { background: var(--tint); }
 .explore-view .catalog-controls a:hover { color: var(--accent-ink); }
 .explore-view .catalog-controls svg { width: 17px; height: 17px; }
 .explore-view .catalog-controls button:first-of-type::before { left: -8px; }
@@ -221,6 +223,9 @@
   .explore-projects[data-compact="true"] .explore-project { grid-template-columns: 1fr minmax(250px, 44%); gap: 12px; }
   .explore-projects[data-compact="true"] .explore-summary { display: none; }
 }
+@media (min-width: 921px) and (max-width: 1120px) {
+  .explore-view .catalog-controls a:not(.report-link) span { display: none; }
+}
 @media (max-width: 920px) {
   .explore-view .catalog-controls a span, .explore-view .catalog-controls button:first-of-type svg { display: none; }
   .explore-view .catalog-controls a, .explore-view .catalog-controls button:first-of-type { padding-inline: 5px; min-width: 34px; }
@@ -272,13 +277,23 @@
   .explore-projects[data-compact="true"] .explore-facts { display: none; }
   .explore-tools .filters-trigger { font-size: 0; gap: 0; padding: 0; width: 39px; }
 }
-@media (max-width: 385px) {
+@media (max-width: 425px) {
+  .explore-logo { font-size: 14px; gap: 4px; }
+  .explore-logo svg { width: 19px; }
   .explore-view .catalog-controls a, .explore-view .catalog-controls button:first-of-type { padding-inline: 3px; min-width: 30px; }
   .explore-view .catalog-controls { gap: 0; }
+  .explore-view .catalog-controls button:first-of-type { margin-left: 3px; }
+  .explore-view .catalog-controls button:first-of-type::before { display: none; }
+}
+@media (max-width: 385px) {
   .explore-tools { gap: 5px; }
   .explore-group button { font-size: 11px; padding-inline: 5px; }
   .explore-mode button { width: 29px; }
   .explore-meta { font-size: 11px; }
+}
+@media (min-width: 386px) and (max-width: 640px) {
+  .explore-view .catalog-controls .report-link span { display: inline; }
+  .explore-view .catalog-controls .report-link { gap: 4px; font-size: 12px; }
 }
 @media (prefers-reduced-motion: reduce) {
   .explore-identity > svg, .explore-project, .map-project, .map-project .catalog-mark { transition: none; }

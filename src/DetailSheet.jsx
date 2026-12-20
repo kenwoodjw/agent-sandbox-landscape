@@ -11,6 +11,7 @@ import { comparisonLimit } from './catalog/discovery.js'
 import { categories, features, locationLabel } from './catalog/labels.js'
 import { summaries } from './catalog/summaries.js'
 import { ProjectLinks } from './catalog/RepositoryLink.jsx'
+import { viewHref } from './url-state.js'
 import './catalog/ProjectDetails.css'
 
 function FactList({ facts }) {
@@ -21,7 +22,7 @@ function TagList({ title, values, emptyLabel }) {
   return <div className="tag-section"><h3>{title}</h3><div className="detail-tags">{values.length ? values.map((value) => <Badge key={value} variant="secondary">{value}</Badge>) : <span>{emptyLabel}</span>}</div></div>
 }
 
-function ProjectDetails({ item, language, copy, onClose, comparisonIds, toggleComparison, mobile, roleById, governanceById, capabilityById, ossById }) {
+function ProjectDetails({ item, language, palette, copy, onClose, comparisonIds, toggleComparison, mobile, roleById, governanceById, capabilityById, ossById }) {
   const zh = language === 'zh'
   const chosen = comparisonIds.includes(item.id)
   const full = !chosen && comparisonIds.length >= comparisonLimit
@@ -33,6 +34,7 @@ function ProjectDetails({ item, language, copy, onClose, comparisonIds, toggleCo
     [zh ? '能自己部署吗' : 'Can I host it?', item.selfHosted],
     [copy.openSourceSurfaces, scope || copy.noOpenSourceSurface],
     [copy.license, item.license],
+    [zh ? '版本与实测' : 'Benchmarks', <a href={viewHref('versions', { language, palette }, item.id)} className="text-primary underline underline-offset-4">{zh ? '查看版本记录与测试状态' : 'Release history and test status'}</a>],
   ]
   const sources = [
     [copy.currentGovernance, item.owner], [copy.governanceModel, governanceById.get(item.governance)?.label],

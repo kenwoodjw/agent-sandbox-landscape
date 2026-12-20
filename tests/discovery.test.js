@@ -5,9 +5,25 @@ import { englishItems, filterCatalog, landscapeGroups, recordedSurfaces, compari
 import { mapName } from '../src/catalog/mapNames.js'
 import { summaries } from '../src/catalog/summaries.js'
 import { categories, locations, features } from '../src/catalog/labels.js'
-import { readUrlState, writeUrlState } from '../src/url-state.js'
+import { readUrlState, writeUrlState, viewHref } from '../src/url-state.js'
 
 const defaults = { language: 'en', view: 'grid' }
+test('report links preserve language and accent, allow project search and return to the map', t => {
+  const location = new URL('http://localhost/')
+  globalThis.window = { location }
+  t.after(() => { delete globalThis.window })
+  for (const view of ['benchmarks', 'versions', 'methods', 'grid']) {
+    const query = view === 'versions' ? 'nono 0.83.0' : ''
+    location.href = new URL(viewHref(view, { language: 'zh', palette: 'iris' }, query), location).href
+    const state = readUrlState(defaults)
+    assert.equal(state.view, view)
+    assert.equal(state.language, 'zh')
+    assert.equal(state.palette, 'iris')
+    assert.equal(state.query, query)
+  }
+  assert.equal(viewHref('grid', defaults), '/')
+})
+
 const explore = (options = {}, entries = items) => filterCatalog(entries, {
   role: 'all', delivery: 'all', steward: 'all', oss: 'all', query: '', ...options,
 })

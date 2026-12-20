@@ -1,0 +1,2847 @@
+{
+  "schemaVersion": 1,
+  "batches": [
+    {
+      "startedAt": "2026-12-20T15:39:39+00:00",
+      "suite": "local-process-v1",
+      "taskSha256": "cc4d4bc5ebeeba7bb26d733dd194ddd83840e7ced37257964fce023ec7b0df7b",
+      "host": {
+        "os": "macOS 27.2.1",
+        "arch": "arm64",
+        "cpu": "Apple M6",
+        "cores": 12,
+        "runnerPython": "3.12.16",
+        "node": "v26.12.1"
+      },
+      "rounds": 20,
+      "results": [
+        {
+          "id": "anthropic-srt",
+          "version": "0.0.83",
+          "adapter": "srt-previous",
+          "artifact": "sha512-yEusORnVJrNseF/9fvjVYyk6tr79/aFbIB3T/X8p2puLZdaaiGNeYN50v0CE+1DT70v7XuzKOAnTivh1f5cksA==",
+          "samples": [
+            {
+              "round": 1,
+              "python": "3.9.6",
+              "coldMs": 107.8241,
+              "executionMs": 65.5049,
+              "cpuMs": 64.99,
+              "peakMiB": 27.2188,
+              "arithmeticMs": 62.067,
+              "jsonMs": 2.0468,
+              "fileMs": 1.391,
+              "totalMs": 228.6509,
+              "processCpuMs": 229.292,
+              "processPeakMiB": 73.5938
+            },
+            {
+              "round": 2,
+              "python": "3.9.6",
+              "coldMs": 109.8369,
+              "executionMs": 65.8503,
+              "cpuMs": 65.296,
+              "peakMiB": 27.2344,
+              "arithmeticMs": 62.3929,
+              "jsonMs": 2.0413,
+              "fileMs": 1.416,
+              "totalMs": 230.6645,
+              "processCpuMs": 231.67,
+              "processPeakMiB": 73.7031
+            },
+            {
+              "round": 3,
+              "python": "3.9.6",
+              "coldMs": 153.9023,
+              "executionMs": 69.1199,
+              "cpuMs": 68.579,
+              "peakMiB": 27.3594,
+              "arithmeticMs": 65.6144,
+              "jsonMs": 2.0147,
+              "fileMs": 1.4908,
+              "totalMs": 277.192,
+              "processCpuMs": 275.992,
+              "processPeakMiB": 73.6562
+            },
+            {
+              "round": 4,
+              "python": "3.9.6",
+              "coldMs": 140.5342,
+              "executionMs": 65.8666,
+              "cpuMs": 65.426,
+              "peakMiB": 27.2656,
+              "arithmeticMs": 62.6612,
+              "jsonMs": 1.8638,
+              "fileMs": 1.3416,
+              "totalMs": 261.0045,
+              "processCpuMs": 260.455,
+              "processPeakMiB": 73.7188
+            },
+            {
+              "round": 5,
+              "python": "3.9.6",
+              "coldMs": 143.8147,
+              "executionMs": 66.5344,
+              "cpuMs": 65.925,
+              "peakMiB": 27.2344,
+              "arithmeticMs": 63.0824,
+              "jsonMs": 1.9878,
+              "fileMs": 1.4642,
+              "totalMs": 264.5309,
+              "processCpuMs": 263.548,
+              "processPeakMiB": 73.5
+            },
+            {
+              "round": 6,
+              "python": "3.9.6",
+              "coldMs": 112.8558,
+              "executionMs": 66.9104,
+              "cpuMs": 66.425,
+              "peakMiB": 27.2969,
+              "arithmeticMs": 62.9704,
+              "jsonMs": 2.2094,
+              "fileMs": 1.7306,
+              "totalMs": 234.7982,
+              "processCpuMs": 235.04,
+              "processPeakMiB": 73.5469
+            },
+            {
+              "round": 7,
+              "python": "3.9.6",
+              "coldMs": 113.8753,
+              "executionMs": 70.3353,
+              "cpuMs": 70.089,
+              "peakMiB": 27.3594,
+              "arithmeticMs": 66.7874,
+              "jsonMs": 2.2095,
+              "fileMs": 1.3384,
+              "totalMs": 239.0962,
+              "processCpuMs": 238.699,
+              "processPeakMiB": 73.625
+            },
+            {
+              "round": 8,
+              "python": "3.9.6",
+              "coldMs": 137.733,
+              "executionMs": 65.242,
+              "cpuMs": 64.948,
+              "peakMiB": 27.2812,
+              "arithmeticMs": 62.1551,
+              "jsonMs": 1.9639,
+              "fileMs": 1.123,
+              "totalMs": 256.8101,
+              "processCpuMs": 256.744,
+              "processPeakMiB": 73.875
+            },
+            {
+              "round": 9,
+              "python": "3.9.6",
+              "coldMs": 114.6012,
+              "executionMs": 65.737,
+              "cpuMs": 65.387,
+              "peakMiB": 27.2812,
+              "arithmeticMs": 62.4063,
+              "jsonMs": 2.1149,
+              "fileMs": 1.2158,
+              "totalMs": 235.1714,
+              "processCpuMs": 235.303,
+              "processPeakMiB": 73.6406
+            },
+            {
+              "round": 10,
+              "python": "3.9.6",
+              "coldMs": 110.9553,
+              "executionMs": 66.9877,
+              "cpuMs": 66.42,
+              "peakMiB": 27.375,
+              "arithmeticMs": 63.4862,
+              "jsonMs": 2.0536,
+              "fileMs": 1.448,
+              "totalMs": 234.7858,
+              "processCpuMs": 235.55,
+              "processPeakMiB": 73.5
+            },
+            {
+              "round": 11,
+              "python": "3.9.6",
+              "coldMs": 108.2711,
+              "executionMs": 66.9175,
+              "cpuMs": 66.458,
+              "peakMiB": 27.3438,
+              "arithmeticMs": 63.5032,
+              "jsonMs": 2.016,
+              "fileMs": 1.3982,
+              "totalMs": 228.8632,
+              "processCpuMs": 230.729,
+              "processPeakMiB": 73.625
+            },
+            {
+              "round": 12,
+              "python": "3.9.6",
+              "coldMs": 134.3527,
+              "executionMs": 73.9445,
+              "cpuMs": 72.793,
+              "peakMiB": 27.3438,
+              "arithmeticMs": 69.4188,
+              "jsonMs": 2.3594,
+              "fileMs": 2.1662,
+              "totalMs": 264.0054,
+              "processCpuMs": 263.895,
+              "processPeakMiB": 73.9844
+            },
+            {
+              "round": 13,
+              "python": "3.9.6",
+              "coldMs": 111.9651,
+              "executionMs": 66.654,
+              "cpuMs": 66.064,
+              "peakMiB": 27.2656,
+              "arithmeticMs": 63.1686,
+              "jsonMs": 2.1069,
+              "fileMs": 1.3785,
+              "totalMs": 233.0954,
+              "processCpuMs": 233.85,
+              "processPeakMiB": 73.5312
+            },
+            {
+              "round": 14,
+              "python": "3.9.6",
+              "coldMs": 112.1139,
+              "executionMs": 65.7325,
+              "cpuMs": 65.207,
+              "peakMiB": 27.2969,
+              "arithmeticMs": 62.4267,
+              "jsonMs": 1.9019,
+              "fileMs": 1.4038,
+              "totalMs": 231.697,
+              "processCpuMs": 232.285,
+              "processPeakMiB": 73.7812
+            },
+            {
+              "round": 15,
+              "python": "3.9.6",
+              "coldMs": 109.4878,
+              "executionMs": 66.34,
+              "cpuMs": 65.849,
+              "peakMiB": 27.3281,
+              "arithmeticMs": 63.0214,
+              "jsonMs": 1.9555,
+              "fileMs": 1.3631,
+              "totalMs": 230.6218,
+              "processCpuMs": 230.869,
+              "processPeakMiB": 73.7656
+            },
+            {
+              "round": 16,
+              "python": "3.9.6",
+              "coldMs": 110.7417,
+              "executionMs": 65.9354,
+              "cpuMs": 65.621,
+              "peakMiB": 27.2969,
+              "arithmeticMs": 62.8635,
+              "jsonMs": 1.9462,
+              "fileMs": 1.1258,
+              "totalMs": 231.3546,
+              "processCpuMs": 233.13,
+              "processPeakMiB": 73.5312
+            },
+            {
+              "round": 17,
+              "python": "3.9.6",
+              "coldMs": 131.1327,
+              "executionMs": 65.4377,
+              "cpuMs": 64.945,
+              "peakMiB": 27.375,
+              "arithmeticMs": 62.0049,
+              "jsonMs": 2.0077,
+              "fileMs": 1.4251,
+              "totalMs": 249.9018,
+              "processCpuMs": 249.645,
+              "processPeakMiB": 73.8594
+            },
+            {
+              "round": 18,
+              "python": "3.9.6",
+              "coldMs": 109.3275,
+              "executionMs": 67.7864,
+              "cpuMs": 67.224,
+              "peakMiB": 27.2188,
+              "arithmeticMs": 64.1614,
+              "jsonMs": 2.1851,
+              "fileMs": 1.4399,
+              "totalMs": 231.0824,
+              "processCpuMs": 232.046,
+              "processPeakMiB": 73.7969
+            },
+            {
+              "round": 19,
+              "python": "3.9.6",
+              "coldMs": 110.6489,
+              "executionMs": 67.6874,
+              "cpuMs": 66.933,
+              "peakMiB": 27.2188,
+              "arithmeticMs": 64.3692,
+              "jsonMs": 1.9664,
+              "fileMs": 1.3517,
+              "totalMs": 232.6094,
+              "processCpuMs": 232.846,
+              "processPeakMiB": 73.5625
+            },
+            {
+              "round": 20,
+              "python": "3.9.6",
+              "coldMs": 109.88,
+              "executionMs": 65.1126,
+              "cpuMs": 64.622,
+              "peakMiB": 27.2344,
+              "arithmeticMs": 61.7888,
+              "jsonMs": 1.9402,
+              "fileMs": 1.3836,
+              "totalMs": 229.1937,
+              "processCpuMs": 229.685,
+              "processPeakMiB": 73.5938
+            }
+          ],
+          "failures": [],
+          "summary": {
+            "coldMs": {
+              "median": 112.0395,
+              "p95": 143.8147
+            },
+            "executionMs": {
+              "median": 66.4372,
+              "p95": 70.3353
+            },
+            "cpuMs": {
+              "median": 65.887,
+              "p95": 70.089
+            },
+            "peakMiB": {
+              "median": 27.289,
+              "p95": 27.375
+            },
+            "arithmeticMs": {
+              "median": 62.9959,
+              "p95": 66.7874
+            },
+            "jsonMs": {
+              "median": 2.0153,
+              "p95": 2.2095
+            },
+            "fileMs": {
+              "median": 1.3946,
+              "p95": 1.7306
+            },
+            "totalMs": {
+              "median": 233.9406,
+              "p95": 264.5309
+            },
+            "processCpuMs": {
+              "median": 234.445,
+              "p95": 263.895
+            },
+            "processPeakMiB": {
+              "median": 73.6328,
+              "p95": 73.875
+            }
+          },
+          "compatibility": {
+            "framework": "Deep Agents",
+            "version": "0.7.53",
+            "mode": "scripted-tool-calls",
+            "status": "pass",
+            "checks": [
+              {
+                "name": "write_file",
+                "passed": true
+              },
+              {
+                "name": "read_file",
+                "passed": true
+              },
+              {
+                "name": "execute",
+                "passed": true
+              }
+            ]
+          }
+        },
+        {
+          "id": "anthropic-srt",
+          "version": "0.0.84",
+          "adapter": "srt-current",
+          "artifact": "sha512-uwaZWMpoaZ8mqIsbCRwtsTMFi1eXcuKSZryjijvej63jb8y934KE3B9VMIAUZkpQOV2YECVjeJWNJccd5yz0Og==",
+          "samples": [
+            {
+              "round": 1,
+              "python": "3.9.6",
+              "coldMs": 110.9811,
+              "executionMs": 65.8816,
+              "cpuMs": 65.384,
+              "peakMiB": 27.2344,
+              "arithmeticMs": 62.3954,
+              "jsonMs": 2.0081,
+              "fileMs": 1.4781,
+              "totalMs": 231.2554,
+              "processCpuMs": 231.642,
+              "processPeakMiB": 73.625
+            },
+            {
+              "round": 2,
+              "python": "3.9.6",
+              "coldMs": 113.0567,
+              "executionMs": 66.1259,
+              "cpuMs": 65.697,
+              "peakMiB": 27.375,
+              "arithmeticMs": 62.549,
+              "jsonMs": 1.9452,
+              "fileMs": 1.6318,
+              "totalMs": 234.0151,
+              "processCpuMs": 236.974,
+              "processPeakMiB": 74.0312
+            },
+            {
+              "round": 3,
+              "python": "3.9.6",
+              "coldMs": 109.0643,
+              "executionMs": 67.0752,
+              "cpuMs": 66.546,
+              "peakMiB": 27.3594,
+              "arithmeticMs": 63.5903,
+              "jsonMs": 2.0327,
+              "fileMs": 1.4523,
+              "totalMs": 230.1343,
+              "processCpuMs": 230.975,
+              "processPeakMiB": 73.9531
+            },
+            {
+              "round": 4,
+              "python": "3.9.6",
+              "coldMs": 112.162,
+              "executionMs": 66.4546,
+              "cpuMs": 65.891,
+              "peakMiB": 27.3594,
+              "arithmeticMs": 62.9312,
+              "jsonMs": 2.1524,
+              "fileMs": 1.371,
+              "totalMs": 233.822,
+              "processCpuMs": 234.928,
+              "processPeakMiB": 73.7656
+            },
+            {
+              "round": 5,
+              "python": "3.9.6",
+              "coldMs": 110.8468,
+              "executionMs": 67.108,
+              "cpuMs": 66.683,
+              "peakMiB": 27.2344,
+              "arithmeticMs": 63.3938,
+              "jsonMs": 2.2254,
+              "fileMs": 1.4888,
+              "totalMs": 233.5841,
+              "processCpuMs": 233.883,
+              "processPeakMiB": 74.0156
+            },
+            {
+              "round": 6,
+              "python": "3.9.6",
+              "coldMs": 110.916,
+              "executionMs": 73.2583,
+              "cpuMs": 71.872,
+              "peakMiB": 27.2188,
+              "arithmeticMs": 69.7871,
+              "jsonMs": 2.2093,
+              "fileMs": 1.2619,
+              "totalMs": 248.2916,
+              "processCpuMs": 246.372,
+              "processPeakMiB": 73.5781
+            },
+            {
+              "round": 7,
+              "python": "3.9.6",
+              "coldMs": 114.6188,
+              "executionMs": 65.748,
+              "cpuMs": 65.476,
+              "peakMiB": 27.3594,
+              "arithmeticMs": 62.5532,
+              "jsonMs": 2.0677,
+              "fileMs": 1.1272,
+              "totalMs": 236.5809,
+              "processCpuMs": 237.847,
+              "processPeakMiB": 73.8125
+            },
+            {
+              "round": 8,
+              "python": "3.9.6",
+              "coldMs": 110.3724,
+              "executionMs": 66.3127,
+              "cpuMs": 65.851,
+              "peakMiB": 27.3438,
+              "arithmeticMs": 62.9091,
+              "jsonMs": 1.9119,
+              "fileMs": 1.4917,
+              "totalMs": 231.0778,
+              "processCpuMs": 231.554,
+              "processPeakMiB": 73.7188
+            },
+            {
+              "round": 9,
+              "python": "3.9.6",
+              "coldMs": 110.6461,
+              "executionMs": 65.5961,
+              "cpuMs": 65.118,
+              "peakMiB": 27.2969,
+              "arithmeticMs": 62.0835,
+              "jsonMs": 2.226,
+              "fileMs": 1.2865,
+              "totalMs": 230.438,
+              "processCpuMs": 231.044,
+              "processPeakMiB": 73.8906
+            },
+            {
+              "round": 10,
+              "python": "3.9.6",
+              "coldMs": 113.595,
+              "executionMs": 67.4383,
+              "cpuMs": 66.892,
+              "peakMiB": 27.3281,
+              "arithmeticMs": 63.7403,
+              "jsonMs": 2.2806,
+              "fileMs": 1.4173,
+              "totalMs": 237.9128,
+              "processCpuMs": 239.149,
+              "processPeakMiB": 73.9844
+            },
+            {
+              "round": 11,
+              "python": "3.9.6",
+              "coldMs": 113.0661,
+              "executionMs": 66.6345,
+              "cpuMs": 65.998,
+              "peakMiB": 27.4062,
+              "arithmeticMs": 63.6193,
+              "jsonMs": 1.9262,
+              "fileMs": 1.0891,
+              "totalMs": 253.2344,
+              "processCpuMs": 248.444,
+              "processPeakMiB": 74.0156
+            },
+            {
+              "round": 12,
+              "python": "3.9.6",
+              "coldMs": 123.7752,
+              "executionMs": 74.4178,
+              "cpuMs": 71.031,
+              "peakMiB": 27.4375,
+              "arithmeticMs": 70.6407,
+              "jsonMs": 2.5694,
+              "fileMs": 1.2077,
+              "totalMs": 259.2972,
+              "processCpuMs": 253.769,
+              "processPeakMiB": 74.0
+            },
+            {
+              "round": 13,
+              "python": "3.9.6",
+              "coldMs": 114.1911,
+              "executionMs": 66.0958,
+              "cpuMs": 65.607,
+              "peakMiB": 27.2344,
+              "arithmeticMs": 62.4345,
+              "jsonMs": 2.236,
+              "fileMs": 1.4253,
+              "totalMs": 235.316,
+              "processCpuMs": 235.453,
+              "processPeakMiB": 73.6875
+            },
+            {
+              "round": 14,
+              "python": "3.9.6",
+              "coldMs": 133.6032,
+              "executionMs": 64.9473,
+              "cpuMs": 64.582,
+              "peakMiB": 27.3281,
+              "arithmeticMs": 61.6614,
+              "jsonMs": 1.9254,
+              "fileMs": 1.3605,
+              "totalMs": 252.2493,
+              "processCpuMs": 252.312,
+              "processPeakMiB": 73.7344
+            },
+            {
+              "round": 15,
+              "python": "3.9.6",
+              "coldMs": 109.1789,
+              "executionMs": 67.0072,
+              "cpuMs": 66.609,
+              "peakMiB": 27.2188,
+              "arithmeticMs": 63.8422,
+              "jsonMs": 1.9388,
+              "fileMs": 1.2262,
+              "totalMs": 231.522,
+              "processCpuMs": 232.687,
+              "processPeakMiB": 73.6875
+            },
+            {
+              "round": 16,
+              "python": "3.9.6",
+              "coldMs": 111.6378,
+              "executionMs": 66.3656,
+              "cpuMs": 65.895,
+              "peakMiB": 27.3125,
+              "arithmeticMs": 63.0058,
+              "jsonMs": 2.0057,
+              "fileMs": 1.3541,
+              "totalMs": 231.7957,
+              "processCpuMs": 233.818,
+              "processPeakMiB": 73.7969
+            },
+            {
+              "round": 17,
+              "python": "3.9.6",
+              "coldMs": 109.3633,
+              "executionMs": 65.2458,
+              "cpuMs": 64.786,
+              "peakMiB": 27.3281,
+              "arithmeticMs": 61.8994,
+              "jsonMs": 1.9318,
+              "fileMs": 1.4147,
+              "totalMs": 227.9499,
+              "processCpuMs": 228.594,
+              "processPeakMiB": 73.8281
+            },
+            {
+              "round": 18,
+              "python": "3.9.6",
+              "coldMs": 139.3158,
+              "executionMs": 67.8739,
+              "cpuMs": 67.42,
+              "peakMiB": 27.25,
+              "arithmeticMs": 64.4662,
+              "jsonMs": 1.9629,
+              "fileMs": 1.4448,
+              "totalMs": 261.863,
+              "processCpuMs": 262.444,
+              "processPeakMiB": 73.9844
+            },
+            {
+              "round": 19,
+              "python": "3.9.6",
+              "coldMs": 111.2473,
+              "executionMs": 65.734,
+              "cpuMs": 65.248,
+              "peakMiB": 27.3125,
+              "arithmeticMs": 62.4156,
+              "jsonMs": 1.9238,
+              "fileMs": 1.3945,
+              "totalMs": 230.529,
+              "processCpuMs": 231.269,
+              "processPeakMiB": 73.7031
+            },
+            {
+              "round": 20,
+              "python": "3.9.6",
+              "coldMs": 111.9234,
+              "executionMs": 66.3731,
+              "cpuMs": 65.997,
+              "peakMiB": 27.2344,
+              "arithmeticMs": 62.987,
+              "jsonMs": 2.0471,
+              "fileMs": 1.339,
+              "totalMs": 232.62,
+              "processCpuMs": 234.321,
+              "processPeakMiB": 73.8281
+            }
+          ],
+          "failures": [],
+          "summary": {
+            "coldMs": {
+              "median": 111.7806,
+              "p95": 133.6032
+            },
+            "executionMs": {
+              "median": 66.3693,
+              "p95": 73.2583
+            },
+            "cpuMs": {
+              "median": 65.893,
+              "p95": 71.031
+            },
+            "peakMiB": {
+              "median": 27.3203,
+              "p95": 27.4062
+            },
+            "arithmeticMs": {
+              "median": 62.9591,
+              "p95": 69.7871
+            },
+            "jsonMs": {
+              "median": 2.0204,
+              "p95": 2.2806
+            },
+            "fileMs": {
+              "median": 1.3828,
+              "p95": 1.4917
+            },
+            "totalMs": {
+              "median": 233.7031,
+              "p95": 259.2972
+            },
+            "processCpuMs": {
+              "median": 234.6245,
+              "p95": 253.769
+            },
+            "processPeakMiB": {
+              "median": 73.8203,
+              "p95": 74.0156
+            }
+          },
+          "compatibility": {
+            "framework": "Deep Agents",
+            "version": "0.7.53",
+            "mode": "scripted-tool-calls",
+            "status": "pass",
+            "checks": [
+              {
+                "name": "write_file",
+                "passed": true
+              },
+              {
+                "name": "read_file",
+                "passed": true
+              },
+              {
+                "name": "execute",
+                "passed": true
+              }
+            ]
+          }
+        },
+        {
+          "id": "nono",
+          "version": "0.83.0",
+          "adapter": "nono-0.83.0",
+          "artifact": "sha256:3012c50805ba5116e750c51880af19c077df4ce728a7d6e1cdf612f48c0ad39e",
+          "samples": [
+            {
+              "round": 1,
+              "python": "3.9.6",
+              "coldMs": 65.0275,
+              "executionMs": 65.2504,
+              "cpuMs": 64.794,
+              "peakMiB": 27.2188,
+              "arithmeticMs": 61.8821,
+              "jsonMs": 1.9908,
+              "fileMs": 1.3775,
+              "totalMs": 207.0422,
+              "processCpuMs": 160.907,
+              "processPeakMiB": 27.2188
+            },
+            {
+              "round": 2,
+              "python": "3.9.6",
+              "coldMs": 67.8242,
+              "executionMs": 69.9797,
+              "cpuMs": 68.495,
+              "peakMiB": 27.1875,
+              "arithmeticMs": 66.4628,
+              "jsonMs": 2.0313,
+              "fileMs": 1.4856,
+              "totalMs": 418.8939,
+              "processCpuMs": 172.076,
+              "processPeakMiB": 27.2031
+            },
+            {
+              "round": 3,
+              "python": "3.9.6",
+              "coldMs": 68.4524,
+              "executionMs": 66.4697,
+              "cpuMs": 66.098,
+              "peakMiB": 27.2969,
+              "arithmeticMs": 63.1532,
+              "jsonMs": 2.1126,
+              "fileMs": 1.2039,
+              "totalMs": 416.2502,
+              "processCpuMs": 167.567,
+              "processPeakMiB": 27.3125
+            },
+            {
+              "round": 4,
+              "python": "3.9.6",
+              "coldMs": 69.1573,
+              "executionMs": 66.5065,
+              "cpuMs": 66.178,
+              "peakMiB": 27.2656,
+              "arithmeticMs": 63.4054,
+              "jsonMs": 1.9678,
+              "fileMs": 1.1333,
+              "totalMs": 421.7803,
+              "processCpuMs": 174.75,
+              "processPeakMiB": 27.2812
+            },
+            {
+              "round": 5,
+              "python": "3.9.6",
+              "coldMs": 64.9613,
+              "executionMs": 67.1947,
+              "cpuMs": 66.781,
+              "peakMiB": 27.1719,
+              "arithmeticMs": 63.9185,
+              "jsonMs": 1.9368,
+              "fileMs": 1.3394,
+              "totalMs": 206.0886,
+              "processCpuMs": 163.079,
+              "processPeakMiB": 27.1875
+            },
+            {
+              "round": 6,
+              "python": "3.9.6",
+              "coldMs": 70.7453,
+              "executionMs": 72.0254,
+              "cpuMs": 70.387,
+              "peakMiB": 27.2969,
+              "arithmeticMs": 68.5011,
+              "jsonMs": 2.0543,
+              "fileMs": 1.47,
+              "totalMs": 426.739,
+              "processCpuMs": 185.626,
+              "processPeakMiB": 27.3125
+            },
+            {
+              "round": 7,
+              "python": "3.9.6",
+              "coldMs": 63.799,
+              "executionMs": 72.2085,
+              "cpuMs": 71.161,
+              "peakMiB": 27.9375,
+              "arithmeticMs": 65.237,
+              "jsonMs": 4.9506,
+              "fileMs": 2.021,
+              "totalMs": 418.0,
+              "processCpuMs": 172.842,
+              "processPeakMiB": 27.9531
+            },
+            {
+              "round": 8,
+              "python": "3.9.6",
+              "coldMs": 60.3496,
+              "executionMs": 65.0499,
+              "cpuMs": 64.768,
+              "peakMiB": 27.2812,
+              "arithmeticMs": 61.9743,
+              "jsonMs": 2.0234,
+              "fileMs": 1.0522,
+              "totalMs": 201.0441,
+              "processCpuMs": 161.032,
+              "processPeakMiB": 27.2969
+            },
+            {
+              "round": 9,
+              "python": "3.9.6",
+              "coldMs": 62.8367,
+              "executionMs": 66.3755,
+              "cpuMs": 65.957,
+              "peakMiB": 27.2656,
+              "arithmeticMs": 62.987,
+              "jsonMs": 1.9712,
+              "fileMs": 1.4172,
+              "totalMs": 205.5786,
+              "processCpuMs": 161.171,
+              "processPeakMiB": 27.2812
+            },
+            {
+              "round": 10,
+              "python": "3.9.6",
+              "coldMs": 65.7093,
+              "executionMs": 68.2275,
+              "cpuMs": 67.701,
+              "peakMiB": 27.3125,
+              "arithmeticMs": 64.6752,
+              "jsonMs": 1.997,
+              "fileMs": 1.5553,
+              "totalMs": 208.6113,
+              "processCpuMs": 164.893,
+              "processPeakMiB": 27.3281
+            },
+            {
+              "round": 11,
+              "python": "3.9.6",
+              "coldMs": 64.7866,
+              "executionMs": 66.3896,
+              "cpuMs": 65.827,
+              "peakMiB": 27.3281,
+              "arithmeticMs": 62.9518,
+              "jsonMs": 2.0128,
+              "fileMs": 1.425,
+              "totalMs": 207.5446,
+              "processCpuMs": 162.174,
+              "processPeakMiB": 27.3438
+            },
+            {
+              "round": 12,
+              "python": "3.9.6",
+              "coldMs": 68.2618,
+              "executionMs": 66.6776,
+              "cpuMs": 66.113,
+              "peakMiB": 27.2188,
+              "arithmeticMs": 63.2486,
+              "jsonMs": 1.9795,
+              "fileMs": 1.4496,
+              "totalMs": 209.5858,
+              "processCpuMs": 162.115,
+              "processPeakMiB": 27.2344
+            },
+            {
+              "round": 13,
+              "python": "3.9.6",
+              "coldMs": 66.3561,
+              "executionMs": 65.8107,
+              "cpuMs": 65.341,
+              "peakMiB": 27.2969,
+              "arithmeticMs": 62.5732,
+              "jsonMs": 1.9595,
+              "fileMs": 1.278,
+              "totalMs": 205.5767,
+              "processCpuMs": 160.414,
+              "processPeakMiB": 27.3125
+            },
+            {
+              "round": 14,
+              "python": "3.9.6",
+              "coldMs": 62.2839,
+              "executionMs": 65.7563,
+              "cpuMs": 65.288,
+              "peakMiB": 27.2188,
+              "arithmeticMs": 62.5335,
+              "jsonMs": 1.9057,
+              "fileMs": 1.3171,
+              "totalMs": 407.3377,
+              "processCpuMs": 164.253,
+              "processPeakMiB": 27.2344
+            },
+            {
+              "round": 15,
+              "python": "3.9.6",
+              "coldMs": 65.0598,
+              "executionMs": 65.8666,
+              "cpuMs": 65.314,
+              "peakMiB": 27.2188,
+              "arithmeticMs": 62.4236,
+              "jsonMs": 1.9836,
+              "fileMs": 1.4594,
+              "totalMs": 205.1867,
+              "processCpuMs": 160.746,
+              "processPeakMiB": 27.2344
+            },
+            {
+              "round": 16,
+              "python": "3.9.6",
+              "coldMs": 64.6189,
+              "executionMs": 66.4306,
+              "cpuMs": 65.954,
+              "peakMiB": 27.2812,
+              "arithmeticMs": 63.0642,
+              "jsonMs": 1.9862,
+              "fileMs": 1.3802,
+              "totalMs": 408.06,
+              "processCpuMs": 164.737,
+              "processPeakMiB": 27.2969
+            },
+            {
+              "round": 17,
+              "python": "3.9.6",
+              "coldMs": 63.7991,
+              "executionMs": 65.6981,
+              "cpuMs": 65.271,
+              "peakMiB": 27.2969,
+              "arithmeticMs": 62.5945,
+              "jsonMs": 1.9281,
+              "fileMs": 1.1755,
+              "totalMs": 206.2105,
+              "processCpuMs": 162.3,
+              "processPeakMiB": 27.2969
+            },
+            {
+              "round": 18,
+              "python": "3.9.6",
+              "coldMs": 64.877,
+              "executionMs": 66.3526,
+              "cpuMs": 65.939,
+              "peakMiB": 27.2656,
+              "arithmeticMs": 63.0885,
+              "jsonMs": 1.9397,
+              "fileMs": 1.3244,
+              "totalMs": 205.8579,
+              "processCpuMs": 161.211,
+              "processPeakMiB": 27.2812
+            },
+            {
+              "round": 19,
+              "python": "3.9.6",
+              "coldMs": 66.5063,
+              "executionMs": 66.5913,
+              "cpuMs": 66.14,
+              "peakMiB": 27.1719,
+              "arithmeticMs": 63.3101,
+              "jsonMs": 1.9796,
+              "fileMs": 1.3016,
+              "totalMs": 414.0243,
+              "processCpuMs": 168.155,
+              "processPeakMiB": 27.1719
+            },
+            {
+              "round": 20,
+              "python": "3.9.6",
+              "coldMs": 83.3352,
+              "executionMs": 66.9159,
+              "cpuMs": 66.397,
+              "peakMiB": 27.2969,
+              "arithmeticMs": 63.353,
+              "jsonMs": 2.2264,
+              "fileMs": 1.3365,
+              "totalMs": 226.7473,
+              "processCpuMs": 180.052,
+              "processPeakMiB": 27.2969
+            }
+          ],
+          "failures": [],
+          "summary": {
+            "coldMs": {
+              "median": 65.0436,
+              "p95": 70.7453
+            },
+            "executionMs": {
+              "median": 66.4502,
+              "p95": 72.0254
+            },
+            "cpuMs": {
+              "median": 66.0275,
+              "p95": 70.387
+            },
+            "peakMiB": {
+              "median": 27.2734,
+              "p95": 27.3281
+            },
+            "arithmeticMs": {
+              "median": 63.1209,
+              "p95": 66.4628
+            },
+            "jsonMs": {
+              "median": 1.9849,
+              "p95": 2.2264
+            },
+            "fileMs": {
+              "median": 1.3584,
+              "p95": 1.5553
+            },
+            "totalMs": {
+              "median": 209.0985,
+              "p95": 421.7803
+            },
+            "processCpuMs": {
+              "median": 163.666,
+              "p95": 180.052
+            },
+            "processPeakMiB": {
+              "median": 27.289,
+              "p95": 27.3438
+            }
+          },
+          "compatibility": {
+            "framework": "Deep Agents",
+            "version": "0.7.53",
+            "mode": "scripted-tool-calls",
+            "status": "pass",
+            "checks": [
+              {
+                "name": "write_file",
+                "passed": true
+              },
+              {
+                "name": "read_file",
+                "passed": true
+              },
+              {
+                "name": "execute",
+                "passed": true
+              }
+            ]
+          }
+        },
+        {
+          "id": "nono",
+          "version": "0.84.0",
+          "adapter": "nono-0.84.0",
+          "artifact": "sha256:c3eb6f6bfa12ecc038d5ab6431fc9ddb21ee71bacc877feabba351b6a9fc4b46",
+          "samples": [
+            {
+              "round": 1,
+              "python": "3.9.6",
+              "coldMs": 62.273,
+              "executionMs": 65.9089,
+              "cpuMs": 65.375,
+              "peakMiB": 27.25,
+              "arithmeticMs": 62.5445,
+              "jsonMs": 1.9783,
+              "fileMs": 1.3861,
+              "totalMs": 203.3773,
+              "processCpuMs": 160.632,
+              "processPeakMiB": 27.2656
+            },
+            {
+              "round": 2,
+              "python": "3.9.6",
+              "coldMs": 83.8197,
+              "executionMs": 65.3944,
+              "cpuMs": 65.051,
+              "peakMiB": 27.1719,
+              "arithmeticMs": 62.3065,
+              "jsonMs": 1.952,
+              "fileMs": 1.1359,
+              "totalMs": 226.2978,
+              "processCpuMs": 182.078,
+              "processPeakMiB": 27.1875
+            },
+            {
+              "round": 3,
+              "python": "3.9.6",
+              "coldMs": 96.7736,
+              "executionMs": 65.9861,
+              "cpuMs": 65.618,
+              "peakMiB": 27.2344,
+              "arithmeticMs": 62.873,
+              "jsonMs": 1.8635,
+              "fileMs": 1.2496,
+              "totalMs": 441.7674,
+              "processCpuMs": 195.051,
+              "processPeakMiB": 27.25
+            },
+            {
+              "round": 4,
+              "python": "3.9.6",
+              "coldMs": 62.9322,
+              "executionMs": 66.2212,
+              "cpuMs": 65.987,
+              "peakMiB": 27.3281,
+              "arithmeticMs": 63.1991,
+              "jsonMs": 1.9378,
+              "fileMs": 1.0843,
+              "totalMs": 412.4583,
+              "processCpuMs": 170.679,
+              "processPeakMiB": 27.3438
+            },
+            {
+              "round": 5,
+              "python": "3.9.6",
+              "coldMs": 64.8893,
+              "executionMs": 67.3736,
+              "cpuMs": 66.819,
+              "peakMiB": 27.2656,
+              "arithmeticMs": 63.8013,
+              "jsonMs": 2.1704,
+              "fileMs": 1.4019,
+              "totalMs": 211.945,
+              "processCpuMs": 169.936,
+              "processPeakMiB": 27.2812
+            },
+            {
+              "round": 6,
+              "python": "3.9.6",
+              "coldMs": 94.2279,
+              "executionMs": 66.9035,
+              "cpuMs": 66.486,
+              "peakMiB": 27.2812,
+              "arithmeticMs": 63.6308,
+              "jsonMs": 1.9312,
+              "fileMs": 1.3415,
+              "totalMs": 237.7419,
+              "processCpuMs": 194.289,
+              "processPeakMiB": 27.2969
+            },
+            {
+              "round": 7,
+              "python": "3.9.6",
+              "coldMs": 67.3171,
+              "executionMs": 66.4513,
+              "cpuMs": 65.987,
+              "peakMiB": 27.2656,
+              "arithmeticMs": 63.2307,
+              "jsonMs": 1.95,
+              "fileMs": 1.2705,
+              "totalMs": 411.0398,
+              "processCpuMs": 170.485,
+              "processPeakMiB": 27.2812
+            },
+            {
+              "round": 8,
+              "python": "3.9.6",
+              "coldMs": 68.5846,
+              "executionMs": 67.0795,
+              "cpuMs": 66.734,
+              "peakMiB": 27.1875,
+              "arithmeticMs": 63.8323,
+              "jsonMs": 2.0911,
+              "fileMs": 1.156,
+              "totalMs": 418.3478,
+              "processCpuMs": 169.138,
+              "processPeakMiB": 27.2031
+            },
+            {
+              "round": 9,
+              "python": "3.9.6",
+              "coldMs": 62.3206,
+              "executionMs": 66.1375,
+              "cpuMs": 65.481,
+              "peakMiB": 27.5781,
+              "arithmeticMs": 62.6466,
+              "jsonMs": 1.961,
+              "fileMs": 1.53,
+              "totalMs": 221.9112,
+              "processCpuMs": 177.57,
+              "processPeakMiB": 27.5781
+            },
+            {
+              "round": 10,
+              "python": "3.9.6",
+              "coldMs": 65.7434,
+              "executionMs": 66.8612,
+              "cpuMs": 66.327,
+              "peakMiB": 27.2812,
+              "arithmeticMs": 63.4788,
+              "jsonMs": 2.0083,
+              "fileMs": 1.374,
+              "totalMs": 212.5014,
+              "processCpuMs": 171.125,
+              "processPeakMiB": 27.2969
+            },
+            {
+              "round": 11,
+              "python": "3.9.6",
+              "coldMs": 63.8213,
+              "executionMs": 65.8817,
+              "cpuMs": 65.612,
+              "peakMiB": 27.2812,
+              "arithmeticMs": 62.7198,
+              "jsonMs": 2.0997,
+              "fileMs": 1.0622,
+              "totalMs": 203.649,
+              "processCpuMs": 161.246,
+              "processPeakMiB": 27.2969
+            },
+            {
+              "round": 12,
+              "python": "3.9.6",
+              "coldMs": 66.7525,
+              "executionMs": 66.937,
+              "cpuMs": 66.617,
+              "peakMiB": 27.1875,
+              "arithmeticMs": 63.8247,
+              "jsonMs": 1.9161,
+              "fileMs": 1.1962,
+              "totalMs": 424.1452,
+              "processCpuMs": 168.321,
+              "processPeakMiB": 27.2031
+            },
+            {
+              "round": 13,
+              "python": "3.9.6",
+              "coldMs": 60.5327,
+              "executionMs": 66.6529,
+              "cpuMs": 66.185,
+              "peakMiB": 27.2969,
+              "arithmeticMs": 63.2082,
+              "jsonMs": 1.9185,
+              "fileMs": 1.5262,
+              "totalMs": 404.4486,
+              "processCpuMs": 164.221,
+              "processPeakMiB": 27.2969
+            },
+            {
+              "round": 14,
+              "python": "3.9.6",
+              "coldMs": 95.2982,
+              "executionMs": 67.1826,
+              "cpuMs": 66.731,
+              "peakMiB": 27.2969,
+              "arithmeticMs": 63.9197,
+              "jsonMs": 1.9167,
+              "fileMs": 1.3463,
+              "totalMs": 237.3577,
+              "processCpuMs": 191.181,
+              "processPeakMiB": 27.3125
+            },
+            {
+              "round": 15,
+              "python": "3.9.6",
+              "coldMs": 63.4241,
+              "executionMs": 66.5035,
+              "cpuMs": 66.072,
+              "peakMiB": 27.1875,
+              "arithmeticMs": 63.16,
+              "jsonMs": 1.9894,
+              "fileMs": 1.3542,
+              "totalMs": 205.1588,
+              "processCpuMs": 160.201,
+              "processPeakMiB": 27.2031
+            },
+            {
+              "round": 16,
+              "python": "3.9.6",
+              "coldMs": 64.8864,
+              "executionMs": 66.1984,
+              "cpuMs": 65.792,
+              "peakMiB": 27.2188,
+              "arithmeticMs": 62.9339,
+              "jsonMs": 1.9272,
+              "fileMs": 1.3373,
+              "totalMs": 207.757,
+              "processCpuMs": 161.99,
+              "processPeakMiB": 27.2188
+            },
+            {
+              "round": 17,
+              "python": "3.9.6",
+              "coldMs": 62.5966,
+              "executionMs": 67.2329,
+              "cpuMs": 66.496,
+              "peakMiB": 27.3281,
+              "arithmeticMs": 63.7813,
+              "jsonMs": 2.0507,
+              "fileMs": 1.4009,
+              "totalMs": 409.426,
+              "processCpuMs": 164.905,
+              "processPeakMiB": 27.3438
+            },
+            {
+              "round": 18,
+              "python": "3.9.6",
+              "coldMs": 62.6126,
+              "executionMs": 66.3539,
+              "cpuMs": 65.88,
+              "peakMiB": 27.3125,
+              "arithmeticMs": 63.0399,
+              "jsonMs": 1.9163,
+              "fileMs": 1.3977,
+              "totalMs": 204.013,
+              "processCpuMs": 161.099,
+              "processPeakMiB": 27.3281
+            },
+            {
+              "round": 19,
+              "python": "3.9.6",
+              "coldMs": 88.355,
+              "executionMs": 68.1948,
+              "cpuMs": 67.552,
+              "peakMiB": 27.2812,
+              "arithmeticMs": 64.8847,
+              "jsonMs": 2.1852,
+              "fileMs": 1.1248,
+              "totalMs": 231.8024,
+              "processCpuMs": 189.926,
+              "processPeakMiB": 27.2969
+            },
+            {
+              "round": 20,
+              "python": "3.9.6",
+              "coldMs": 65.1574,
+              "executionMs": 65.67,
+              "cpuMs": 65.261,
+              "peakMiB": 27.2812,
+              "arithmeticMs": 62.5034,
+              "jsonMs": 1.9551,
+              "fileMs": 1.2115,
+              "totalMs": 207.2466,
+              "processCpuMs": 161.346,
+              "processPeakMiB": 27.2969
+            }
+          ],
+          "failures": [],
+          "summary": {
+            "coldMs": {
+              "median": 65.0233,
+              "p95": 95.2982
+            },
+            "executionMs": {
+              "median": 66.4774,
+              "p95": 67.3736
+            },
+            "cpuMs": {
+              "median": 66.0295,
+              "p95": 66.819
+            },
+            "peakMiB": {
+              "median": 27.2812,
+              "p95": 27.3281
+            },
+            "arithmeticMs": {
+              "median": 63.2036,
+              "p95": 63.9197
+            },
+            "jsonMs": {
+              "median": 1.9535,
+              "p95": 2.1704
+            },
+            "fileMs": {
+              "median": 1.3394,
+              "p95": 1.5262
+            },
+            "totalMs": {
+              "median": 229.0501,
+              "p95": 424.1452
+            },
+            "processCpuMs": {
+              "median": 169.537,
+              "p95": 194.289
+            },
+            "processPeakMiB": {
+              "median": 27.2969,
+              "p95": 27.3438
+            }
+          },
+          "compatibility": {
+            "framework": "Deep Agents",
+            "version": "0.7.53",
+            "mode": "scripted-tool-calls",
+            "status": "pass",
+            "checks": [
+              {
+                "name": "write_file",
+                "passed": true
+              },
+              {
+                "name": "read_file",
+                "passed": true
+              },
+              {
+                "name": "execute",
+                "passed": true
+              }
+            ]
+          }
+        }
+      ],
+      "finishedAt": "2026-12-20T15:40:03+00:00"
+    },
+    {
+      "startedAt": "2026-12-20T15:45:59+00:00",
+      "suite": "local-process-v1",
+      "taskSha256": "cc4d4bc5ebeeba7bb26d733dd194ddd83840e7ced37257964fce023ec7b0df7b",
+      "host": {
+        "os": "macOS 27.2.1",
+        "arch": "arm64",
+        "cpu": "Apple M6",
+        "cores": 12,
+        "runnerPython": "3.12.16",
+        "node": "v26.12.1"
+      },
+      "rounds": 20,
+      "results": [
+        {
+          "id": "anthropic-srt",
+          "version": "0.0.83",
+          "adapter": "srt-previous",
+          "artifact": "sha512-yEusORnVJrNseF/9fvjVYyk6tr79/aFbIB3T/X8p2puLZdaaiGNeYN50v0CE+1DT70v7XuzKOAnTivh1f5cksA==",
+          "samples": [
+            {
+              "round": 1,
+              "python": "3.9.6",
+              "coldMs": 125.0533,
+              "executionMs": 66.0412,
+              "cpuMs": 65.597,
+              "peakMiB": 27.2188,
+              "arithmeticMs": 62.8326,
+              "jsonMs": 1.8978,
+              "fileMs": 1.3108,
+              "totalMs": 249.0536,
+              "processCpuMs": 231.714,
+              "processPeakMiB": 73.625
+            },
+            {
+              "round": 2,
+              "python": "3.9.6",
+              "coldMs": 135.0295,
+              "executionMs": 65.9477,
+              "cpuMs": 65.271,
+              "peakMiB": 27.3281,
+              "arithmeticMs": 62.594,
+              "jsonMs": 1.9709,
+              "fileMs": 1.3828,
+              "totalMs": 254.9096,
+              "processCpuMs": 252.966,
+              "processPeakMiB": 73.8281
+            },
+            {
+              "round": 3,
+              "python": "3.9.6",
+              "coldMs": 139.5356,
+              "executionMs": 65.2975,
+              "cpuMs": 64.806,
+              "peakMiB": 27.2812,
+              "arithmeticMs": 62.0348,
+              "jsonMs": 1.9011,
+              "fileMs": 1.3617,
+              "totalMs": 258.1473,
+              "processCpuMs": 254.079,
+              "processPeakMiB": 73.75
+            },
+            {
+              "round": 4,
+              "python": "3.9.6",
+              "coldMs": 107.6378,
+              "executionMs": 67.9279,
+              "cpuMs": 67.458,
+              "peakMiB": 27.375,
+              "arithmeticMs": 64.5675,
+              "jsonMs": 2.0048,
+              "fileMs": 1.3557,
+              "totalMs": 230.5337,
+              "processCpuMs": 230.751,
+              "processPeakMiB": 73.6719
+            },
+            {
+              "round": 5,
+              "python": "3.9.6",
+              "coldMs": 111.3002,
+              "executionMs": 66.3356,
+              "cpuMs": 65.841,
+              "peakMiB": 27.3281,
+              "arithmeticMs": 62.892,
+              "jsonMs": 1.9544,
+              "fileMs": 1.4892,
+              "totalMs": 233.3148,
+              "processCpuMs": 233.235,
+              "processPeakMiB": 73.5469
+            },
+            {
+              "round": 6,
+              "python": "3.9.6",
+              "coldMs": 144.8494,
+              "executionMs": 65.8866,
+              "cpuMs": 65.467,
+              "peakMiB": 27.2344,
+              "arithmeticMs": 62.6893,
+              "jsonMs": 1.8785,
+              "fileMs": 1.3188,
+              "totalMs": 264.6367,
+              "processCpuMs": 261.807,
+              "processPeakMiB": 73.6094
+            },
+            {
+              "round": 7,
+              "python": "3.9.6",
+              "coldMs": 147.5203,
+              "executionMs": 66.0667,
+              "cpuMs": 65.735,
+              "peakMiB": 27.2188,
+              "arithmeticMs": 62.9215,
+              "jsonMs": 2.0183,
+              "fileMs": 1.127,
+              "totalMs": 267.1212,
+              "processCpuMs": 265.048,
+              "processPeakMiB": 73.5781
+            },
+            {
+              "round": 8,
+              "python": "3.9.6",
+              "coldMs": 141.4438,
+              "executionMs": 64.8057,
+              "cpuMs": 64.359,
+              "peakMiB": 27.2344,
+              "arithmeticMs": 61.6015,
+              "jsonMs": 1.8796,
+              "fileMs": 1.3246,
+              "totalMs": 259.4418,
+              "processCpuMs": 259.607,
+              "processPeakMiB": 73.7812
+            },
+            {
+              "round": 9,
+              "python": "3.9.6",
+              "coldMs": 107.6847,
+              "executionMs": 64.6364,
+              "cpuMs": 64.163,
+              "peakMiB": 27.2344,
+              "arithmeticMs": 61.3055,
+              "jsonMs": 1.9744,
+              "fileMs": 1.3565,
+              "totalMs": 225.8361,
+              "processCpuMs": 226.187,
+              "processPeakMiB": 73.75
+            },
+            {
+              "round": 10,
+              "python": "3.9.6",
+              "coldMs": 139.7702,
+              "executionMs": 65.9385,
+              "cpuMs": 65.396,
+              "peakMiB": 27.25,
+              "arithmeticMs": 62.6653,
+              "jsonMs": 1.8891,
+              "fileMs": 1.3842,
+              "totalMs": 260.2283,
+              "processCpuMs": 258.64,
+              "processPeakMiB": 73.7656
+            },
+            {
+              "round": 11,
+              "python": "3.9.6",
+              "coldMs": 142.3639,
+              "executionMs": 65.3035,
+              "cpuMs": 64.773,
+              "peakMiB": 27.3125,
+              "arithmeticMs": 62.0296,
+              "jsonMs": 1.913,
+              "fileMs": 1.3609,
+              "totalMs": 261.2027,
+              "processCpuMs": 260.153,
+              "processPeakMiB": 73.8438
+            },
+            {
+              "round": 12,
+              "python": "3.9.6",
+              "coldMs": 131.5814,
+              "executionMs": 65.7581,
+              "cpuMs": 65.293,
+              "peakMiB": 27.3594,
+              "arithmeticMs": 62.4983,
+              "jsonMs": 1.9105,
+              "fileMs": 1.3493,
+              "totalMs": 250.9698,
+              "processCpuMs": 249.983,
+              "processPeakMiB": 73.6094
+            },
+            {
+              "round": 13,
+              "python": "3.9.6",
+              "coldMs": 130.7649,
+              "executionMs": 66.228,
+              "cpuMs": 65.743,
+              "peakMiB": 27.25,
+              "arithmeticMs": 63.0699,
+              "jsonMs": 1.8849,
+              "fileMs": 1.2731,
+              "totalMs": 251.4364,
+              "processCpuMs": 249.695,
+              "processPeakMiB": 73.1562
+            },
+            {
+              "round": 14,
+              "python": "3.9.6",
+              "coldMs": 135.8448,
+              "executionMs": 66.5341,
+              "cpuMs": 66.109,
+              "peakMiB": 27.2031,
+              "arithmeticMs": 63.3143,
+              "jsonMs": 1.9246,
+              "fileMs": 1.2953,
+              "totalMs": 256.2713,
+              "processCpuMs": 256.133,
+              "processPeakMiB": 73.4844
+            },
+            {
+              "round": 15,
+              "python": "3.9.6",
+              "coldMs": 141.2975,
+              "executionMs": 65.953,
+              "cpuMs": 65.44,
+              "peakMiB": 27.2969,
+              "arithmeticMs": 62.7081,
+              "jsonMs": 1.9092,
+              "fileMs": 1.3357,
+              "totalMs": 261.9135,
+              "processCpuMs": 260.697,
+              "processPeakMiB": 73.7344
+            },
+            {
+              "round": 16,
+              "python": "3.9.6",
+              "coldMs": 139.5359,
+              "executionMs": 66.4271,
+              "cpuMs": 65.952,
+              "peakMiB": 27.2344,
+              "arithmeticMs": 63.0428,
+              "jsonMs": 2.0054,
+              "fileMs": 1.3789,
+              "totalMs": 259.7902,
+              "processCpuMs": 258.233,
+              "processPeakMiB": 73.5156
+            },
+            {
+              "round": 17,
+              "python": "3.9.6",
+              "coldMs": 107.454,
+              "executionMs": 65.1429,
+              "cpuMs": 64.657,
+              "peakMiB": 27.3438,
+              "arithmeticMs": 61.9081,
+              "jsonMs": 1.8927,
+              "fileMs": 1.342,
+              "totalMs": 227.9862,
+              "processCpuMs": 228.096,
+              "processPeakMiB": 73.5781
+            },
+            {
+              "round": 18,
+              "python": "3.9.6",
+              "coldMs": 110.0375,
+              "executionMs": 68.7338,
+              "cpuMs": 68.022,
+              "peakMiB": 27.9062,
+              "arithmeticMs": 65.713,
+              "jsonMs": 1.9755,
+              "fileMs": 1.0453,
+              "totalMs": 248.0136,
+              "processCpuMs": 245.628,
+              "processPeakMiB": 73.625
+            },
+            {
+              "round": 19,
+              "python": "3.9.6",
+              "coldMs": 141.3908,
+              "executionMs": 65.0062,
+              "cpuMs": 64.546,
+              "peakMiB": 27.3281,
+              "arithmeticMs": 61.7828,
+              "jsonMs": 1.901,
+              "fileMs": 1.3225,
+              "totalMs": 259.4918,
+              "processCpuMs": 258.168,
+              "processPeakMiB": 73.625
+            },
+            {
+              "round": 20,
+              "python": "3.9.6",
+              "coldMs": 150.7631,
+              "executionMs": 66.1832,
+              "cpuMs": 65.859,
+              "peakMiB": 27.3281,
+              "arithmeticMs": 62.798,
+              "jsonMs": 2.1925,
+              "fileMs": 1.1927,
+              "totalMs": 274.2487,
+              "processCpuMs": 273.77,
+              "processPeakMiB": 73.7188
+            }
+          ],
+          "failures": [],
+          "summary": {
+            "coldMs": {
+              "median": 137.6902,
+              "p95": 147.5203
+            },
+            "executionMs": {
+              "median": 65.9504,
+              "p95": 67.9279
+            },
+            "cpuMs": {
+              "median": 65.4535,
+              "p95": 67.458
+            },
+            "peakMiB": {
+              "median": 27.289,
+              "p95": 27.375
+            },
+            "arithmeticMs": {
+              "median": 62.6987,
+              "p95": 64.5675
+            },
+            "jsonMs": {
+              "median": 1.9118,
+              "p95": 2.0183
+            },
+            "fileMs": {
+              "median": 1.3389,
+              "p95": 1.3842
+            },
+            "totalMs": {
+              "median": 257.2093,
+              "p95": 267.1212
+            },
+            "processCpuMs": {
+              "median": 255.106,
+              "p95": 265.048
+            },
+            "processPeakMiB": {
+              "median": 73.625,
+              "p95": 73.8281
+            }
+          },
+          "compatibility": {
+            "framework": "Deep Agents",
+            "version": "0.7.53",
+            "mode": "scripted-tool-calls",
+            "status": "pass",
+            "checks": [
+              {
+                "name": "write_file",
+                "passed": true
+              },
+              {
+                "name": "read_file",
+                "passed": true
+              },
+              {
+                "name": "execute",
+                "passed": true
+              }
+            ]
+          }
+        },
+        {
+          "id": "anthropic-srt",
+          "version": "0.0.84",
+          "adapter": "srt-current",
+          "artifact": "sha512-uwaZWMpoaZ8mqIsbCRwtsTMFi1eXcuKSZryjijvej63jb8y934KE3B9VMIAUZkpQOV2YECVjeJWNJccd5yz0Og==",
+          "samples": [
+            {
+              "round": 1,
+              "python": "3.9.6",
+              "coldMs": 118.7096,
+              "executionMs": 64.5883,
+              "cpuMs": 64.11,
+              "peakMiB": 27.2656,
+              "arithmeticMs": 61.4661,
+              "jsonMs": 1.9351,
+              "fileMs": 1.1871,
+              "totalMs": 236.91,
+              "processCpuMs": 232.677,
+              "processPeakMiB": 73.8594
+            },
+            {
+              "round": 2,
+              "python": "3.9.6",
+              "coldMs": 109.4821,
+              "executionMs": 66.2264,
+              "cpuMs": 65.884,
+              "peakMiB": 27.3125,
+              "arithmeticMs": 63.2107,
+              "jsonMs": 1.9699,
+              "fileMs": 1.0458,
+              "totalMs": 229.6121,
+              "processCpuMs": 230.745,
+              "processPeakMiB": 73.9375
+            },
+            {
+              "round": 3,
+              "python": "3.9.6",
+              "coldMs": 108.7498,
+              "executionMs": 83.5484,
+              "cpuMs": 81.247,
+              "peakMiB": 27.3125,
+              "arithmeticMs": 80.2,
+              "jsonMs": 1.9579,
+              "fileMs": 1.3905,
+              "totalMs": 245.6721,
+              "processCpuMs": 244.005,
+              "processPeakMiB": 73.6719
+            },
+            {
+              "round": 4,
+              "python": "3.9.6",
+              "coldMs": 109.857,
+              "executionMs": 65.987,
+              "cpuMs": 65.502,
+              "peakMiB": 27.2344,
+              "arithmeticMs": 62.6728,
+              "jsonMs": 1.9979,
+              "fileMs": 1.3163,
+              "totalMs": 229.4901,
+              "processCpuMs": 230.085,
+              "processPeakMiB": 73.9219
+            },
+            {
+              "round": 5,
+              "python": "3.9.6",
+              "coldMs": 111.2075,
+              "executionMs": 64.9976,
+              "cpuMs": 64.688,
+              "peakMiB": 27.2344,
+              "arithmeticMs": 61.9178,
+              "jsonMs": 1.9281,
+              "fileMs": 1.1518,
+              "totalMs": 230.4582,
+              "processCpuMs": 231.137,
+              "processPeakMiB": 73.6875
+            },
+            {
+              "round": 6,
+              "python": "3.9.6",
+              "coldMs": 141.0325,
+              "executionMs": 65.8805,
+              "cpuMs": 65.426,
+              "peakMiB": 27.3125,
+              "arithmeticMs": 62.6722,
+              "jsonMs": 1.914,
+              "fileMs": 1.2943,
+              "totalMs": 260.7868,
+              "processCpuMs": 258.721,
+              "processPeakMiB": 73.6875
+            },
+            {
+              "round": 7,
+              "python": "3.9.6",
+              "coldMs": 111.0275,
+              "executionMs": 65.4147,
+              "cpuMs": 64.971,
+              "peakMiB": 27.375,
+              "arithmeticMs": 62.156,
+              "jsonMs": 1.9138,
+              "fileMs": 1.3448,
+              "totalMs": 231.7604,
+              "processCpuMs": 230.992,
+              "processPeakMiB": 73.5312
+            },
+            {
+              "round": 8,
+              "python": "3.9.6",
+              "coldMs": 109.0018,
+              "executionMs": 64.8701,
+              "cpuMs": 64.335,
+              "peakMiB": 27.3594,
+              "arithmeticMs": 61.5972,
+              "jsonMs": 1.9334,
+              "fileMs": 1.3396,
+              "totalMs": 226.989,
+              "processCpuMs": 227.613,
+              "processPeakMiB": 73.7969
+            },
+            {
+              "round": 9,
+              "python": "3.9.6",
+              "coldMs": 110.7387,
+              "executionMs": 80.7828,
+              "cpuMs": 79.753,
+              "peakMiB": 27.375,
+              "arithmeticMs": 77.3322,
+              "jsonMs": 1.9546,
+              "fileMs": 1.496,
+              "totalMs": 245.7951,
+              "processCpuMs": 246.343,
+              "processPeakMiB": 73.7188
+            },
+            {
+              "round": 10,
+              "python": "3.9.6",
+              "coldMs": 112.4716,
+              "executionMs": 63.9922,
+              "cpuMs": 63.763,
+              "peakMiB": 27.2344,
+              "arithmeticMs": 61.0225,
+              "jsonMs": 1.8917,
+              "fileMs": 1.078,
+              "totalMs": 230.1848,
+              "processCpuMs": 228.093,
+              "processPeakMiB": 73.4062
+            },
+            {
+              "round": 11,
+              "python": "3.9.6",
+              "coldMs": 112.2031,
+              "executionMs": 66.3897,
+              "cpuMs": 65.977,
+              "peakMiB": 27.25,
+              "arithmeticMs": 63.1397,
+              "jsonMs": 1.9352,
+              "fileMs": 1.3149,
+              "totalMs": 232.1515,
+              "processCpuMs": 232.379,
+              "processPeakMiB": 74.0156
+            },
+            {
+              "round": 12,
+              "python": "3.9.6",
+              "coldMs": 110.4495,
+              "executionMs": 82.4257,
+              "cpuMs": 80.235,
+              "peakMiB": 27.2812,
+              "arithmeticMs": 78.8182,
+              "jsonMs": 2.2904,
+              "fileMs": 1.3172,
+              "totalMs": 247.2009,
+              "processCpuMs": 245.351,
+              "processPeakMiB": 73.4375
+            },
+            {
+              "round": 13,
+              "python": "3.9.6",
+              "coldMs": 110.6583,
+              "executionMs": 66.8299,
+              "cpuMs": 66.334,
+              "peakMiB": 27.25,
+              "arithmeticMs": 63.5894,
+              "jsonMs": 1.9692,
+              "fileMs": 1.2713,
+              "totalMs": 232.5749,
+              "processCpuMs": 232.551,
+              "processPeakMiB": 73.8438
+            },
+            {
+              "round": 14,
+              "python": "3.9.6",
+              "coldMs": 142.3693,
+              "executionMs": 67.1578,
+              "cpuMs": 66.65,
+              "peakMiB": 27.2344,
+              "arithmeticMs": 63.8805,
+              "jsonMs": 1.9561,
+              "fileMs": 1.3213,
+              "totalMs": 263.3045,
+              "processCpuMs": 261.53,
+              "processPeakMiB": 73.9219
+            },
+            {
+              "round": 15,
+              "python": "3.9.6",
+              "coldMs": 109.4543,
+              "executionMs": 65.4755,
+              "cpuMs": 65.239,
+              "peakMiB": 27.2188,
+              "arithmeticMs": 62.5082,
+              "jsonMs": 1.9257,
+              "fileMs": 1.0416,
+              "totalMs": 229.0732,
+              "processCpuMs": 229.282,
+              "processPeakMiB": 73.8438
+            },
+            {
+              "round": 16,
+              "python": "3.9.6",
+              "coldMs": 108.86,
+              "executionMs": 66.1785,
+              "cpuMs": 65.641,
+              "peakMiB": 27.2656,
+              "arithmeticMs": 62.9475,
+              "jsonMs": 1.8947,
+              "fileMs": 1.3362,
+              "totalMs": 228.4695,
+              "processCpuMs": 228.211,
+              "processPeakMiB": 73.5938
+            },
+            {
+              "round": 17,
+              "python": "3.9.6",
+              "coldMs": 111.0098,
+              "executionMs": 66.1847,
+              "cpuMs": 65.802,
+              "peakMiB": 27.3594,
+              "arithmeticMs": 62.9503,
+              "jsonMs": 1.9115,
+              "fileMs": 1.3229,
+              "totalMs": 230.5949,
+              "processCpuMs": 231.8,
+              "processPeakMiB": 73.7031
+            },
+            {
+              "round": 18,
+              "python": "3.9.6",
+              "coldMs": 134.8145,
+              "executionMs": 66.376,
+              "cpuMs": 65.848,
+              "peakMiB": 27.25,
+              "arithmeticMs": 62.9485,
+              "jsonMs": 2.0238,
+              "fileMs": 1.4037,
+              "totalMs": 255.326,
+              "processCpuMs": 254.219,
+              "processPeakMiB": 73.8906
+            },
+            {
+              "round": 19,
+              "python": "3.9.6",
+              "coldMs": 112.8148,
+              "executionMs": 66.212,
+              "cpuMs": 65.645,
+              "peakMiB": 27.3594,
+              "arithmeticMs": 62.7753,
+              "jsonMs": 2.039,
+              "fileMs": 1.3977,
+              "totalMs": 232.6962,
+              "processCpuMs": 232.43,
+              "processPeakMiB": 73.7344
+            },
+            {
+              "round": 20,
+              "python": "3.9.6",
+              "coldMs": 132.2409,
+              "executionMs": 66.1062,
+              "cpuMs": 65.694,
+              "peakMiB": 27.3125,
+              "arithmeticMs": 63.0998,
+              "jsonMs": 1.9412,
+              "fileMs": 1.0651,
+              "totalMs": 252.8185,
+              "processCpuMs": 251.753,
+              "processPeakMiB": 74.2344
+            }
+          ],
+          "failures": [],
+          "summary": {
+            "coldMs": {
+              "median": 111.0187,
+              "p95": 141.0325
+            },
+            "executionMs": {
+              "median": 66.1816,
+              "p95": 82.4257
+            },
+            "cpuMs": {
+              "median": 65.6695,
+              "p95": 80.235
+            },
+            "peakMiB": {
+              "median": 27.2734,
+              "p95": 27.375
+            },
+            "arithmeticMs": {
+              "median": 62.948,
+              "p95": 78.8182
+            },
+            "jsonMs": {
+              "median": 1.9382,
+              "p95": 2.039
+            },
+            "fileMs": {
+              "median": 1.3167,
+              "p95": 1.4037
+            },
+            "totalMs": {
+              "median": 232.3632,
+              "p95": 260.7868
+            },
+            "processCpuMs": {
+              "median": 232.4045,
+              "p95": 258.721
+            },
+            "processPeakMiB": {
+              "median": 73.7656,
+              "p95": 74.0156
+            }
+          },
+          "compatibility": {
+            "framework": "Deep Agents",
+            "version": "0.7.53",
+            "mode": "scripted-tool-calls",
+            "status": "pass",
+            "checks": [
+              {
+                "name": "write_file",
+                "passed": true
+              },
+              {
+                "name": "read_file",
+                "passed": true
+              },
+              {
+                "name": "execute",
+                "passed": true
+              }
+            ]
+          }
+        },
+        {
+          "id": "nono",
+          "version": "0.83.0",
+          "adapter": "nono-0.83.0",
+          "artifact": "sha256:3012c50805ba5116e750c51880af19c077df4ce728a7d6e1cdf612f48c0ad39e",
+          "samples": [
+            {
+              "round": 1,
+              "python": "3.9.6",
+              "coldMs": 68.6898,
+              "executionMs": 65.7999,
+              "cpuMs": 65.482,
+              "peakMiB": 27.2969,
+              "arithmeticMs": 62.8718,
+              "jsonMs": 1.8859,
+              "fileMs": 1.0422,
+              "totalMs": 208.0797,
+              "processCpuMs": 162.072,
+              "processPeakMiB": 27.3125
+            },
+            {
+              "round": 2,
+              "python": "3.9.6",
+              "coldMs": 66.0401,
+              "executionMs": 66.3383,
+              "cpuMs": 65.941,
+              "peakMiB": 27.2812,
+              "arithmeticMs": 63.0523,
+              "jsonMs": 1.9287,
+              "fileMs": 1.3573,
+              "totalMs": 411.1432,
+              "processCpuMs": 163.565,
+              "processPeakMiB": 27.2969
+            },
+            {
+              "round": 3,
+              "python": "3.9.6",
+              "coldMs": 63.4393,
+              "executionMs": 66.3259,
+              "cpuMs": 65.796,
+              "peakMiB": 27.2812,
+              "arithmeticMs": 62.9744,
+              "jsonMs": 1.9112,
+              "fileMs": 1.4403,
+              "totalMs": 208.9504,
+              "processCpuMs": 163.082,
+              "processPeakMiB": 27.2969
+            },
+            {
+              "round": 4,
+              "python": "3.9.6",
+              "coldMs": 65.2703,
+              "executionMs": 66.1658,
+              "cpuMs": 65.767,
+              "peakMiB": 27.1719,
+              "arithmeticMs": 63.0463,
+              "jsonMs": 1.9073,
+              "fileMs": 1.2122,
+              "totalMs": 206.8707,
+              "processCpuMs": 159.461,
+              "processPeakMiB": 27.1875
+            },
+            {
+              "round": 5,
+              "python": "3.9.6",
+              "coldMs": 75.2733,
+              "executionMs": 66.3785,
+              "cpuMs": 65.961,
+              "peakMiB": 27.25,
+              "arithmeticMs": 63.2167,
+              "jsonMs": 1.8878,
+              "fileMs": 1.2739,
+              "totalMs": 420.9787,
+              "processCpuMs": 167.388,
+              "processPeakMiB": 27.2656
+            },
+            {
+              "round": 6,
+              "python": "3.9.6",
+              "coldMs": 65.3942,
+              "executionMs": 65.0102,
+              "cpuMs": 64.684,
+              "peakMiB": 27.2344,
+              "arithmeticMs": 61.9803,
+              "jsonMs": 1.9175,
+              "fileMs": 1.1124,
+              "totalMs": 206.2423,
+              "processCpuMs": 159.731,
+              "processPeakMiB": 27.25
+            },
+            {
+              "round": 7,
+              "python": "3.9.6",
+              "coldMs": 65.6347,
+              "executionMs": 65.8623,
+              "cpuMs": 65.378,
+              "peakMiB": 27.3281,
+              "arithmeticMs": 62.4707,
+              "jsonMs": 2.0873,
+              "fileMs": 1.3043,
+              "totalMs": 207.2208,
+              "processCpuMs": 160.029,
+              "processPeakMiB": 27.3438
+            },
+            {
+              "round": 8,
+              "python": "3.9.6",
+              "coldMs": 65.0516,
+              "executionMs": 65.2708,
+              "cpuMs": 64.836,
+              "peakMiB": 27.2344,
+              "arithmeticMs": 62.0459,
+              "jsonMs": 1.8948,
+              "fileMs": 1.3301,
+              "totalMs": 203.3927,
+              "processCpuMs": 158.972,
+              "processPeakMiB": 27.25
+            },
+            {
+              "round": 9,
+              "python": "3.9.6",
+              "coldMs": 64.6869,
+              "executionMs": 66.4221,
+              "cpuMs": 65.917,
+              "peakMiB": 27.1719,
+              "arithmeticMs": 63.0066,
+              "jsonMs": 2.0303,
+              "fileMs": 1.3853,
+              "totalMs": 410.2023,
+              "processCpuMs": 165.56,
+              "processPeakMiB": 27.1875
+            },
+            {
+              "round": 10,
+              "python": "3.9.6",
+              "coldMs": 70.9953,
+              "executionMs": 66.8553,
+              "cpuMs": 66.515,
+              "peakMiB": 27.1719,
+              "arithmeticMs": 63.888,
+              "jsonMs": 1.9418,
+              "fileMs": 1.0256,
+              "totalMs": 416.6555,
+              "processCpuMs": 167.908,
+              "processPeakMiB": 27.1875
+            },
+            {
+              "round": 11,
+              "python": "3.9.6",
+              "coldMs": 62.8068,
+              "executionMs": 64.956,
+              "cpuMs": 64.664,
+              "peakMiB": 27.1719,
+              "arithmeticMs": 61.925,
+              "jsonMs": 1.9547,
+              "fileMs": 1.0762,
+              "totalMs": 202.4212,
+              "processCpuMs": 158.356,
+              "processPeakMiB": 27.1875
+            },
+            {
+              "round": 12,
+              "python": "3.9.6",
+              "coldMs": 67.8213,
+              "executionMs": 65.3558,
+              "cpuMs": 64.84,
+              "peakMiB": 27.2969,
+              "arithmeticMs": 62.0647,
+              "jsonMs": 1.9278,
+              "fileMs": 1.3634,
+              "totalMs": 412.729,
+              "processCpuMs": 163.37,
+              "processPeakMiB": 27.3125
+            },
+            {
+              "round": 13,
+              "python": "3.9.6",
+              "coldMs": 64.2761,
+              "executionMs": 66.2703,
+              "cpuMs": 65.765,
+              "peakMiB": 27.3281,
+              "arithmeticMs": 62.9855,
+              "jsonMs": 1.96,
+              "fileMs": 1.3248,
+              "totalMs": 206.4696,
+              "processCpuMs": 161.835,
+              "processPeakMiB": 27.3438
+            },
+            {
+              "round": 14,
+              "python": "3.9.6",
+              "coldMs": 65.4115,
+              "executionMs": 67.3949,
+              "cpuMs": 66.925,
+              "peakMiB": 27.2656,
+              "arithmeticMs": 64.0752,
+              "jsonMs": 2.0253,
+              "fileMs": 1.2944,
+              "totalMs": 206.1753,
+              "processCpuMs": 161.635,
+              "processPeakMiB": 27.2812
+            },
+            {
+              "round": 15,
+              "python": "3.9.6",
+              "coldMs": 63.1662,
+              "executionMs": 75.3817,
+              "cpuMs": 74.103,
+              "peakMiB": 27.2344,
+              "arithmeticMs": 72.0911,
+              "jsonMs": 1.9222,
+              "fileMs": 1.3685,
+              "totalMs": 215.3578,
+              "processCpuMs": 168.466,
+              "processPeakMiB": 27.25
+            },
+            {
+              "round": 16,
+              "python": "3.9.6",
+              "coldMs": 66.5077,
+              "executionMs": 66.9328,
+              "cpuMs": 66.469,
+              "peakMiB": 27.1719,
+              "arithmeticMs": 63.6572,
+              "jsonMs": 1.9623,
+              "fileMs": 1.3133,
+              "totalMs": 207.4973,
+              "processCpuMs": 160.681,
+              "processPeakMiB": 27.1875
+            },
+            {
+              "round": 17,
+              "python": "3.9.6",
+              "coldMs": 61.8923,
+              "executionMs": 65.6191,
+              "cpuMs": 65.175,
+              "peakMiB": 27.3281,
+              "arithmeticMs": 62.2551,
+              "jsonMs": 2.0547,
+              "fileMs": 1.3093,
+              "totalMs": 202.1204,
+              "processCpuMs": 159.338,
+              "processPeakMiB": 27.3438
+            },
+            {
+              "round": 18,
+              "python": "3.9.6",
+              "coldMs": 68.1474,
+              "executionMs": 67.347,
+              "cpuMs": 66.738,
+              "peakMiB": 27.2969,
+              "arithmeticMs": 63.7662,
+              "jsonMs": 2.1933,
+              "fileMs": 1.3875,
+              "totalMs": 417.0835,
+              "processCpuMs": 166.579,
+              "processPeakMiB": 27.3125
+            },
+            {
+              "round": 19,
+              "python": "3.9.6",
+              "coldMs": 68.7535,
+              "executionMs": 65.995,
+              "cpuMs": 65.523,
+              "peakMiB": 27.3281,
+              "arithmeticMs": 62.7865,
+              "jsonMs": 1.9056,
+              "fileMs": 1.3029,
+              "totalMs": 211.3185,
+              "processCpuMs": 165.397,
+              "processPeakMiB": 27.3438
+            },
+            {
+              "round": 20,
+              "python": "3.9.6",
+              "coldMs": 59.9797,
+              "executionMs": 65.7266,
+              "cpuMs": 65.401,
+              "peakMiB": 27.3438,
+              "arithmeticMs": 62.6891,
+              "jsonMs": 2.0051,
+              "fileMs": 1.0324,
+              "totalMs": 200.5154,
+              "processCpuMs": 160.458,
+              "processPeakMiB": 27.3594
+            }
+          ],
+          "failures": [],
+          "summary": {
+            "coldMs": {
+              "median": 65.4029,
+              "p95": 70.9953
+            },
+            "executionMs": {
+              "median": 66.2181,
+              "p95": 67.3949
+            },
+            "cpuMs": {
+              "median": 65.766,
+              "p95": 66.925
+            },
+            "peakMiB": {
+              "median": 27.2734,
+              "p95": 27.3281
+            },
+            "arithmeticMs": {
+              "median": 62.98,
+              "p95": 64.0752
+            },
+            "jsonMs": {
+              "median": 1.9352,
+              "p95": 2.0873
+            },
+            "fileMs": {
+              "median": 1.3068,
+              "p95": 1.3875
+            },
+            "totalMs": {
+              "median": 207.7885,
+              "p95": 417.0835
+            },
+            "processCpuMs": {
+              "median": 161.9535,
+              "p95": 167.908
+            },
+            "processPeakMiB": {
+              "median": 27.289,
+              "p95": 27.3438
+            }
+          },
+          "compatibility": {
+            "framework": "Deep Agents",
+            "version": "0.7.53",
+            "mode": "scripted-tool-calls",
+            "status": "pass",
+            "checks": [
+              {
+                "name": "write_file",
+                "passed": true
+              },
+              {
+                "name": "read_file",
+                "passed": true
+              },
+              {
+                "name": "execute",
+                "passed": true
+              }
+            ]
+          }
+        },
+        {
+          "id": "nono",
+          "version": "0.84.0",
+          "adapter": "nono-0.84.0",
+          "artifact": "sha256:c3eb6f6bfa12ecc038d5ab6431fc9ddb21ee71bacc877feabba351b6a9fc4b46",
+          "samples": [
+            {
+              "round": 1,
+              "python": "3.9.6",
+              "coldMs": 63.6043,
+              "executionMs": 66.2056,
+              "cpuMs": 65.765,
+              "peakMiB": 27.2188,
+              "arithmeticMs": 63.0032,
+              "jsonMs": 1.907,
+              "fileMs": 1.2955,
+              "totalMs": 206.2318,
+              "processCpuMs": 162.752,
+              "processPeakMiB": 27.2344
+            },
+            {
+              "round": 2,
+              "python": "3.9.6",
+              "coldMs": 95.0807,
+              "executionMs": 65.7253,
+              "cpuMs": 65.172,
+              "peakMiB": 27.1875,
+              "arithmeticMs": 62.4512,
+              "jsonMs": 1.9283,
+              "fileMs": 1.3459,
+              "totalMs": 440.4535,
+              "processCpuMs": 192.428,
+              "processPeakMiB": 27.2031
+            },
+            {
+              "round": 3,
+              "python": "3.9.6",
+              "coldMs": 68.3422,
+              "executionMs": 65.4274,
+              "cpuMs": 64.96,
+              "peakMiB": 27.1719,
+              "arithmeticMs": 62.1743,
+              "jsonMs": 1.9288,
+              "fileMs": 1.3242,
+              "totalMs": 415.299,
+              "processCpuMs": 163.965,
+              "processPeakMiB": 27.1875
+            },
+            {
+              "round": 4,
+              "python": "3.9.6",
+              "coldMs": 65.5958,
+              "executionMs": 65.6557,
+              "cpuMs": 65.194,
+              "peakMiB": 27.3125,
+              "arithmeticMs": 62.4127,
+              "jsonMs": 1.9143,
+              "fileMs": 1.3288,
+              "totalMs": 204.2035,
+              "processCpuMs": 159.577,
+              "processPeakMiB": 27.3281
+            },
+            {
+              "round": 5,
+              "python": "3.9.6",
+              "coldMs": 97.6799,
+              "executionMs": 66.0873,
+              "cpuMs": 65.747,
+              "peakMiB": 27.2656,
+              "arithmeticMs": 63.011,
+              "jsonMs": 1.9749,
+              "fileMs": 1.1014,
+              "totalMs": 444.3662,
+              "processCpuMs": 196.425,
+              "processPeakMiB": 27.2656
+            },
+            {
+              "round": 6,
+              "python": "3.9.6",
+              "coldMs": 64.6248,
+              "executionMs": 66.9836,
+              "cpuMs": 66.515,
+              "peakMiB": 27.1719,
+              "arithmeticMs": 63.7642,
+              "jsonMs": 1.898,
+              "fileMs": 1.3215,
+              "totalMs": 412.3182,
+              "processCpuMs": 166.28,
+              "processPeakMiB": 27.1875
+            },
+            {
+              "round": 7,
+              "python": "3.9.6",
+              "coldMs": 61.809,
+              "executionMs": 67.0488,
+              "cpuMs": 66.575,
+              "peakMiB": 27.2344,
+              "arithmeticMs": 63.8616,
+              "jsonMs": 1.8985,
+              "fileMs": 1.2888,
+              "totalMs": 410.4741,
+              "processCpuMs": 164.557,
+              "processPeakMiB": 27.25
+            },
+            {
+              "round": 8,
+              "python": "3.9.6",
+              "coldMs": 66.0751,
+              "executionMs": 66.5267,
+              "cpuMs": 66.057,
+              "peakMiB": 27.3125,
+              "arithmeticMs": 63.2205,
+              "jsonMs": 1.9502,
+              "fileMs": 1.3561,
+              "totalMs": 417.61,
+              "processCpuMs": 168.128,
+              "processPeakMiB": 27.3281
+            },
+            {
+              "round": 9,
+              "python": "3.9.6",
+              "coldMs": 100.6898,
+              "executionMs": 66.0887,
+              "cpuMs": 65.755,
+              "peakMiB": 27.3125,
+              "arithmeticMs": 63.0512,
+              "jsonMs": 1.9114,
+              "fileMs": 1.1261,
+              "totalMs": 242.2962,
+              "processCpuMs": 195.596,
+              "processPeakMiB": 27.3281
+            },
+            {
+              "round": 10,
+              "python": "3.9.6",
+              "coldMs": 95.6415,
+              "executionMs": 66.5465,
+              "cpuMs": 66.067,
+              "peakMiB": 27.1875,
+              "arithmeticMs": 63.0539,
+              "jsonMs": 1.8674,
+              "fileMs": 1.6253,
+              "totalMs": 446.5921,
+              "processCpuMs": 196.461,
+              "processPeakMiB": 27.2031
+            },
+            {
+              "round": 11,
+              "python": "3.9.6",
+              "coldMs": 63.776,
+              "executionMs": 65.1803,
+              "cpuMs": 64.733,
+              "peakMiB": 27.3281,
+              "arithmeticMs": 61.9213,
+              "jsonMs": 1.9582,
+              "fileMs": 1.3008,
+              "totalMs": 410.7629,
+              "processCpuMs": 163.564,
+              "processPeakMiB": 27.3438
+            },
+            {
+              "round": 12,
+              "python": "3.9.6",
+              "coldMs": 66.0367,
+              "executionMs": 68.2574,
+              "cpuMs": 68.007,
+              "peakMiB": 27.1875,
+              "arithmeticMs": 64.6559,
+              "jsonMs": 2.3792,
+              "fileMs": 1.2223,
+              "totalMs": 413.985,
+              "processCpuMs": 167.039,
+              "processPeakMiB": 27.2031
+            },
+            {
+              "round": 13,
+              "python": "3.9.6",
+              "coldMs": 64.1163,
+              "executionMs": 69.3252,
+              "cpuMs": 68.89,
+              "peakMiB": 27.1719,
+              "arithmeticMs": 65.9213,
+              "jsonMs": 2.3504,
+              "fileMs": 1.0535,
+              "totalMs": 413.7564,
+              "processCpuMs": 168.225,
+              "processPeakMiB": 27.1875
+            },
+            {
+              "round": 14,
+              "python": "3.9.6",
+              "coldMs": 65.1465,
+              "executionMs": 66.6327,
+              "cpuMs": 66.138,
+              "peakMiB": 27.2344,
+              "arithmeticMs": 63.3905,
+              "jsonMs": 1.8957,
+              "fileMs": 1.3465,
+              "totalMs": 410.4392,
+              "processCpuMs": 166.178,
+              "processPeakMiB": 27.25
+            },
+            {
+              "round": 15,
+              "python": "3.9.6",
+              "coldMs": 63.859,
+              "executionMs": 65.9152,
+              "cpuMs": 65.438,
+              "peakMiB": 27.2969,
+              "arithmeticMs": 62.5458,
+              "jsonMs": 1.9452,
+              "fileMs": 1.4241,
+              "totalMs": 411.9329,
+              "processCpuMs": 165.43,
+              "processPeakMiB": 27.3125
+            },
+            {
+              "round": 16,
+              "python": "3.9.6",
+              "coldMs": 64.6416,
+              "executionMs": 65.8263,
+              "cpuMs": 65.424,
+              "peakMiB": 27.1719,
+              "arithmeticMs": 62.659,
+              "jsonMs": 1.8943,
+              "fileMs": 1.273,
+              "totalMs": 409.9784,
+              "processCpuMs": 163.912,
+              "processPeakMiB": 27.1875
+            },
+            {
+              "round": 17,
+              "python": "3.9.6",
+              "coldMs": 64.6703,
+              "executionMs": 66.6072,
+              "cpuMs": 65.958,
+              "peakMiB": 27.2344,
+              "arithmeticMs": 63.2695,
+              "jsonMs": 1.9532,
+              "fileMs": 1.3846,
+              "totalMs": 410.9596,
+              "processCpuMs": 163.772,
+              "processPeakMiB": 27.25
+            },
+            {
+              "round": 18,
+              "python": "3.9.6",
+              "coldMs": 95.1316,
+              "executionMs": 68.2529,
+              "cpuMs": 67.918,
+              "peakMiB": 27.2188,
+              "arithmeticMs": 65.2732,
+              "jsonMs": 1.9758,
+              "fileMs": 1.0039,
+              "totalMs": 239.5797,
+              "processCpuMs": 193.289,
+              "processPeakMiB": 27.2344
+            },
+            {
+              "round": 19,
+              "python": "3.9.6",
+              "coldMs": 63.6031,
+              "executionMs": 68.1958,
+              "cpuMs": 67.632,
+              "peakMiB": 27.3281,
+              "arithmeticMs": 64.8329,
+              "jsonMs": 2.0059,
+              "fileMs": 1.357,
+              "totalMs": 416.9165,
+              "processCpuMs": 168.607,
+              "processPeakMiB": 27.3438
+            },
+            {
+              "round": 20,
+              "python": "3.9.6",
+              "coldMs": 63.3032,
+              "executionMs": 66.336,
+              "cpuMs": 65.819,
+              "peakMiB": 27.25,
+              "arithmeticMs": 63.1164,
+              "jsonMs": 1.9287,
+              "fileMs": 1.291,
+              "totalMs": 413.4007,
+              "processCpuMs": 165.699,
+              "processPeakMiB": 27.2656
+            }
+          ],
+          "failures": [],
+          "summary": {
+            "coldMs": {
+              "median": 64.9084,
+              "p95": 97.6799
+            },
+            "executionMs": {
+              "median": 66.4314,
+              "p95": 68.2574
+            },
+            "cpuMs": {
+              "median": 65.8885,
+              "p95": 68.007
+            },
+            "peakMiB": {
+              "median": 27.2344,
+              "p95": 27.3281
+            },
+            "arithmeticMs": {
+              "median": 63.0851,
+              "p95": 65.2732
+            },
+            "jsonMs": {
+              "median": 1.9287,
+              "p95": 2.3504
+            },
+            "fileMs": {
+              "median": 1.3112,
+              "p95": 1.4241
+            },
+            "totalMs": {
+              "median": 412.1255,
+              "p95": 444.3662
+            },
+            "processCpuMs": {
+              "median": 166.229,
+              "p95": 196.425
+            },
+            "processPeakMiB": {
+              "median": 27.25,
+              "p95": 27.3438
+            }
+          },
+          "compatibility": {
+            "framework": "Deep Agents",
+            "version": "0.7.53",
+            "mode": "scripted-tool-calls",
+            "status": "pass",
+            "checks": [
+              {
+                "name": "write_file",
+                "passed": true
+              },
+              {
+                "name": "read_file",
+                "passed": true
+              },
+              {
+                "name": "execute",
+                "passed": true
+              }
+            ]
+          }
+        }
+      ],
+      "finishedAt": "2026-12-20T15:46:24+00:00"
+    }
+  ]
+}

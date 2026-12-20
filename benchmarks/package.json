@@ -1,0 +1,8 @@
+{
+  "name": "sandbox-landscape-benchmarks",
+  "private": true,
+  "dependencies": {
+    "srt-previous": "npm:@anthropic-ai/sandbox-runtime@0.0.83",
+    "srt-current": "npm:@anthropic-ai/sandbox-runtime@0.0.84"
+  }
+}
