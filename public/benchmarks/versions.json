@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-20T15:38:54.311Z",
+  "checkedAt": "2026-12-21T08:56:49.412Z",
   "projects": [
     {
       "id": "docker-sandboxes",
@@ -54,9 +54,9 @@
       "kind": "release",
       "component": "boxlite-ai/boxlite",
       "source": "https://github.com/boxlite-ai/boxlite/releases",
-      "version": "0.17.2",
-      "url": "https://github.com/boxlite-ai/boxlite/releases/tag/v0.17.2",
-      "publishedAt": "2026-12-19T03:43:30.000Z",
+      "version": "0.17.3",
+      "url": "https://github.com/boxlite-ai/boxlite/releases/tag/v0.17.3",
+      "publishedAt": "2026-12-21T07:15:28.000Z",
       "history": [
         {
           "version": "0.16.2",
@@ -92,6 +92,13 @@
           "url": "https://github.com/boxlite-ai/boxlite/releases/tag/v0.17.2",
           "publishedAt": "2026-12-19T03:43:30.000Z",
           "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "0.17.3",
+          "kind": "release",
+          "url": "https://github.com/boxlite-ai/boxlite/releases/tag/v0.17.3",
+          "publishedAt": "2026-12-21T07:15:28.000Z",
+          "observedAt": "2026-12-21T08:56:49.412Z"
         }
       ],
       "status": "ok"
