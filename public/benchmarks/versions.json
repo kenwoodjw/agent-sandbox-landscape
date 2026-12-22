@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-21T08:56:49.412Z",
+  "checkedAt": "2026-12-22T08:56:22.217Z",
   "projects": [
     {
       "id": "docker-sandboxes",
@@ -741,9 +741,9 @@
       "kind": "sdk",
       "component": "daytona",
       "source": "https://pypi.org/project/daytona/",
-      "version": "2.17.0",
-      "url": "https://pypi.org/project/daytona/2.17.0/",
-      "publishedAt": "2026-12-18T12:10:34.045Z",
+      "version": "2.18.0",
+      "url": "https://pypi.org/project/daytona/2.18.0/",
+      "publishedAt": "2026-12-21T12:51:57.784Z",
       "history": [
         {
           "version": "2.13.0",
@@ -779,6 +779,13 @@
           "url": "https://pypi.org/project/daytona/2.17.0/",
           "publishedAt": "2026-12-18T12:10:34.045Z",
           "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "2.18.0",
+          "kind": "sdk",
+          "url": "https://pypi.org/project/daytona/2.18.0/",
+          "publishedAt": "2026-12-21T12:51:57.784Z",
+          "observedAt": "2026-12-22T08:56:22.217Z"
         }
       ],
       "status": "ok"
@@ -1313,9 +1320,9 @@
       "kind": "sdk",
       "component": "langsmith",
       "source": "https://pypi.org/project/langsmith/",
-      "version": "0.18.0",
-      "url": "https://pypi.org/project/langsmith/0.18.0/",
-      "publishedAt": "2026-12-17T14:51:54.978Z",
+      "version": "0.18.2",
+      "url": "https://pypi.org/project/langsmith/0.18.2/",
+      "publishedAt": "2026-12-21T17:03:21.687Z",
       "history": [
         {
           "version": "0.16.10",
@@ -1351,6 +1358,20 @@
           "url": "https://pypi.org/project/langsmith/0.18.0/",
           "publishedAt": "2026-12-17T14:51:54.978Z",
           "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "0.18.1",
+          "kind": "sdk",
+          "url": "https://pypi.org/project/langsmith/0.18.1/",
+          "publishedAt": "2026-12-21T10:52:59.213Z",
+          "observedAt": "2026-12-22T08:56:22.217Z"
+        },
+        {
+          "version": "0.18.2",
+          "kind": "sdk",
+          "url": "https://pypi.org/project/langsmith/0.18.2/",
+          "publishedAt": "2026-12-21T17:03:21.687Z",
+          "observedAt": "2026-12-22T08:56:22.217Z"
         }
       ],
       "status": "ok"
@@ -1650,9 +1671,9 @@
       "kind": "sdk",
       "component": "@superserve/sdk",
       "source": "https://www.npmjs.com/package/@superserve/sdk",
-      "version": "0.14.1",
-      "url": "https://www.npmjs.com/package/@superserve/sdk/v/0.14.1",
-      "publishedAt": "2026-11-24T21:20:23.866Z",
+      "version": "0.15.0",
+      "url": "https://www.npmjs.com/package/@superserve/sdk/v/0.15.0",
+      "publishedAt": "2026-12-21T14:39:02.836Z",
       "history": [
         {
           "version": "0.12.0",
@@ -1688,6 +1709,13 @@
           "url": "https://www.npmjs.com/package/@superserve/sdk/v/0.14.1",
           "publishedAt": "2026-11-24T21:20:23.866Z",
           "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "0.15.0",
+          "kind": "sdk",
+          "url": "https://www.npmjs.com/package/@superserve/sdk/v/0.15.0",
+          "publishedAt": "2026-12-21T14:39:02.836Z",
+          "observedAt": "2026-12-22T08:56:22.217Z"
         }
       ],
       "status": "ok"
