@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-24T08:53:33.764Z",
+  "checkedAt": "2026-12-25T09:02:00.600Z",
   "projects": [
     {
       "id": "docker-sandboxes",
@@ -924,9 +924,9 @@
       "kind": "sdk",
       "component": "@blaxel/core",
       "source": "https://www.npmjs.com/package/@blaxel/core",
-      "version": "0.3.49",
-      "url": "https://www.npmjs.com/package/@blaxel/core/v/0.3.49",
-      "publishedAt": "2026-12-23T22:47:19.686Z",
+      "version": "0.3.50",
+      "url": "https://www.npmjs.com/package/@blaxel/core/v/0.3.50",
+      "publishedAt": "2026-12-24T23:51:10.829Z",
       "history": [
         {
           "version": "0.3.40",
@@ -969,6 +969,13 @@
           "url": "https://www.npmjs.com/package/@blaxel/core/v/0.3.49",
           "publishedAt": "2026-12-23T22:47:19.686Z",
           "observedAt": "2026-12-24T08:53:33.764Z"
+        },
+        {
+          "version": "0.3.50",
+          "kind": "sdk",
+          "url": "https://www.npmjs.com/package/@blaxel/core/v/0.3.50",
+          "publishedAt": "2026-12-24T23:51:10.829Z",
+          "observedAt": "2026-12-25T09:02:00.600Z"
         }
       ],
       "status": "ok"
