@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-25T09:02:00.600Z",
+  "checkedAt": "2026-12-26T08:40:34.702Z",
   "projects": [
     {
       "id": "docker-sandboxes",
@@ -769,9 +769,9 @@
       "kind": "sdk",
       "component": "daytona",
       "source": "https://pypi.org/project/daytona/",
-      "version": "2.19.0",
-      "url": "https://pypi.org/project/daytona/2.19.0/",
-      "publishedAt": "2026-12-23T16:11:13.646Z",
+      "version": "2.20.0",
+      "url": "https://pypi.org/project/daytona/2.20.0/",
+      "publishedAt": "2026-12-25T18:52:03.256Z",
       "history": [
         {
           "version": "2.13.0",
@@ -821,6 +821,13 @@
           "url": "https://pypi.org/project/daytona/2.19.0/",
           "publishedAt": "2026-12-23T16:11:13.646Z",
           "observedAt": "2026-12-24T08:53:33.764Z"
+        },
+        {
+          "version": "2.20.0",
+          "kind": "sdk",
+          "url": "https://pypi.org/project/daytona/2.20.0/",
+          "publishedAt": "2026-12-25T18:52:03.256Z",
+          "observedAt": "2026-12-26T08:40:34.702Z"
         }
       ],
       "status": "ok"
