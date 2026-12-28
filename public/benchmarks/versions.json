@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-27T08:51:04.306Z",
+  "checkedAt": "2026-12-28T09:51:17.460Z",
   "projects": [
     {
       "id": "docker-sandboxes",
@@ -1531,9 +1531,9 @@
       "kind": "sdk",
       "component": "beam-client",
       "source": "https://pypi.org/project/beam-client/",
-      "version": "0.2.245",
-      "url": "https://pypi.org/project/beam-client/0.2.245/",
-      "publishedAt": "2026-12-09T21:01:50.558Z",
+      "version": "0.2.246",
+      "url": "https://pypi.org/project/beam-client/0.2.246/",
+      "publishedAt": "2026-12-27T23:23:54.104Z",
       "history": [
         {
           "version": "0.2.241",
@@ -1569,6 +1569,13 @@
           "url": "https://pypi.org/project/beam-client/0.2.245/",
           "publishedAt": "2026-12-09T21:01:50.558Z",
           "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "0.2.246",
+          "kind": "sdk",
+          "url": "https://pypi.org/project/beam-client/0.2.246/",
+          "publishedAt": "2026-12-27T23:23:54.104Z",
+          "observedAt": "2026-12-28T09:51:17.460Z"
         }
       ],
       "status": "ok"
@@ -1578,9 +1585,9 @@
       "kind": "sdk",
       "component": "beta9",
       "source": "https://pypi.org/project/beta9/",
-      "version": "0.1.303",
-      "url": "https://pypi.org/project/beta9/0.1.303/",
-      "publishedAt": "2026-12-09T21:00:37.419Z",
+      "version": "0.1.304",
+      "url": "https://pypi.org/project/beta9/0.1.304/",
+      "publishedAt": "2026-12-27T23:15:47.411Z",
       "history": [
         {
           "version": "0.1.299",
@@ -1616,6 +1623,13 @@
           "url": "https://pypi.org/project/beta9/0.1.303/",
           "publishedAt": "2026-12-09T21:00:37.419Z",
           "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "0.1.304",
+          "kind": "sdk",
+          "url": "https://pypi.org/project/beta9/0.1.304/",
+          "publishedAt": "2026-12-27T23:15:47.411Z",
+          "observedAt": "2026-12-28T09:51:17.460Z"
         }
       ],
       "status": "ok"
