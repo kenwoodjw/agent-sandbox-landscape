@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-29T09:39:06.439Z",
+  "checkedAt": "2026-12-30T09:22:00.568Z",
   "projects": [
     {
       "id": "docker-sandboxes",
@@ -263,9 +263,9 @@
       "kind": "release",
       "component": "opensandbox-group/OpenSandbox",
       "source": "https://github.com/opensandbox-group/OpenSandbox/releases",
-      "version": "1.3.1",
-      "url": "https://github.com/opensandbox-group/OpenSandbox/releases/tag/release-1.3.1",
-      "publishedAt": "2026-12-14T03:50:40.000Z",
+      "version": "1.3.2",
+      "url": "https://github.com/opensandbox-group/OpenSandbox/releases/tag/release-1.3.2",
+      "publishedAt": "2026-12-30T05:53:12.000Z",
       "history": [
         {
           "version": "1.1.1",
@@ -301,6 +301,13 @@
           "url": "https://github.com/opensandbox-group/OpenSandbox/releases/tag/release-1.3.1",
           "publishedAt": "2026-12-14T03:50:40.000Z",
           "observedAt": "2026-12-20T15:38:54.311Z"
+        },
+        {
+          "version": "1.3.2",
+          "kind": "release",
+          "url": "https://github.com/opensandbox-group/OpenSandbox/releases/tag/release-1.3.2",
+          "publishedAt": "2026-12-30T05:53:12.000Z",
+          "observedAt": "2026-12-30T09:22:00.568Z"
         }
       ],
       "status": "ok"
@@ -668,9 +675,9 @@
       "kind": "release",
       "component": "ai-openshell/openshell",
       "source": "https://github.com/ai-openshell/openshell/releases",
-      "version": "0.1.14",
-      "url": "https://github.com/ai-openshell/openshell/releases/tag/v0.1.14",
-      "publishedAt": "2026-12-22T16:02:49.000Z",
+      "version": "0.1.15",
+      "url": "https://github.com/ai-openshell/openshell/releases/tag/v0.1.15",
+      "publishedAt": "2026-12-30T04:41:18.000Z",
       "history": [
         {
           "version": "0.1.9",
@@ -713,6 +720,13 @@
           "url": "https://github.com/ai-openshell/openshell/releases/tag/v0.1.14",
           "publishedAt": "2026-12-22T16:02:49.000Z",
           "observedAt": "2026-12-23T08:49:22.727Z"
+        },
+        {
+          "version": "0.1.15",
+          "kind": "release",
+          "url": "https://github.com/ai-openshell/openshell/releases/tag/v0.1.15",
+          "publishedAt": "2026-12-30T04:41:18.000Z",
+          "observedAt": "2026-12-30T09:22:00.568Z"
         }
       ],
       "status": "ok"
@@ -776,9 +790,9 @@
       "kind": "sdk",
       "component": "daytona",
       "source": "https://pypi.org/project/daytona/",
-      "version": "2.21.0",
-      "url": "https://pypi.org/project/daytona/2.21.0/",
-      "publishedAt": "2026-12-29T08:13:33.697Z",
+      "version": "2.22.0",
+      "url": "https://pypi.org/project/daytona/2.22.0/",
+      "publishedAt": "2026-12-29T13:06:42.607Z",
       "history": [
         {
           "version": "2.13.0",
@@ -842,6 +856,13 @@
           "url": "https://pypi.org/project/daytona/2.21.0/",
           "publishedAt": "2026-12-29T08:13:33.697Z",
           "observedAt": "2026-12-29T09:39:06.439Z"
+        },
+        {
+          "version": "2.22.0",
+          "kind": "sdk",
+          "url": "https://pypi.org/project/daytona/2.22.0/",
+          "publishedAt": "2026-12-29T13:06:42.607Z",
+          "observedAt": "2026-12-30T09:22:00.568Z"
         }
       ],
       "status": "ok"
@@ -1397,9 +1418,9 @@
       "kind": "sdk",
       "component": "langsmith",
       "source": "https://pypi.org/project/langsmith/",
-      "version": "0.18.3",
-      "url": "https://pypi.org/project/langsmith/0.18.3/",
-      "publishedAt": "2026-12-23T21:50:02.270Z",
+      "version": "0.18.4",
+      "url": "https://pypi.org/project/langsmith/0.18.4/",
+      "publishedAt": "2026-12-29T16:08:44.498Z",
       "history": [
         {
           "version": "0.16.10",
@@ -1456,6 +1477,13 @@
           "url": "https://pypi.org/project/langsmith/0.18.3/",
           "publishedAt": "2026-12-23T21:50:02.270Z",
           "observedAt": "2026-12-24T08:53:33.764Z"
+        },
+        {
+          "version": "0.18.4",
+          "kind": "sdk",
+          "url": "https://pypi.org/project/langsmith/0.18.4/",
+          "publishedAt": "2026-12-29T16:08:44.498Z",
+          "observedAt": "2026-12-30T09:22:00.568Z"
         }
       ],
       "status": "ok"
