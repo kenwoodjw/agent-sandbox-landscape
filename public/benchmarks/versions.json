@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-30T09:22:00.568Z",
+  "checkedAt": "2026-12-31T09:28:10.294Z",
   "projects": [
     {
       "id": "docker-sandboxes",
@@ -54,9 +54,9 @@
       "kind": "release",
       "component": "boxlite-ai/boxlite",
       "source": "https://github.com/boxlite-ai/boxlite/releases",
-      "version": "0.18.0",
-      "url": "https://github.com/boxlite-ai/boxlite/releases/tag/v0.18.0",
-      "publishedAt": "2026-12-26T17:09:46.000Z",
+      "version": "0.19.0",
+      "url": "https://github.com/boxlite-ai/boxlite/releases/tag/v0.19.0",
+      "publishedAt": "2026-12-31T09:18:56.000Z",
       "history": [
         {
           "version": "0.16.2",
@@ -113,6 +113,13 @@
           "url": "https://github.com/boxlite-ai/boxlite/releases/tag/v0.18.0",
           "publishedAt": "2026-12-26T17:09:46.000Z",
           "observedAt": "2026-12-27T08:51:04.306Z"
+        },
+        {
+          "version": "0.19.0",
+          "kind": "release",
+          "url": "https://github.com/boxlite-ai/boxlite/releases/tag/v0.19.0",
+          "publishedAt": "2026-12-31T09:18:56.000Z",
+          "observedAt": "2026-12-31T09:28:10.294Z"
         }
       ],
       "status": "ok"
@@ -790,9 +797,9 @@
       "kind": "sdk",
       "component": "daytona",
       "source": "https://pypi.org/project/daytona/",
-      "version": "2.22.0",
-      "url": "https://pypi.org/project/daytona/2.22.0/",
-      "publishedAt": "2026-12-29T13:06:42.607Z",
+      "version": "2.24.0",
+      "url": "https://pypi.org/project/daytona/2.24.0/",
+      "publishedAt": "2026-12-30T16:51:33.006Z",
       "history": [
         {
           "version": "2.13.0",
@@ -863,6 +870,20 @@
           "url": "https://pypi.org/project/daytona/2.22.0/",
           "publishedAt": "2026-12-29T13:06:42.607Z",
           "observedAt": "2026-12-30T09:22:00.568Z"
+        },
+        {
+          "version": "2.23.0",
+          "kind": "sdk",
+          "url": "https://pypi.org/project/daytona/2.23.0/",
+          "publishedAt": "2026-12-30T11:53:01.197Z",
+          "observedAt": "2026-12-31T09:28:10.294Z"
+        },
+        {
+          "version": "2.24.0",
+          "kind": "sdk",
+          "url": "https://pypi.org/project/daytona/2.24.0/",
+          "publishedAt": "2026-12-30T16:51:33.006Z",
+          "observedAt": "2026-12-31T09:28:10.294Z"
         }
       ],
       "status": "ok"
@@ -966,9 +987,9 @@
       "kind": "sdk",
       "component": "@blaxel/core",
       "source": "https://www.npmjs.com/package/@blaxel/core",
-      "version": "0.3.51",
-      "url": "https://www.npmjs.com/package/@blaxel/core/v/0.3.51",
-      "publishedAt": "2026-12-29T00:03:03.660Z",
+      "version": "0.3.52",
+      "url": "https://www.npmjs.com/package/@blaxel/core/v/0.3.52",
+      "publishedAt": "2026-12-30T20:36:12.380Z",
       "history": [
         {
           "version": "0.3.40",
@@ -1025,6 +1046,13 @@
           "url": "https://www.npmjs.com/package/@blaxel/core/v/0.3.51",
           "publishedAt": "2026-12-29T00:03:03.660Z",
           "observedAt": "2026-12-29T09:39:06.439Z"
+        },
+        {
+          "version": "0.3.52",
+          "kind": "sdk",
+          "url": "https://www.npmjs.com/package/@blaxel/core/v/0.3.52",
+          "publishedAt": "2026-12-30T20:36:12.380Z",
+          "observedAt": "2026-12-31T09:28:10.294Z"
         }
       ],
       "status": "ok"
