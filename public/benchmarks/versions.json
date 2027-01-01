@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-31T09:28:10.294Z",
+  "checkedAt": "2027-01-01T09:48:16.178Z",
   "projects": [
     {
       "id": "docker-sandboxes",
@@ -1446,9 +1446,9 @@
       "kind": "sdk",
       "component": "langsmith",
       "source": "https://pypi.org/project/langsmith/",
-      "version": "0.18.4",
-      "url": "https://pypi.org/project/langsmith/0.18.4/",
-      "publishedAt": "2026-12-29T16:08:44.498Z",
+      "version": "0.18.5",
+      "url": "https://pypi.org/project/langsmith/0.18.5/",
+      "publishedAt": "2026-12-31T13:50:12.205Z",
       "history": [
         {
           "version": "0.16.10",
@@ -1512,6 +1512,13 @@
           "url": "https://pypi.org/project/langsmith/0.18.4/",
           "publishedAt": "2026-12-29T16:08:44.498Z",
           "observedAt": "2026-12-30T09:22:00.568Z"
+        },
+        {
+          "version": "0.18.5",
+          "kind": "sdk",
+          "url": "https://pypi.org/project/langsmith/0.18.5/",
+          "publishedAt": "2026-12-31T13:50:12.205Z",
+          "observedAt": "2027-01-01T09:48:16.178Z"
         }
       ],
       "status": "ok"
